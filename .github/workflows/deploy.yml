@@ -1,0 +1,68 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Let a running deploy finish; queue at most one more behind it.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the site is intact
+        run: |
+          test -f index.html || { echo "index.html missing"; exit 1; }
+          test -f CNAME      || { echo "CNAME missing"; exit 1; }
+          grep -q "Arslan Bisharat" index.html || { echo "name missing"; exit 1; }
+          python3 - <<'PY'
+          import html.parser, sys
+
+          # Fail the build on unclosed tags rather than publishing broken HTML.
+          VOID = {"area","base","br","col","embed","hr","img","input",
+                  "link","meta","param","source","track","wbr"}
+
+          class Check(html.parser.HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.stack = []
+              def handle_starttag(self, tag, attrs):
+                  if tag not in VOID:
+                      self.stack.append(tag)
+              def handle_endtag(self, tag):
+                  if tag in VOID:
+                      return
+                  if tag in self.stack:
+                      while self.stack and self.stack.pop() != tag:
+                          pass
+
+          p = Check()
+          p.feed(open("index.html", encoding="utf-8").read())
+          if p.stack:
+              print("unclosed tags:", p.stack)
+              sys.exit(1)
+          print("html ok")
+          PY
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Arslan Bisharat</title>
+
+<meta name="description" content="Arslan Bisharat is a computer science researcher at Loyola University Chicago working on formal verification of LLM-generated TLA+ specifications, machine learning security, and detection of online harm.">
+<meta name="author" content="Arslan Bisharat">
+<link rel="canonical" href="https://marslan.cs.luc.edu/">
+<meta property="og:title" content="Arslan Bisharat">
+<meta property="og:description" content="Computer science researcher at Loyola University Chicago. Formal verification, machine learning security, online harm detection.">
+<meta property="og:url" content="https://marslan.cs.luc.edu/">
+<meta property="og:image" content="https://marslan.cs.luc.edu/school-pics/profile.png">
+<meta property="og:type" content="profile">
+<link rel="icon" href="/favicon.ico">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Arslan Bisharat",
+  "url": "https://marslan.cs.luc.edu/",
+  "email": "marslan@cs.luc.edu",
+  "image": "https://marslan.cs.luc.edu/school-pics/profile.png",
+  "jobTitle": "Computer Science Researcher",
+  "affiliation": {
+    "@type": "CollegeOrUniversity",
+    "name": "Loyola University Chicago",
+    "url": "https://luc.edu"
+  },
+  "sameAs": [
+    "https://scholar.google.com/citations?user=SJXL4BEAAAAJ",
+    "https://github.com/arslanbisharat",
+    "https://www.linkedin.com/in/arslanbisharat"
+  ]
+}
+</script>
+
+<style>
+  :root {
+    color-scheme: light;
+    --fg:   #1a1a1a;
+    --bg:   #ffffff;
+    --link: #2563d9;
+    --rule: #e3e3e3;
+    --mute: #555555;
+    --mono: ui-monospace, "SF Mono", "Cascadia Mono", "Roboto Mono",
+            Menlo, Consolas, "Liberation Mono", monospace;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: var(--mono);
+    font-size: 16px;
+    line-height: 1.62;
+    color: var(--fg);
+    background: var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .page { max-width: 1180px; margin: 0 auto; padding: 0 28px 72px; }
+
+  /* ---------------- masthead ---------------- */
+  header {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px 26px;
+    padding: 26px 0 18px;
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: 30px;
+  }
+  header h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    letter-spacing: -.02em;
+  }
+  nav { font-size: .95rem; }
+  nav .sep { color: var(--mute); margin: 0 .35em; }
+
+  /* ---------------- two columns ---------------- */
+  .cols {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    gap: 48px;
+    align-items: start;
+  }
+
+  /* photo floats into the intro text, as in the reference */
+  .photo {
+    float: right;
+    width: 210px;
+    margin: 4px 0 14px 24px;
+    border-radius: 8px;
+  }
+
+  main p { margin-bottom: 1.05em; }
+
+  main ul { list-style: none; margin: 0 0 1.05em; }
+  main ul li { margin-bottom: .2em; }
+  main ul li::before { content: "- "; color: var(--mute); }
+  .k { text-decoration: underline; }
+
+  h2 {
+    font-size: 1.28rem;
+    font-weight: 700;
+    margin: 1.7em 0 .55em;
+  }
+  h2:first-child { margin-top: 0; }
+
+  h3 {
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 1.4em 0 .45em;
+    color: var(--mute);
+  }
+
+  /* ---------------- entry lists ---------------- */
+  .entries { list-style: none; }
+  .entries > li {
+    margin-bottom: .85em;
+    padding-left: 1.15em;
+    text-indent: -1.15em;
+  }
+  .entries > li::before { content: "\2022  "; color: var(--mute); }
+  .entries .meta { color: var(--mute); }
+  .entries .authors { color: var(--mute); font-size: .93em; }
+  .me { font-weight: 700; color: var(--fg); }
+
+  /* ---------------- sidebar ---------------- */
+  aside h2 { margin-top: 0; }
+  aside + aside { margin-top: 1.7em; }
+  aside ul { list-style: none; }
+  aside li {
+    margin-bottom: .7em;
+    padding-left: 1.15em;
+    text-indent: -1.15em;
+    font-size: .93rem;
+    line-height: 1.5;
+  }
+  aside li::before { content: "\2022  "; color: var(--mute); }
+  aside .date { color: var(--mute); }
+  aside .venue { color: var(--mute); }
+
+  hr {
+    border: 0;
+    border-top: 1px solid var(--rule);
+    margin: 2.4em 0 1.8em;
+  }
+
+  footer {
+    margin-top: 3em;
+    padding-top: 1.2em;
+    border-top: 1px solid var(--rule);
+    font-size: .85rem;
+    color: var(--mute);
+  }
+
+  @media (max-width: 900px) {
+    .cols { grid-template-columns: 1fr; gap: 34px; }
+  }
+  @media (max-width: 620px) {
+    body { font-size: 15px; }
+    .page { padding: 0 18px 56px; }
+    header h1 { font-size: 1.6rem; }
+    nav { font-size: .88rem; }
+    .photo { width: 140px; margin-left: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <header>
+    <h1>Arslan Bisharat</h1>
+    <nav>
+      <a href="#about">Home</a><span class="sep">//</span><a href="#papers">Papers</a><span class="sep">//</span><a href="#posters">Posters</a><span class="sep">//</span><a href="#experience">Experience</a><span class="sep">//</span><a href="#service">Service</a><span class="sep">//</span><a href="/CV.pdf">CV</a>
+    </nav>
+  </header>
+
+  <div class="cols">
+
+    <main>
+      <section id="about">
+        <img class="photo" src="/school-pics/profile.png" alt="Arslan Bisharat"
+             width="210" height="210">
+
+        <p>I am a computer science researcher at
+          <a href="https://luc.edu">Loyola University Chicago</a>, where I am
+          completing an MS in Computer Science. I work at the intersection of
+          formal methods, machine learning security, and computational social
+          science. Before research I spent three years building production
+          software, which still shapes the questions I ask about how systems
+          fail and who pays when they do.</p>
+
+        <p>My research covers (1) formal verification of specifications
+          generated by large language models, using model checkers rather than
+          human annotators as the ground truth; (2) adversarial robustness and
+          privacy in federated learning; and (3) context-aware detection of
+          online harm, modeling conversations rather than isolated posts.</p>
+
+        <ul>
+          <li><span class="k">Email</span>: marslan -AT- cs.luc -DOT- edu</li>
+          <li><span class="k">Advisors</span>:
+            <a href="https://ysilva.cs.luc.edu">Yasin Silva</a>,
+            <a href="https://abuhamad.cs.luc.edu/">Mohammed Abuhamad</a></li>
+          <li><span class="k">Labs</span>: AI4FM, BullyBlocker, AISeC</li>
+          <li><a href="https://scholar.google.com/citations?user=SJXL4BEAAAAJ">Google Scholar</a></li>
+          <li><a href="https://github.com/arslanbisharat">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/arslanbisharat">LinkedIn</a></li>
+          <li><a href="/CV.pdf">CV</a></li>
+        </ul>
+
+      </section>
+
+      <hr>
+
+      <section id="papers">
+        <h2>Papers</h2>
+        <h3>Formal Verification and Program Analysis</h3>
+<ul class="entries">
+          <li><a href="https://arxiv.org/abs/2606.05792">Can LLMs Write Correct TLA+ Specifications?</a> [ICSOFT 2026]<br>
+            <span class="authors"><span class="me">A. Bisharat</span>, B. Ortiz, E. Spencer, K. Bhadauria, T. Wang, G. Thiruvathukal, K. Läufer, M. Abuhamad</span>
+          </li>
+          <li><a href="https://arxiv.org/abs/2606.06133">TLA-Prover: Verifiable TLA+ Specification Synthesis via Preference-Optimized Low-Rank Adaptation</a> [ICSOFT 2026]<br>
+            <span class="authors">E. Spencer, <span class="me">A. Bisharat</span>, B. Ortiz, K. Bhadauria, T. Wang, G. Thiruvathukal, K. Läufer, M. Abuhamad</span>
+          </li>
+          <li><a href="https://arxiv.org/abs/2607.23425">TLA-Bench: An Execution-Grounded Benchmark and Dataset for TLA+ Generation</a> [Under Review]<br>
+            <span class="authors"><span class="me">A. Bisharat</span>, E. Spencer, B. Ortiz, M. Nazari, K. Bhadauria, B. Santos, A. Ramos, T. Wang, G. Thiruvathukal, K. Läufer, M. Abuhamad</span>
+          </li></ul>
+<h3>Online Harm and Computational Social Science</h3>
+<ul class="entries">
+          <li><a href="https://arxiv.org/abs/2607.19646">SPILLOVER: Measuring Cyberbullying Norm Propagation on Social Media</a> [ASONAM 2026]<br>
+            <span class="authors"><span class="me">A. Bisharat</span>, K. Skees, M. Nazari, A. Khan, M. Sandoval, M. Abuhamad, D. Hall, Y. Silva</span>
+          </li>
+          <li>It's Not Just Bullying, It's Who Does What: Context-aware Cyberbullying Role Detection [ASONAM 2026]<br>
+            <span class="authors">M. Sandoval, <span class="me">A. Bisharat</span>, M. Abuhamad, D.L. Hall, Y.N. Silva</span>
+          </li>
+          <li><a href="https://ojs.aaai.org/index.php/ICWSM/article/view/42638/50198">SpectrumNet: Detecting LGBTQ+ Cyberbullying with Dynamic Context-Aware Attention</a> [ICWSM 2026]<br>
+            <span class="authors"><span class="me">A. Bisharat</span>, M. Sandoval, M. Nazari, M. Abuhamad, D. Hall, Y. Silva</span>
+          </li>
+          <li><a href="https://arxiv.org/abs/2512.03005">From Moderation to Mediation: Can LLMs Serve as Mediators in Online Flame Wars?</a> [PAKDD 2026]<br>
+            <span class="authors">D. Li, A. Alnaibari, <span class="me">A. Bisharat</span>, M. Sandoval, D. Hall, Y. Silva, H. Liu</span>
+          </li>
+          <li><a href="https://ecommons.luc.edu/luc_theses/4572/">ML Model to Better Identify Instances of Bullying Faced by Members of the LGBTQ+ Community</a> [MS Thesis 2025]<br>
+            <span class="authors"><span class="me">A. Bisharat</span></span>
+          </li>
+          <li><a href="https://arxiv.org/abs/2409.12263">Detecting LGBTQ+ Instances of Cyberbullying</a> [SBP-BRiMS 2024]<br>
+            <span class="authors"><span class="me">A. Bisharat</span>, M. Sandoval Madrigal, M. Abuhamad, D. Hall, Y. Silva</span>
+          </li></ul>
+<h3>Machine Learning Security and Privacy</h3>
+<ul class="entries">
+          <li><a href="https://arxiv.org/abs/2409.08529">1D-CNN-IDS: 1D CNN-based Intrusion Detection System for IIoT</a> [ICAC 2024]<br>
+            <span class="authors"><span class="me">A. Bisharat</span>, M. Mubeen, M. Bilal, S.F. Abbasi</span>
+          </li>
+          <li>Strategies to Avoid Illegal Data Access [JCES 2023]<br>
+            <span class="authors">M. Mubeen, <span class="me">A. Bisharat</span>, G. Anandhi</span>
+          </li></ul>
+<h3>Applied Machine Learning</h3>
+<ul class="entries">
+          <li>Evaluating Financial Sentiment in the Age of AI [Preprint, 2026]<br>
+            <span class="authors"><span class="me">A. Bisharat</span>, O. Hean</span>
+          </li>
+          <li><a href="https://arxiv.org/abs/2408.07922">A Deep Features Based Approach Using Modified ResNet50 and Gradient Boosting for Visual Sentiments Classification</a> [MIPR 2024]<br>
+            <span class="authors">M. Mubeen, M. Rashid, <span class="me">A. Bisharat</span>, A. Aseeri, A. Akram, M.A. Jaffar</span>
+          </li>
+          <li>Object Detection for Autonomous Vehicles in Urban Areas using Deep Learning [FTC 2024]<br>
+            <span class="authors"><span class="me">A. Bisharat</span>, M. Mubeen, S.M. Usman</span>
+          </li>
+          <li><a href="https://arxiv.org/abs/2408.07925">A Single Channel-Based Neonatal Sleep-Wake Classification using Hjorth Parameters and Improved Gradient Boosting</a> [IPCAINT 2024]<br>
+            <span class="authors"><span class="me">A. Bisharat</span>, M. Mubeen, S.F. Abbasi, M.S. Khan, W. Boulila, J. Ahmad</span>
+          </li></ul>
+      </section>
+
+      <hr>
+
+      <section id="posters">
+        <h2>Presentations and Posters</h2>
+        <ul class="entries">
+        <li>A Structured Benchmarking Dataset for TLA+ Specification Reasoning [13th Greater Chicago Area Systems Research Workshop (GCASR), May 2026]<br>
+          <span class="authors"><span class="me">A. Bisharat</span>, E. Spencer, K. Bhadauria, A. Ramos, B. Ortiz, M. Abuhamad, K. Läufer, T. Wang, G. Thiruvathukal</span>
+        </li>
+
+        <li>Large Language Models and Temporal Logic of Actions: How Effective are LLMs for Verification Systems [13th Greater Chicago Area Systems Research Workshop (GCASR), May 2026]<br>
+          <span class="authors">B. Ortiz, <span class="me">A. Bisharat</span>, E. Spencer, K. Bhadauria, A. Ramos, M. Abuhamad, K. Läufer, T. Wang, G. Thiruvathukal</span>
+        </li>
+
+        <li>Insta-CTSR: Cyberbullying, Topics, Severity, and Roles for Instagram [19th Annual Interdisciplinary Symposium, Loyola University Chicago, 2026]<br>
+          <span class="authors">M. Sandoval, <span class="me">A. Bisharat</span>, M. Juarez, A. Samakhval, M. Abuhamad, D. Moreira, S. Sikdar, D.L. Hall, Y.N. Silva</span>
+        </li>
+
+        <li>Targeted Backdoor Attack Against Differentially-Private Federated Learning of LLM [18th Annual Interdisciplinary Symposium, Loyola University Chicago, 2025]<br>
+          <span class="authors">S. Jain, <span class="me">A. Bisharat</span>, M. Nazari, E. Abdukhamidov, M. Abuhamad</span>
+        </li>
+
+        <li>Targeted Backdoor Attack Against Differentially-Private Federated Learning of LLM [12th Greater Chicago Area Systems Research Workshop (GCASR), 2025]<br>
+          <span class="authors">S. Jain, M. Nazari, <span class="me">A. Bisharat</span>, E. Abdukhamidov, M. Abuhamad</span>
+        </li>
+
+        <li>SpectrumNet: An LGBTQ+ Centric Cyberbullying Detection ML Model [18th Annual Interdisciplinary Symposium, Loyola University Chicago, 2025]<br>
+          <span class="authors"><span class="me">A. Bisharat</span>, M. Abuhamad, D.L. Hall, Y. Silva</span>
+        </li></ul>
+      </section>
+
+      <hr>
+
+      <section id="experience">
+        <h2>Experience</h2>
+        <ul class="entries">
+        <li>Graduate Student Worker (OIRA) <span class="meta">Loyola University Chicago</span>
+          <span class="meta">[2026 - present]</span>
+        </li>
+
+        <li>Graduate Teaching Assistant <span class="meta">Loyola University Chicago</span>
+          <span class="meta">[2026 - present]</span>
+        </li>
+
+        <li>Graduate Research Assistant, AI4FM Lab <span class="meta">Loyola University Chicago</span>
+          <span class="meta">[2025 - present]</span>
+        </li>
+
+        <li>Graduate Research Assistant, AISeC Lab <span class="meta">Loyola University Chicago</span>
+          <span class="meta">[2024 - present]</span>
+        </li>
+
+        <li>Graduate Research Assistant, BullyBlocker Lab <span class="meta">Loyola University Chicago</span>
+          <span class="meta">[2023 - present]</span>
+        </li>
+
+        <li>Graduate Research Assistant, Ji Lab <span class="meta">Loyola University Chicago / Maywood, IL</span>
+          <span class="meta">[2025]</span>
+        </li>
+
+        <li>Research Scholar <span class="meta">MLC Research Lab</span>
+          <span class="meta">[2021 - present]</span>
+        </li>
+
+        <li>Research Scholar <span class="meta">University of Birmingham, UK</span>
+          <span class="meta">[2023]</span>
+        </li>
+
+        <li>Full-stack Developer <span class="meta">contco (Remote)</span>
+          <span class="meta">[2021 - 2023]</span>
+        </li>
+
+        <li>Code Reviewer <span class="meta">Microverse</span>
+          <span class="meta">[2020 - 2023]</span>
+        </li>
+
+        <li>Research Intern <span class="meta">Air University, Islamabad</span>
+          <span class="meta">[2022]</span>
+        </li>
+
+        <li>Technical Support Representative <span class="meta">Jotform</span>
+          <span class="meta">[2021]</span>
+        </li>
+
+        <li>Technical Support Specialist <span class="meta">StellarAIO LLC</span>
+          <span class="meta">[2020 - 2021]</span>
+        </li></ul>
+
+        <h2>Education</h2>
+        <ul class="entries">
+        <li>MS, Computer Science <span class="meta">Loyola University Chicago (expected Aug 2027)</span>
+          <span class="meta">[2025 - present]</span>
+        </li>
+
+        <li>MS, Data Science <span class="meta">Loyola University Chicago</span>
+          <span class="meta">[2023 - 2025]</span>
+        </li>
+
+        <li>BS, Computer Science <span class="meta">University of the People, Magna Cum Laude</span>
+          <span class="meta">[2021 - 2023]</span>
+        </li></ul>
+      </section>
+
+      <hr>
+
+      <section id="service">
+        <h2>Service and Leadership</h2>
+        <ul class="entries">
+        <li>Senate Representative, GSAC <span class="meta">Loyola University Chicago</span>
+          <span class="meta">[2026 - present]</span>
+        </li>
+
+        <li>Graduate Program Representative, PhD CS <span class="meta">GSAC, Loyola University Chicago</span>
+          <span class="meta">[2025 - present]</span>
+        </li>
+
+        <li>Co-Founder &amp; Research Lead, CS Research Spotlight <span class="meta">Dept. of Computer Science, Loyola University Chicago</span>
+          <span class="meta">[2025 - present]</span>
+        </li>
+
+        <li>Research Initiative Lead, TLA-Bench <span class="meta">AI4FM Lab, Loyola University Chicago</span>
+          <span class="meta">[2025 - present]</span>
+        </li>
+
+        <li>Web &amp; Communications Maintainer <span class="meta">Dept. of Computer Science, Loyola University Chicago</span>
+          <span class="meta">[2025 - present]</span>
+        </li>
+
+        <li>Workgroup Member, Student Success Taskforce <span class="meta">Loyola University Chicago</span>
+          <span class="meta">[2025]</span>
+        </li>
+
+        <li>Graduate Program Representative, MS Data Science <span class="meta">GSAC, Loyola University Chicago</span>
+          <span class="meta">[2023 - 2025]</span>
+        </li>
+
+        <li>Research Dataset Steward <span class="meta">BullyBlocker Lab, 28 researchers across 13+ countries</span>
+          <span class="meta">[2023 - present]</span>
+        </li>
+
+        <li>Mentor <span class="meta">Dept. of CS, Loyola, 3 students (2 undergrad, 1 MS)</span>
+          <span class="meta">[2023 - present]</span>
+        </li>
+
+        <li>Peer Reviewer <span class="meta">SBP-BRiMS (2024-2026), ICWSM (2025-2026)</span>
+          <span class="meta">[2024 - present]</span>
+        </li>
+
+        <li>Research Judge <span class="meta">Chicago Area Undergraduate Research Symposium (CAURS)</span>
+          <span class="meta">[2025]</span>
+        </li></ul>
+
+        <h2>Awards</h2>
+        <ul class="entries">
+        <li>Graduate School Travel Award
+          <span class="meta">[Feb 2026]</span>
+        </li>
+
+        <li>Merit Award, MS Computer Science
+          <span class="meta">[2025 - 2027]</span>
+        </li>
+
+        <li>SBP-BRiMS Student Travel Award
+          <span class="meta">[2024]</span>
+        </li>
+
+        <li>Merit Award, MS Data Science
+          <span class="meta">[2023 - 2025]</span>
+        </li>
+
+        <li>Magna Cum Laude, Dean's List
+          <span class="meta">[2023]</span>
+        </li></ul>
+      </section>
+    </main>
+
+    <div>
+      <aside>
+        <h2>Recent News</h2>
+        <ul>
+        <li><span class="date">Jul 2026</span> SPILLOVER accepted as a full paper at ASONAM 2026, selected for a 30-minute oral presentation.</li>
+
+        <li><span class="date">Jul 2026</span> Accepted into the OpenAI Researcher Access Program, providing API credits for ongoing research.</li>
+
+        <li><span class="date">Jul 2026</span> Received a 6-month compute grant from Google TPU Research Cloud (TRC).</li>
+
+        <li><span class="date">Jun 2026</span> "It's Not Just Bullying, It's Who Does What" accepted at ASONAM 2026.</li>
+
+        <li><span class="date">Jun 2026</span> Started as Graduate Data Scientist at the Office of Institutional Research &amp; Analysis, Loyola University Chicago.</li></ul>
+      </aside>
+
+      <aside>
+        <h2>Recent Papers</h2>
+        <ul>
+        <li><a href="https://arxiv.org/abs/2607.19646">SPILLOVER: Measuring Cyberbullying Norm Propagation on Social Media</a>
+          <span class="venue">[ASONAM 2026]</span>
+        </li>
+
+        <li>It's Not Just Bullying, It's Who Does What: Context-aware Cyberbullying Role Detection
+          <span class="venue">[ASONAM 2026]</span>
+        </li>
+
+        <li><a href="https://ojs.aaai.org/index.php/ICWSM/article/view/42638/50198">SpectrumNet: Detecting LGBTQ+ Cyberbullying with Dynamic Context-Aware Attention</a>
+          <span class="venue">[ICWSM 2026]</span>
+        </li>
+
+        <li><a href="https://arxiv.org/abs/2606.05792">Can LLMs Write Correct TLA+ Specifications?</a>
+          <span class="venue">[ICSOFT 2026]</span>
+        </li>
+
+        <li><a href="https://arxiv.org/abs/2606.06133">TLA-Prover: Verifiable TLA+ Specification Synthesis via Preference-Optimized Low-Rank Adaptation</a>
+          <span class="venue">[ICSOFT 2026]</span>
+        </li></ul>
+      </aside>
+    </div>
+
+  </div>
+
+  <footer>
+    Arslan Bisharat, Loyola University Chicago.
+  </footer>
+
+</div>
+
+</body>
+</html>
