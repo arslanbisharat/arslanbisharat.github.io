@@ -1,0 +1,113 @@
+name: Deploy site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# Let a running deploy finish; queue at most one behind it.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check the site is intact
+        run: |
+          python3 - <<'PY'
+          import html.parser, os, re, sys
+
+          fail = []
+
+          # 1. Required files.
+          for f in ("index.html", "CNAME", ".nojekyll"):
+              if not os.path.exists(f):
+                  fail.append(f"missing required file: {f}")
+
+          # 2. CNAME must name the custom domain, or Pages drops it on deploy.
+          if os.path.exists("CNAME"):
+              host = open("CNAME").read().strip()
+              if host != "marslan.cs.luc.edu":
+                  fail.append(f"CNAME is {host!r}, expected 'marslan.cs.luc.edu'")
+
+          VOID = {"area","base","br","col","embed","hr","img","input",
+                  "link","meta","param","source","track","wbr"}
+
+          class Check(html.parser.HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.stack = []
+              def handle_starttag(self, tag, attrs):
+                  if tag not in VOID:
+                      self.stack.append(tag)
+              def handle_endtag(self, tag):
+                  if tag in VOID:
+                      return
+                  if tag in self.stack:
+                      while self.stack and self.stack.pop() != tag:
+                          pass
+
+          for page in ("index.html", "404.html"):
+              if not os.path.exists(page):
+                  continue
+              src = open(page, encoding="utf-8").read()
+
+              # 3. Jekyll front matter renders as visible text once .nojekyll is set.
+              if src.lstrip().startswith("---"):
+                  fail.append(f"{page}: starts with Jekyll front matter")
+
+              if not src.lstrip().lower().startswith("<!doctype"):
+                  fail.append(f"{page}: missing doctype")
+
+              # 4. Unclosed tags.
+              p = Check()
+              p.feed(src)
+              if p.stack:
+                  fail.append(f"{page}: unclosed tags {p.stack}")
+
+          # 5. Every root-relative asset must exist, or it 404s in production.
+          src = open("index.html", encoding="utf-8").read()
+          for ref in sorted(set(re.findall(r'(?:src|href)="(/[^"]+)"', src))):
+              if ref.startswith("//"):
+                  continue
+              path = ref.split("?")[0].split("#")[0].lstrip("/")
+              if not os.path.exists(path):
+                  fail.append(f"index.html references missing asset: {ref}")
+
+          # 6. The name must survive any rebuild.
+          if "Arslan Bisharat" not in src:
+              fail.append("index.html: name missing")
+
+          if fail:
+              print("VALIDATION FAILED")
+              for f in fail:
+                  print("  -", f)
+              sys.exit(1)
+
+          pubs = src.count('class="pub-title"')
+          print(f"OK: {pubs} publications, all assets present, no unclosed tags")
+          PY
+
+  deploy:
+    needs: validate
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - id: deployment
+        uses: actions/deploy-pages@v4
