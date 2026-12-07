@@ -1,17 +1,27 @@
----
-layout: prompt
-title: 404 - Page Not Found
-permalink: /404.html
----
-<div class="text-center mt-5">
-    <h1 class="display-4 font-weight-bold">404</h1>
-    <p class="lead">Sorry, this page doesn't exist or has been moved.</p>
-    <p class="text-muted">If you followed a link and ended up here, please let us know.</p>
-    <p>
-        <a href="{{ '/' | relative_url }}" class="btn btn-outline-primary mr-2">Go Home</a>
-        <a href="mailto:marslan@cs.luc.edu" class="btn btn-outline-secondary">Report this issue</a>
-    </p>
-    <p class="text-muted small mt-4">
-        You can reach out to <a href="mailto:marslan@cs.luc.edu">marslan@cs.luc.edu</a> to report this broken link.
-    </p>
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Page not found</title>
+<style>
+  body {
+    font-family: Tahoma, Geneva, sans-serif;
+    color: #333; background: #fff;
+    display: flex; align-items: center; justify-content: center;
+    min-height: 100vh; margin: 0; padding: 20px;
+    text-align: center;
+  }
+  h1 { font-size: 2rem; color: #5a0722; margin: 0 0 8px; }
+  p { color: #666; margin: 0 0 20px; }
+  a { color: #5a0722; font-weight: bold; }
+</style>
+</head>
+<body>
+  <div>
+    <h1>Page not found</h1>
+    <p>That page doesn't exist.</p>
+    <p><a href="/">Back to the homepage</a></p>
+  </div>
+</body>
+</html>
