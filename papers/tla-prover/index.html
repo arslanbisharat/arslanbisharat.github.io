@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TLA-Prover: Verifiable TLA+ Specification Synthesis via Preference-Optimized Low-Rank Adaptation | Arslan Bisharat</title>
+<meta name="description" content="TLA+ is a formal specification language for verifying distributed systems and safety-critical protocols. Large language models (LLMs) frequently produce...">
+<link rel="canonical" href="https://marslan.cs.luc.edu/papers/tla-prover/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="TLA-Prover: Verifiable TLA+ Specification Synthesis via Preference-Optimized Low-Rank Adaptation">
+<meta property="og:url" content="https://marslan.cs.luc.edu/papers/tla-prover/">
+<meta property="og:image" content="https://marslan.cs.luc.edu/assets/images/pubs/tla-prover.webp">
+<link rel="stylesheet" href="/assets/paper.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "@id": "https://marslan.cs.luc.edu/papers/tla-prover/",
+ "url": "https://marslan.cs.luc.edu/papers/tla-prover/",
+ "name": "TLA-Prover: Verifiable TLA+ Specification Synthesis via Preference-Optimized Low-Rank Adaptation",
+ "headline": "TLA-Prover: Verifiable TLA+ Specification Synthesis via Preference-Optimized Low-Rank Adaptation",
+ "abstract": "TLA+ is a formal specification language for verifying distributed systems and safety-critical protocols. Large language models (LLMs) frequently produce TLA+ specifications that fail the TLC model checker for semantic reasons. Across 25 LLMs, the best public baseline is 26.6% syntactic parse and 8.6% semantic model-check. We present TLA-Prover, a 20-billion-parameter model for TLA+ specification synthesis. Training combines supervised fine-tuning (SFT) on verified examples with repair-based group-relative policy optimization (GRPO). In the GRPO stage, the model learns to fix its own rejected specifications. We also train a direct preference optimization (DPO) variant from the same SFT checkpoint as an ablation. TLC provides the reward signal directly, with no learned reward model. Four tiers grade each output: Bronze (parses), Silver (no warnings), Gold (passes TLC), and Diamond. To reach Diamond, the model's correctness property is automatically altered in a small way; TLC must then detect a violation. If TLC still passes, the property was always-true and contributes nothing; the output fails Diamond. TLA-Prover reaches 9/30 (i.e. pass@1 = 30%) at both Gold and Diamond on a held-out 30-problem benchmark. This is roughly 3.5x the 8.6% untuned baseline. The DPO variant reaches 20% at Diamond. Gold and Diamond coincide at every checkpoint; this prevents the trivial-property failure mode.",
+ "datePublished": "2026",
+ "image": "https://marslan.cs.luc.edu/assets/images/pubs/tla-prover.webp",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "E. Spencer"
+  },
+  {
+   "@id": "https://marslan.cs.luc.edu/#person",
+   "@type": "Person",
+   "name": "Arslan Bisharat",
+   "url": "https://marslan.cs.luc.edu/"
+  },
+  {
+   "@type": "Person",
+   "name": "B. Ortiz"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Nazari"
+  },
+  {
+   "@type": "Person",
+   "name": "K. Bhadauria"
+  },
+  {
+   "@type": "Person",
+   "name": "T. Wang"
+  },
+  {
+   "@type": "Person",
+   "name": "G. Thiruvathukal"
+  },
+  {
+   "@type": "Person",
+   "name": "K. Läufer"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Abuhamad"
+  }
+ ],
+ "isPartOf": {
+  "@type": "CreativeWork",
+  "name": "21st International Conference on Software Technologies (ICSOFT), 2026"
+ },
+ "sameAs": "https://arxiv.org/abs/2606.06133"
+}
+</script>
+</head>
+<body>
+<header>
+  <a href="/">Arslan <span>Bisharat</span></a>
+  <a class="back" href="/#publications">All publications</a>
+</header>
+<main>
+  <h1>TLA-Prover: Verifiable TLA+ Specification Synthesis via Preference-Optimized Low-Rank Adaptation</h1>
+  <p class="authors">E. Spencer, <strong>A. Bisharat</strong>, B. Ortiz, M. Nazari, K. Bhadauria, T. Wang, G. Thiruvathukal, K. Läufer, M. Abuhamad</p>
+  <p class="venue">21st International Conference on Software Technologies (ICSOFT), 2026</p>
+  <div class="btns">
+    <a href="https://arxiv.org/pdf/2606.06133" target="_blank" rel="noopener">PDF</a>
+    <a href="#cite">Cite</a>
+    <a href="https://arxiv.org/abs/2606.06133" target="_blank" rel="noopener">View on arXiv</a>
+  </div>
+  <figure>
+    <a href="/assets/images/pubs/tla-prover.webp?v=2" target="_blank" rel="noopener"><img src="/assets/images/pubs/tla-prover.webp?v=2" alt="How TLA-Prover is trained with feedback from the TLA+ tools, then graded in four tiers."></a>
+    <figcaption>How TLA-Prover is trained with feedback from the TLA+ tools, then graded in four tiers.</figcaption>
+  </figure>
+  <h2>Abstract</h2>
+  <p class="abstract">TLA+ is a formal specification language for verifying distributed systems and safety-critical protocols. Large language models (LLMs) frequently produce TLA+ specifications that fail the TLC model checker for semantic reasons. Across 25 LLMs, the best public baseline is 26.6% syntactic parse and 8.6% semantic model-check. We present TLA-Prover, a 20-billion-parameter model for TLA+ specification synthesis. Training combines supervised fine-tuning (SFT) on verified examples with repair-based group-relative policy optimization (GRPO). In the GRPO stage, the model learns to fix its own rejected specifications. We also train a direct preference optimization (DPO) variant from the same SFT checkpoint as an ablation. TLC provides the reward signal directly, with no learned reward model. Four tiers grade each output: Bronze (parses), Silver (no warnings), Gold (passes TLC), and Diamond. To reach Diamond, the model's correctness property is automatically altered in a small way; TLC must then detect a violation. If TLC still passes, the property was always-true and contributes nothing; the output fails Diamond. TLA-Prover reaches 9/30 (i.e. pass@1 = 30%) at both Gold and Diamond on a held-out 30-problem benchmark. This is roughly 3.5x the 8.6% untuned baseline. The DPO variant reaches 20% at Diamond. Gold and Diamond coincide at every checkpoint; this prevents the trivial-property failure mode.</p>
+  <h2>PDF</h2>
+  <iframe src="https://arxiv.org/pdf/2606.06133" title="PDF: TLA-Prover: Verifiable TLA+ Specification Synthesis via Preference-Optimized Low-Rank Adaptation" loading="lazy"></iframe>
+  <p class="note">If the PDF does not show, <a href="https://arxiv.org/pdf/2606.06133" target="_blank" rel="noopener">open it in a new tab</a>.</p>
+  <h2 id="cite">Cite</h2>
+  <pre id="bib">@inproceedings{spencer2026tlaprover,
+  title     = {TLA-Prover: Verifiable TLA+ Specification Synthesis via
+               Preference-Optimized Low-Rank Adaptation},
+  author    = {Spencer, E. and Bisharat, A. and Ortiz, B. and Nazari, M.
+               and Bhadauria, K. and Wang, T. and Thiruvathukal, G.
+               and Läufer, K. and Abuhamad, M.},
+  booktitle = {21st International Conference on Software Technologies (ICSOFT)},
+  year      = {2026}
+}</pre>
+  <button type="button" id="copy">Copy</button>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  navigator.clipboard.writeText(document.getElementById('bib').textContent).then(function () {
+    b.textContent = 'Copied!';
+    setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+  });
+});
+</script>
+</body>
+</html>

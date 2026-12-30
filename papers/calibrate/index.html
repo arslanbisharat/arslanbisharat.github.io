@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calibrate, Don't Retrain: Decomposing the Value of Annotator Disagreement in Cyberbullying Severity Prediction | Arslan Bisharat</title>
+<meta name="description" content="Models that predict the severity of cyberbullying help moderators decide how to act on a comment. Such models are typically trained on data labeled by...">
+<link rel="canonical" href="https://marslan.cs.luc.edu/papers/calibrate/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Calibrate, Don&#x27;t Retrain: Decomposing the Value of Annotator Disagreement in Cyberbullying Severity Prediction">
+<meta property="og:url" content="https://marslan.cs.luc.edu/papers/calibrate/">
+<meta property="og:image" content="https://marslan.cs.luc.edu/assets/images/pubs/calibrate.webp">
+<link rel="stylesheet" href="/assets/paper.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "@id": "https://marslan.cs.luc.edu/papers/calibrate/",
+ "url": "https://marslan.cs.luc.edu/papers/calibrate/",
+ "name": "Calibrate, Don't Retrain: Decomposing the Value of Annotator Disagreement in Cyberbullying Severity Prediction",
+ "headline": "Calibrate, Don't Retrain: Decomposing the Value of Annotator Disagreement in Cyberbullying Severity Prediction",
+ "abstract": "Models that predict the severity of cyberbullying help moderators decide how to act on a comment. Such models are typically trained on data labeled by multiple human annotators. When those annotators disagree, their labels are commonly collapsed into a single majority vote. This discards information about the underlying disagreement. We examine the cost of this practice for predicting cyberbullying severity, a subjective judgment on which annotators disagree heavily. In the corpus we study, all 5 annotators assigned the same severity label to only 4.1% of comments. We ask how well models predict severity and what limits them (RQ1), how much of the annotators' label distribution a model can recover through calibration (RQ2), and whether a model's uncertainty shows which comments annotators will disagree on (RQ3). We find 3 main results: (1) Accuracy against the majority label barely tells competent models apart: 2 models with similar accuracy can differ greatly in how well they match the distribution of annotator judgments. (2) Calibrating an existing model captures most of the improvement without retraining. Most of this gain comes from correcting the model's overconfidence and needs no label distributions. Fitting the calibration to the label distributions helps further. Training on them adds a small gain. (3) Model uncertainty barely tracks where annotators disagree, so a model's own uncertainty cannot flag contested comments ahead of time. Preserving annotator disagreement is therefore both useful and inexpensive.",
+ "datePublished": "2026",
+ "image": "https://marslan.cs.luc.edu/assets/images/pubs/calibrate.webp",
+ "author": [
+  {
+   "@id": "https://marslan.cs.luc.edu/#person",
+   "@type": "Person",
+   "name": "Arslan Bisharat",
+   "url": "https://marslan.cs.luc.edu/"
+  },
+  {
+   "@type": "Person",
+   "name": "K. Skees"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Sandoval Madrigal"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Nazari"
+  },
+  {
+   "@type": "Person",
+   "name": "A. Khan"
+  },
+  {
+   "@type": "Person",
+   "name": "D.L. Hall"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Abuhamad"
+  },
+  {
+   "@type": "Person",
+   "name": "Y.N. Silva"
+  }
+ ],
+ "isPartOf": {
+  "@type": "CreativeWork",
+  "name": "arXiv preprint arXiv:2611.15010, 2026"
+ },
+ "sameAs": "https://arxiv.org/abs/2611.15010"
+}
+</script>
+</head>
+<body>
+<header>
+  <a href="/">Arslan <span>Bisharat</span></a>
+  <a class="back" href="/#publications">All publications</a>
+</header>
+<main>
+  <h1>Calibrate, Don't Retrain: Decomposing the Value of Annotator Disagreement in Cyberbullying Severity Prediction</h1>
+  <p class="authors"><strong>A. Bisharat</strong>, K. Skees, M. Sandoval Madrigal, M. Nazari, A. Khan, D.L. Hall, M. Abuhamad, Y.N. Silva</p>
+  <p class="venue">arXiv preprint arXiv:2611.15010, 2026</p>
+  <div class="btns">
+    <a href="https://arxiv.org/pdf/2611.15010" target="_blank" rel="noopener">PDF</a>
+    <a href="#cite">Cite</a>
+    <a href="https://arxiv.org/abs/2611.15010" target="_blank" rel="noopener">View on arXiv</a>
+  </div>
+  <figure>
+    <a href="/assets/images/pubs/calibrate.webp?v=2" target="_blank" rel="noopener"><img src="/assets/images/pubs/calibrate.webp?v=2" alt="Confidence against accuracy for each training approach, and the distance to the annotators’ label distribution."></a>
+    <figcaption>Confidence against accuracy for each training approach, and the distance to the annotators’ label distribution.</figcaption>
+  </figure>
+  <h2>Abstract</h2>
+  <p class="abstract">Models that predict the severity of cyberbullying help moderators decide how to act on a comment. Such models are typically trained on data labeled by multiple human annotators. When those annotators disagree, their labels are commonly collapsed into a single majority vote. This discards information about the underlying disagreement. We examine the cost of this practice for predicting cyberbullying severity, a subjective judgment on which annotators disagree heavily. In the corpus we study, all 5 annotators assigned the same severity label to only 4.1% of comments. We ask how well models predict severity and what limits them (RQ1), how much of the annotators' label distribution a model can recover through calibration (RQ2), and whether a model's uncertainty shows which comments annotators will disagree on (RQ3). We find 3 main results: (1) Accuracy against the majority label barely tells competent models apart: 2 models with similar accuracy can differ greatly in how well they match the distribution of annotator judgments. (2) Calibrating an existing model captures most of the improvement without retraining. Most of this gain comes from correcting the model's overconfidence and needs no label distributions. Fitting the calibration to the label distributions helps further. Training on them adds a small gain. (3) Model uncertainty barely tracks where annotators disagree, so a model's own uncertainty cannot flag contested comments ahead of time. Preserving annotator disagreement is therefore both useful and inexpensive.</p>
+  <h2>PDF</h2>
+  <iframe src="https://arxiv.org/pdf/2611.15010" title="PDF: Calibrate, Don&#x27;t Retrain: Decomposing the Value of Annotator Disagreement in Cyberbullying Severity Prediction" loading="lazy"></iframe>
+  <p class="note">If the PDF does not show, <a href="https://arxiv.org/pdf/2611.15010" target="_blank" rel="noopener">open it in a new tab</a>.</p>
+  <h2 id="cite">Cite</h2>
+  <pre id="bib">@article{bisharat2026calibrate,
+  title     = {Calibrate, Don&#x27;t Retrain: Decomposing the Value of Annotator
+               Disagreement in Cyberbullying Severity Prediction},
+  author    = {Bisharat, A. and Skees, K. and Sandoval Madrigal, M. and Nazari, M.
+               and Khan, A. and Hall, D.L. and Abuhamad, M. and Silva, Y.N.},
+  journal   = {arXiv preprint arXiv:2611.15010},
+  year      = {2026}
+}</pre>
+  <button type="button" id="copy">Copy</button>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  navigator.clipboard.writeText(document.getElementById('bib').textContent).then(function () {
+    b.textContent = 'Copied!';
+    setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+  });
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpectrumNet: Detecting LGBTQ+ Cyberbullying with Dynamic Context-Aware Attention | Arslan Bisharat</title>
+<meta name="description" content="Cyberbullying remains a critical societal issue, with LGBTQ+ individuals disproportionately affected. Although previous work proposed general...">
+<link rel="canonical" href="https://marslan.cs.luc.edu/papers/spectrumnet/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SpectrumNet: Detecting LGBTQ+ Cyberbullying with Dynamic Context-Aware Attention">
+<meta property="og:url" content="https://marslan.cs.luc.edu/papers/spectrumnet/">
+<meta property="og:image" content="https://marslan.cs.luc.edu/assets/images/pubs/spectrumnet.webp">
+<link rel="stylesheet" href="/assets/paper.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "@id": "https://marslan.cs.luc.edu/papers/spectrumnet/",
+ "url": "https://marslan.cs.luc.edu/papers/spectrumnet/",
+ "name": "SpectrumNet: Detecting LGBTQ+ Cyberbullying with Dynamic Context-Aware Attention",
+ "headline": "SpectrumNet: Detecting LGBTQ+ Cyberbullying with Dynamic Context-Aware Attention",
+ "abstract": "Cyberbullying remains a critical societal issue, with LGBTQ+ individuals disproportionately affected. Although previous work proposed general cyberbullying detection models, LGBTQ+-targeted cyberbullying detection remains relatively unexplored. SpectrumNet, a novel transformer-based model introduced in this paper, goes beyond conventional cyberbullying detection by adding conversational context and identity-aware modeling. SpectrumNet freezes the RoBERTa backbone and adds three key components: a hierarchical attention network to capture linguistic nuance, a GRU-based encoder to better capture comment history, and a dynamic fusion module to effectively weigh contextual signals. To address dataset imbalance, we apply focal loss and weighted sampling. Trained on a large, annotated Instagram dataset, SpectrumNet effectively differentiates between non-bullying, general bullying, and LGBTQ+-targeted bullying. In particular, it achieves strong recall on targeted content and excels at detecting subtle forms of discrimination often missed in isolation but evident within threaded interactions.",
+ "datePublished": "2026",
+ "image": "https://marslan.cs.luc.edu/assets/images/pubs/spectrumnet.webp",
+ "author": [
+  {
+   "@id": "https://marslan.cs.luc.edu/#person",
+   "@type": "Person",
+   "name": "Arslan Bisharat",
+   "url": "https://marslan.cs.luc.edu/"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Sandoval"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Nazari"
+  },
+  {
+   "@type": "Person",
+   "name": "D. Hall"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Abuhamad"
+  },
+  {
+   "@type": "Person",
+   "name": "Y. Silva"
+  }
+ ],
+ "isPartOf": {
+  "@type": "CreativeWork",
+  "name": "Proceedings of the International AAAI Conference on Web and Social Media (ICWSM), 20(1), 276-290, 2026"
+ },
+ "sameAs": "https://doi.org/10.1609/icwsm.v20i1.42638"
+}
+</script>
+</head>
+<body>
+<header>
+  <a href="/">Arslan <span>Bisharat</span></a>
+  <a class="back" href="/#publications">All publications</a>
+</header>
+<main>
+  <h1>SpectrumNet: Detecting LGBTQ+ Cyberbullying with Dynamic Context-Aware Attention</h1>
+  <p class="authors"><strong>A. Bisharat</strong>, M. Sandoval, M. Nazari, D. Hall, M. Abuhamad, Y. Silva</p>
+  <p class="venue">Proceedings of the International AAAI Conference on Web and Social Media (ICWSM), 20(1), 276-290, 2026</p>
+  <div class="btns">
+    <a href="https://ysilva.cs.luc.edu/BullyBlocker/documents/SpectrumNet-ICWSM26.pdf" target="_blank" rel="noopener">PDF</a>
+    <a href="#cite">Cite</a>
+    <a href="https://doi.org/10.1609/icwsm.v20i1.42638" target="_blank" rel="noopener">View on AAAI</a>
+  </div>
+  <figure>
+    <a href="/assets/images/pubs/spectrumnet.webp?v=2" target="_blank" rel="noopener"><img src="/assets/images/pubs/spectrumnet.webp?v=2" alt="The SpectrumNet architecture, from a post and its comments to a prediction."></a>
+    <figcaption>The SpectrumNet architecture, from a post and its comments to a prediction.</figcaption>
+  </figure>
+  <h2>Abstract</h2>
+  <p class="abstract">Cyberbullying remains a critical societal issue, with LGBTQ+ individuals disproportionately affected. Although previous work proposed general cyberbullying detection models, LGBTQ+-targeted cyberbullying detection remains relatively unexplored. SpectrumNet, a novel transformer-based model introduced in this paper, goes beyond conventional cyberbullying detection by adding conversational context and identity-aware modeling. SpectrumNet freezes the RoBERTa backbone and adds three key components: a hierarchical attention network to capture linguistic nuance, a GRU-based encoder to better capture comment history, and a dynamic fusion module to effectively weigh contextual signals. To address dataset imbalance, we apply focal loss and weighted sampling. Trained on a large, annotated Instagram dataset, SpectrumNet effectively differentiates between non-bullying, general bullying, and LGBTQ+-targeted bullying. In particular, it achieves strong recall on targeted content and excels at detecting subtle forms of discrimination often missed in isolation but evident within threaded interactions.</p>
+  <h2>PDF</h2>
+  <iframe src="https://ysilva.cs.luc.edu/BullyBlocker/documents/SpectrumNet-ICWSM26.pdf" title="PDF: SpectrumNet: Detecting LGBTQ+ Cyberbullying with Dynamic Context-Aware Attention" loading="lazy"></iframe>
+  <p class="note">If the PDF does not show, <a href="https://ysilva.cs.luc.edu/BullyBlocker/documents/SpectrumNet-ICWSM26.pdf" target="_blank" rel="noopener">open it in a new tab</a>.</p>
+  <h2 id="cite">Cite</h2>
+  <pre id="bib">@article{bisharat2026spectrumnet,
+  title   = {SpectrumNet: Detecting LGBTQ+ Cyberbullying with
+             Dynamic Context-Aware Attention},
+  author  = {Bisharat, A. and Sandoval, M. and Nazari, M.
+             and Hall, D. and Abuhamad, M. and Silva, Y.},
+  journal = {Proceedings of the International AAAI Conference on Web
+             and Social Media},
+  volume  = {20},
+  number  = {1},
+  pages   = {276--290},
+  year    = {2026}
+}</pre>
+  <button type="button" id="copy">Copy</button>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  navigator.clipboard.writeText(document.getElementById('bib').textContent).then(function () {
+    b.textContent = 'Copied!';
+    setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+  });
+});
+</script>
+</body>
+</html>

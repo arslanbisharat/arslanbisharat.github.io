@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can LLMs Write Correct TLA+ Specifications? Evaluating Natural-Language-to-TLA+ Generation | Arslan Bisharat</title>
+<meta name="description" content="TLA+ has supported industrial verification at companies such as Amazon and Microsoft, yet writing correct TLA+ specifications from natural language still...">
+<link rel="canonical" href="https://marslan.cs.luc.edu/papers/tla-llm/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Can LLMs Write Correct TLA+ Specifications? Evaluating Natural-Language-to-TLA+ Generation">
+<meta property="og:url" content="https://marslan.cs.luc.edu/papers/tla-llm/">
+<meta property="og:image" content="https://marslan.cs.luc.edu/assets/images/pubs/tla-llm.svg">
+<link rel="stylesheet" href="/assets/paper.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "@id": "https://marslan.cs.luc.edu/papers/tla-llm/",
+ "url": "https://marslan.cs.luc.edu/papers/tla-llm/",
+ "name": "Can LLMs Write Correct TLA+ Specifications? Evaluating Natural-Language-to-TLA+ Generation",
+ "headline": "Can LLMs Write Correct TLA+ Specifications? Evaluating Natural-Language-to-TLA+ Generation",
+ "abstract": "TLA+ has supported industrial verification at companies such as Amazon and Microsoft, yet writing correct TLA+ specifications from natural language still requires time and expertise, which limits adoption. LLMs show promise, but no prior study measures whether they produce semantically correct TLA+ specifications from natural language. This paper presents the first systematic evaluation of LLM-based TLA+ specification synthesis from natural language. Our study evaluates 30 LLMs across eight families on a curated dataset of 205 TLA+ specifications: 25 open-weight models across four prompting strategies (2,600 runs) and 5 proprietary models under few-shot prompting (130 runs), all validated by the SANY parser and TLC model checker. LLMs achieve up to 26.6% syntactic correctness but only 8.6% semantic correctness, with successes exclusive to progressive prompting. Results show that model size does not predict quality, e.g., DeepSeek r1:8b outperforms its 70B variant across all strategies, which suggests the importance of reasoning alignment for formal languages. Code-specialized models consistently underperform due to negative transfer from mainstream language training. We identify five recurring hallucination categories, all traceable to specific training data biases. These results suggest that current LLMs do not generate reliable TLA+ specifications without expert oversight. We release the evaluation framework, code, and dataset to support reproducibility and future research.",
+ "datePublished": "2026",
+ "image": "https://marslan.cs.luc.edu/assets/images/pubs/tla-llm.svg",
+ "author": [
+  {
+   "@id": "https://marslan.cs.luc.edu/#person",
+   "@type": "Person",
+   "name": "Arslan Bisharat",
+   "url": "https://marslan.cs.luc.edu/"
+  },
+  {
+   "@type": "Person",
+   "name": "B. Ortiz"
+  },
+  {
+   "@type": "Person",
+   "name": "E. Spencer"
+  },
+  {
+   "@type": "Person",
+   "name": "K. Bhadauria"
+  },
+  {
+   "@type": "Person",
+   "name": "T. Wang"
+  },
+  {
+   "@type": "Person",
+   "name": "G. Thiruvathukal"
+  },
+  {
+   "@type": "Person",
+   "name": "K. Läufer"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Abuhamad"
+  }
+ ],
+ "isPartOf": {
+  "@type": "CreativeWork",
+  "name": "21st International Conference on Software Technologies (ICSOFT), 2026"
+ },
+ "sameAs": "https://arxiv.org/abs/2606.05792"
+}
+</script>
+</head>
+<body>
+<header>
+  <a href="/">Arslan <span>Bisharat</span></a>
+  <a class="back" href="/#publications">All publications</a>
+</header>
+<main>
+  <h1>Can LLMs Write Correct TLA+ Specifications? Evaluating Natural-Language-to-TLA+ Generation</h1>
+  <p class="authors"><strong>A. Bisharat</strong>, B. Ortiz, E. Spencer, K. Bhadauria, T. Wang, G. Thiruvathukal, K. Läufer, M. Abuhamad</p>
+  <p class="venue">21st International Conference on Software Technologies (ICSOFT), 2026</p>
+  <div class="btns">
+    <a href="https://arxiv.org/pdf/2606.05792" target="_blank" rel="noopener">PDF</a>
+    <a href="#cite">Cite</a>
+    <a href="https://arxiv.org/abs/2606.05792" target="_blank" rel="noopener">View on arXiv</a>
+  </div>
+  <figure>
+    <a href="/assets/images/pubs/tla-llm.svg?v=2" target="_blank" rel="noopener"><img src="/assets/images/pubs/tla-llm.svg?v=2" alt="Specifications that parse against those that are correct, by prompting strategy. Averages over 25 open-weight models, plotted from the paper’s results table."></a>
+    <figcaption>Specifications that parse against those that are correct, by prompting strategy. Averages over 25 open-weight models, plotted from the paper’s results table.</figcaption>
+  </figure>
+  <h2>Abstract</h2>
+  <p class="abstract">TLA+ has supported industrial verification at companies such as Amazon and Microsoft, yet writing correct TLA+ specifications from natural language still requires time and expertise, which limits adoption. LLMs show promise, but no prior study measures whether they produce semantically correct TLA+ specifications from natural language. This paper presents the first systematic evaluation of LLM-based TLA+ specification synthesis from natural language. Our study evaluates 30 LLMs across eight families on a curated dataset of 205 TLA+ specifications: 25 open-weight models across four prompting strategies (2,600 runs) and 5 proprietary models under few-shot prompting (130 runs), all validated by the SANY parser and TLC model checker. LLMs achieve up to 26.6% syntactic correctness but only 8.6% semantic correctness, with successes exclusive to progressive prompting. Results show that model size does not predict quality, e.g., DeepSeek r1:8b outperforms its 70B variant across all strategies, which suggests the importance of reasoning alignment for formal languages. Code-specialized models consistently underperform due to negative transfer from mainstream language training. We identify five recurring hallucination categories, all traceable to specific training data biases. These results suggest that current LLMs do not generate reliable TLA+ specifications without expert oversight. We release the evaluation framework, code, and dataset to support reproducibility and future research.</p>
+  <h2>PDF</h2>
+  <iframe src="https://arxiv.org/pdf/2606.05792" title="PDF: Can LLMs Write Correct TLA+ Specifications? Evaluating Natural-Language-to-TLA+ Generation" loading="lazy"></iframe>
+  <p class="note">If the PDF does not show, <a href="https://arxiv.org/pdf/2606.05792" target="_blank" rel="noopener">open it in a new tab</a>.</p>
+  <h2 id="cite">Cite</h2>
+  <pre id="bib">@inproceedings{bisharat2026tlaeval,
+  title     = {Can LLMs Write Correct TLA+ Specifications? Evaluating
+               Natural-Language-to-TLA+ Generation},
+  author    = {Bisharat, A. and Ortiz, B. and Spencer, E. and Bhadauria, K.
+               and Wang, T. and Thiruvathukal, G. and Läufer, K. and Abuhamad, M.},
+  booktitle = {21st International Conference on Software Technologies (ICSOFT)},
+  year      = {2026}
+}</pre>
+  <button type="button" id="copy">Copy</button>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  navigator.clipboard.writeText(document.getElementById('bib').textContent).then(function () {
+    b.textContent = 'Copied!';
+    setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+  });
+});
+</script>
+</body>
+</html>

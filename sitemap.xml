@@ -1,4 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://marslan.cs.luc.edu/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/spillover/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/roles/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/spectrumnet/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/tla-llm/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/tla-prover/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/tla-bench/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/finance/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/mediation/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/dirty-set/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/calibrate/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/alias/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/babel-fl/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/lung-ev/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/thesis/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/ids/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/visual-sentiment/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/lgbtq-detect/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/vehicles/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/neonatal/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://marslan.cs.luc.edu/papers/data-access/</loc><lastmod>2026-12-29</lastmod></url>
 </urlset>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evaluating Financial Sentiment in the Age of AI | Arslan Bisharat</title>
+<meta name="description" content="Financial sentiment measures are widely used in empirical finance, but it remains unclear whether general-purpose large language models (LLMs) improve on...">
+<link rel="canonical" href="https://marslan.cs.luc.edu/papers/finance/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Evaluating Financial Sentiment in the Age of AI">
+<meta property="og:url" content="https://marslan.cs.luc.edu/papers/finance/">
+<meta property="og:image" content="https://marslan.cs.luc.edu/assets/images/pubs/finance.webp">
+<link rel="stylesheet" href="/assets/paper.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "@id": "https://marslan.cs.luc.edu/papers/finance/",
+ "url": "https://marslan.cs.luc.edu/papers/finance/",
+ "name": "Evaluating Financial Sentiment in the Age of AI",
+ "headline": "Evaluating Financial Sentiment in the Age of AI",
+ "abstract": "Financial sentiment measures are widely used in empirical finance, but it remains unclear whether general-purpose large language models (LLMs) improve on existing finance-specific methods. This paper evaluates twelve sentiment models, including dictionary-based methods, finance-specific transformers, and open-source LLMs, using two criteria: linguistic validity and economic validity. We find that general-purpose LLMs achieve classification performance comparable to finance-specific transformer models without task-specific fine-tuning. However, higher classification accuracy does not translate into stronger economic relationships. Several models produce sentiment measures that are significantly associated with earnings surprises, but none is significantly associated with next-day stock returns. Model performance is strongest for announcements with large earnings beats or misses and substantially weaker for announcements with more moderate earnings surprises. These findings suggest that financial sentiment captures information about firms' economic performance but has limited ability to explain short-run market reactions.",
+ "datePublished": "2026",
+ "image": "https://marslan.cs.luc.edu/assets/images/pubs/finance.webp",
+ "author": [
+  {
+   "@id": "https://marslan.cs.luc.edu/#person",
+   "@type": "Person",
+   "name": "Arslan Bisharat",
+   "url": "https://marslan.cs.luc.edu/"
+  },
+  {
+   "@type": "Person",
+   "name": "O. Hean"
+  }
+ ],
+ "isPartOf": {
+  "@type": "CreativeWork",
+  "name": "Preprint, 2026"
+ },
+ "sameAs": "https://doi.org/10.2139/ssrn.7177498"
+}
+</script>
+</head>
+<body>
+<header>
+  <a href="/">Arslan <span>Bisharat</span></a>
+  <a class="back" href="/#publications">All publications</a>
+</header>
+<main>
+  <h1>Evaluating Financial Sentiment in the Age of AI</h1>
+  <p class="authors"><strong>A. Bisharat</strong>, O. Hean</p>
+  <p class="venue">Preprint, 2026</p>
+  <div class="btns">
+    <a href="https://doi.org/10.2139/ssrn.7177498" target="_blank" rel="noopener">PDF</a>
+    <a href="#cite">Cite</a>
+    <a href="https://doi.org/10.2139/ssrn.7177498" target="_blank" rel="noopener">View on SSRN</a>
+  </div>
+  <figure>
+    <a href="/assets/images/pubs/finance.webp?v=2" target="_blank" rel="noopener"><img src="/assets/images/pubs/finance.webp?v=2" alt="Directional accuracy and rank correlation of sentiment models, by size of earnings surprise."></a>
+    <figcaption>Directional accuracy and rank correlation of sentiment models, by size of earnings surprise.</figcaption>
+  </figure>
+  <h2>Abstract</h2>
+  <p class="abstract">Financial sentiment measures are widely used in empirical finance, but it remains unclear whether general-purpose large language models (LLMs) improve on existing finance-specific methods. This paper evaluates twelve sentiment models, including dictionary-based methods, finance-specific transformers, and open-source LLMs, using two criteria: linguistic validity and economic validity. We find that general-purpose LLMs achieve classification performance comparable to finance-specific transformer models without task-specific fine-tuning. However, higher classification accuracy does not translate into stronger economic relationships. Several models produce sentiment measures that are significantly associated with earnings surprises, but none is significantly associated with next-day stock returns. Model performance is strongest for announcements with large earnings beats or misses and substantially weaker for announcements with more moderate earnings surprises. These findings suggest that financial sentiment captures information about firms' economic performance but has limited ability to explain short-run market reactions.</p>
+  <h2>PDF</h2>
+  <p>SSRN does not allow its PDF to be shown on other sites. <a href="https://doi.org/10.2139/ssrn.7177498" target="_blank" rel="noopener">Read the paper on SSRN</a>.</p>
+  <h2 id="cite">Cite</h2>
+  <pre id="bib">@article{bisharat2026finsentiment,
+  title   = {Evaluating Financial Sentiment in the Age of AI},
+  author  = {Bisharat, Arslan and Hean, Oudom},
+  year    = {2026}
+}</pre>
+  <button type="button" id="copy">Copy</button>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  navigator.clipboard.writeText(document.getElementById('bib').textContent).then(function () {
+    b.textContent = 'Copied!';
+    setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+  });
+});
+</script>
+</body>
+</html>

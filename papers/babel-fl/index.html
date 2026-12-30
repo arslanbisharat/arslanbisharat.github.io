@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning | Arslan Bisharat</title>
+<meta name="description" content="Federated learning (FL) is mainly designed to train a single model architecture across many clients. An attacker who controls a few of these clients can...">
+<link rel="canonical" href="https://marslan.cs.luc.edu/papers/babel-fl/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning">
+<meta property="og:url" content="https://marslan.cs.luc.edu/papers/babel-fl/">
+<meta property="og:image" content="https://marslan.cs.luc.edu/assets/images/pubs/babel-fl.webp">
+<link rel="stylesheet" href="/assets/paper.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "@id": "https://marslan.cs.luc.edu/papers/babel-fl/",
+ "url": "https://marslan.cs.luc.edu/papers/babel-fl/",
+ "name": "Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning",
+ "headline": "Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning",
+ "abstract": "Federated learning (FL) is mainly designed to train a single model architecture across many clients. An attacker who controls a few of these clients can inject a backdoor into the global update, which every client then receives. Robust aggregation defenses attempt to counter this threat by inspecting client updates using metrics such as norms, similarity, and pairwise distances. However, these metrics often fail to distinguish malicious from benign updates because a poisoned update can be statistically indistinguishable from a benign one. A backdoor reaches every client because all clients compute their features with the same backbone, so a trigger changes every client's features in the same way. We introduce Babel-FL, an FL design in which the server partitions the clients into groups and assigns each group a different pretrained backbone. Clients keep their backbone frozen, and all clients train and share a single classification head, the final layer that maps features to classes. The backbones produce embeddings of the same size, but each encodes the same input in a distinct feature representation. Therefore, a backdoor learned through the attackers' backbones does not transfer to clients on other backbones. We evaluate Babel-FL with twelve ImageNet backbones, fifty clients (ten malicious), seven datasets, and six data- and model-poisoning attacks. The baseline is a single backbone under FedAvg and eight defense methods. In this setting, BadNets and the update-scaling attacks reach an attack success rate (ASR) of 64-100%, and no defense method stops all six attacks. In Babel-FL with plain FedAvg, the ASR of benign clients on attacker-free backbones exceeds that of a poisoning-free run by at most 2.1 percentage points. Under update scaling, the gap is at most 5.0 percentage points. Benign clients that share a backbone with attackers remain exposed.",
+ "datePublished": "2026",
+ "image": "https://marslan.cs.luc.edu/assets/images/pubs/babel-fl.webp",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "M. Nazari"
+  },
+  {
+   "@id": "https://marslan.cs.luc.edu/#person",
+   "@type": "Person",
+   "name": "Arslan Bisharat",
+   "url": "https://marslan.cs.luc.edu/"
+  },
+  {
+   "@type": "Person",
+   "name": "K. Bhadauria"
+  },
+  {
+   "@type": "Person",
+   "name": "I. Al-Shaikhli"
+  },
+  {
+   "@type": "Person",
+   "name": "P.L. Dordal"
+  },
+  {
+   "@type": "Person",
+   "name": "Y. Silva"
+  },
+  {
+   "@type": "Person",
+   "name": "T. Abuhmed"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Abuhamad"
+  }
+ ],
+ "isPartOf": {
+  "@type": "CreativeWork",
+  "name": "arXiv preprint arXiv:2612.11932, 2026"
+ },
+ "sameAs": "https://arxiv.org/abs/2612.11932"
+}
+</script>
+</head>
+<body>
+<header>
+  <a href="/">Arslan <span>Bisharat</span></a>
+  <a class="back" href="/#publications">All publications</a>
+</header>
+<main>
+  <h1>Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning</h1>
+  <p class="authors">M. Nazari, <strong>A. Bisharat</strong>, K. Bhadauria, I. Al-Shaikhli, P.L. Dordal, Y. Silva, T. Abuhmed, M. Abuhamad</p>
+  <p class="venue">arXiv preprint arXiv:2612.11932, 2026</p>
+  <div class="btns">
+    <a href="https://arxiv.org/pdf/2612.11932" target="_blank" rel="noopener">PDF</a>
+    <a href="#cite">Cite</a>
+    <a href="https://arxiv.org/abs/2612.11932" target="_blank" rel="noopener">View on arXiv</a>
+  </div>
+  <figure>
+    <a href="/assets/images/pubs/babel-fl.webp?v=2" target="_blank" rel="noopener"><img src="/assets/images/pubs/babel-fl.webp?v=2" alt="(a) With one shared backbone, a backdoor reaches every client. (b) With different backbones, it stays contained."></a>
+    <figcaption>(a) With one shared backbone, a backdoor reaches every client. (b) With different backbones, it stays contained.</figcaption>
+  </figure>
+  <h2>Abstract</h2>
+  <p class="abstract">Federated learning (FL) is mainly designed to train a single model architecture across many clients. An attacker who controls a few of these clients can inject a backdoor into the global update, which every client then receives. Robust aggregation defenses attempt to counter this threat by inspecting client updates using metrics such as norms, similarity, and pairwise distances. However, these metrics often fail to distinguish malicious from benign updates because a poisoned update can be statistically indistinguishable from a benign one. A backdoor reaches every client because all clients compute their features with the same backbone, so a trigger changes every client's features in the same way. We introduce Babel-FL, an FL design in which the server partitions the clients into groups and assigns each group a different pretrained backbone. Clients keep their backbone frozen, and all clients train and share a single classification head, the final layer that maps features to classes. The backbones produce embeddings of the same size, but each encodes the same input in a distinct feature representation. Therefore, a backdoor learned through the attackers' backbones does not transfer to clients on other backbones. We evaluate Babel-FL with twelve ImageNet backbones, fifty clients (ten malicious), seven datasets, and six data- and model-poisoning attacks. The baseline is a single backbone under FedAvg and eight defense methods. In this setting, BadNets and the update-scaling attacks reach an attack success rate (ASR) of 64-100%, and no defense method stops all six attacks. In Babel-FL with plain FedAvg, the ASR of benign clients on attacker-free backbones exceeds that of a poisoning-free run by at most 2.1 percentage points. Under update scaling, the gap is at most 5.0 percentage points. Benign clients that share a backbone with attackers remain exposed.</p>
+  <h2>PDF</h2>
+  <iframe src="https://arxiv.org/pdf/2612.11932" title="PDF: Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning" loading="lazy"></iframe>
+  <p class="note">If the PDF does not show, <a href="https://arxiv.org/pdf/2612.11932" target="_blank" rel="noopener">open it in a new tab</a>.</p>
+  <h2 id="cite">Cite</h2>
+  <pre id="bib">@article{nazari2026babel,
+  title     = {Babel-FL: Backbone Heterogeneity Confines Backdoors in
+               Embedding-Level Federated Learning},
+  author    = {Nazari, M. and Bisharat, A. and Bhadauria, K. and Al-Shaikhli, I.
+               and Dordal, P.L. and Silva, Y. and Abuhmed, T. and Abuhamad, M.},
+  journal   = {arXiv preprint arXiv:2612.11932},
+  year      = {2026}
+}</pre>
+  <button type="button" id="copy">Copy</button>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  navigator.clipboard.writeText(document.getElementById('bib').textContent).then(function () {
+    b.textContent = 'Copied!';
+    setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+  });
+});
+</script>
+</body>
+</html>

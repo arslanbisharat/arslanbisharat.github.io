@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALIAS: Evaluating Performance and Memorization in LLM-Written TLA+ Specifications | Arslan Bisharat</title>
+<meta name="description" content="Memorization inflates the benchmark scores of large language models (LLMs), since a model can reproduce answers it saw in training. Researchers test for...">
+<link rel="canonical" href="https://marslan.cs.luc.edu/papers/alias/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ALIAS: Evaluating Performance and Memorization in LLM-Written TLA+ Specifications">
+<meta property="og:url" content="https://marslan.cs.luc.edu/papers/alias/">
+<meta property="og:image" content="https://marslan.cs.luc.edu/assets/images/pubs/alias.webp">
+<link rel="stylesheet" href="/assets/paper.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "@id": "https://marslan.cs.luc.edu/papers/alias/",
+ "url": "https://marslan.cs.luc.edu/papers/alias/",
+ "name": "ALIAS: Evaluating Performance and Memorization in LLM-Written TLA+ Specifications",
+ "headline": "ALIAS: Evaluating Performance and Memorization in LLM-Written TLA+ Specifications",
+ "abstract": "Memorization inflates the benchmark scores of large language models (LLMs), since a model can reproduce answers it saw in training. Researchers test for it with consistent identifier renaming (CIR), which gives every identifier in a task a new name, and treat a lower score on the renamed task as evidence of recall. We test this method on the Temporal Logic of Actions Plus (TLA+) language, whose model checker acts as an oracle by confirming whether a renamed task preserves the exact behaviors of the original. Across 111 TLA+-Bench tasks, renaming lowers the correctness of Claude Opus 4.8 from 28% to 18% and of GPT-5 from 9% to 7%. Most of this decrease comes from how the test grades, which requires exact names that most descriptions never state. Grading by behavior shrinks the decrease to about 3 percentage points for Opus 4.8 and to 0 for GPT-5. In two model families fine-tuned on disjoint halves of the tasks, renaming removes about half of the training gain in likelihood and costs 4.9 percentage points (Qwen) and 1.3 percentage points (Gemma) on unseen tasks. A lower score after renaming therefore mixes memorization, name-based grading, and the cost of new names.",
+ "datePublished": "2026",
+ "image": "https://marslan.cs.luc.edu/assets/images/pubs/alias.webp",
+ "author": [
+  {
+   "@id": "https://marslan.cs.luc.edu/#person",
+   "@type": "Person",
+   "name": "Arslan Bisharat",
+   "url": "https://marslan.cs.luc.edu/"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Nazari"
+  },
+  {
+   "@type": "Person",
+   "name": "K. Bhadauria"
+  },
+  {
+   "@type": "Person",
+   "name": "B. Ortiz"
+  },
+  {
+   "@type": "Person",
+   "name": "E. Spencer"
+  },
+  {
+   "@type": "Person",
+   "name": "B. Santos"
+  },
+  {
+   "@type": "Person",
+   "name": "T. Wang"
+  },
+  {
+   "@type": "Person",
+   "name": "G. Thiruvathukal"
+  },
+  {
+   "@type": "Person",
+   "name": "K. Läufer"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Abuhamad"
+  }
+ ],
+ "isPartOf": {
+  "@type": "CreativeWork",
+  "name": "arXiv preprint arXiv:2610.29767, 2026"
+ },
+ "sameAs": "https://arxiv.org/abs/2610.29767"
+}
+</script>
+</head>
+<body>
+<header>
+  <a href="/">Arslan <span>Bisharat</span></a>
+  <a class="back" href="/#publications">All publications</a>
+</header>
+<main>
+  <h1>ALIAS: Evaluating Performance and Memorization in LLM-Written TLA+ Specifications</h1>
+  <p class="authors"><strong>A. Bisharat</strong>, M. Nazari, K. Bhadauria, B. Ortiz, E. Spencer, B. Santos, T. Wang, G. Thiruvathukal, K. Läufer, M. Abuhamad</p>
+  <p class="venue">arXiv preprint arXiv:2610.29767, 2026</p>
+  <div class="btns">
+    <a href="https://arxiv.org/pdf/2610.29767" target="_blank" rel="noopener">PDF</a>
+    <a href="#cite">Cite</a>
+    <a href="https://arxiv.org/abs/2610.29767" target="_blank" rel="noopener">View on arXiv</a>
+  </div>
+  <figure>
+    <a href="/assets/images/pubs/alias.webp?v=2" target="_blank" rel="noopener"><img src="/assets/images/pubs/alias.webp?v=2" alt="Models do better on specifications they saw in training, and renaming lowers the score."></a>
+    <figcaption>Models do better on specifications they saw in training, and renaming lowers the score.</figcaption>
+  </figure>
+  <h2>Abstract</h2>
+  <p class="abstract">Memorization inflates the benchmark scores of large language models (LLMs), since a model can reproduce answers it saw in training. Researchers test for it with consistent identifier renaming (CIR), which gives every identifier in a task a new name, and treat a lower score on the renamed task as evidence of recall. We test this method on the Temporal Logic of Actions Plus (TLA+) language, whose model checker acts as an oracle by confirming whether a renamed task preserves the exact behaviors of the original. Across 111 TLA+-Bench tasks, renaming lowers the correctness of Claude Opus 4.8 from 28% to 18% and of GPT-5 from 9% to 7%. Most of this decrease comes from how the test grades, which requires exact names that most descriptions never state. Grading by behavior shrinks the decrease to about 3 percentage points for Opus 4.8 and to 0 for GPT-5. In two model families fine-tuned on disjoint halves of the tasks, renaming removes about half of the training gain in likelihood and costs 4.9 percentage points (Qwen) and 1.3 percentage points (Gemma) on unseen tasks. A lower score after renaming therefore mixes memorization, name-based grading, and the cost of new names.</p>
+  <h2>PDF</h2>
+  <iframe src="https://arxiv.org/pdf/2610.29767" title="PDF: ALIAS: Evaluating Performance and Memorization in LLM-Written TLA+ Specifications" loading="lazy"></iframe>
+  <p class="note">If the PDF does not show, <a href="https://arxiv.org/pdf/2610.29767" target="_blank" rel="noopener">open it in a new tab</a>.</p>
+  <h2 id="cite">Cite</h2>
+  <pre id="bib">@article{bisharat2026alias,
+  title     = {ALIAS: Evaluating Performance and Memorization in
+               LLM-Written TLA+ Specifications},
+  author    = {Bisharat, A. and Nazari, M. and Bhadauria, K. and Ortiz, B.
+               and Spencer, E. and Santos, B. and Wang, T.
+               and Thiruvathukal, G. and Läufer, K. and Abuhamad, M.},
+  journal   = {arXiv preprint arXiv:2610.29767},
+  year      = {2026}
+}</pre>
+  <button type="button" id="copy">Copy</button>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  navigator.clipboard.writeText(document.getElementById('bib').textContent).then(function () {
+    b.textContent = 'Copied!';
+    setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+  });
+});
+</script>
+</body>
+</html>

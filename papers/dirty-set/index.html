@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How the Dirty Set Moves: Characterizing Schedule Reuse in Incremental Sparse Matrix Multiplication | Arslan Bisharat</title>
+<meta name="description" content="Sparse matrices, in which most entries are zero, are central to scientific simulation, graph analytics and machine learning, and their multiplication with...">
+<link rel="canonical" href="https://marslan.cs.luc.edu/papers/dirty-set/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="How the Dirty Set Moves: Characterizing Schedule Reuse in Incremental Sparse Matrix Multiplication">
+<meta property="og:url" content="https://marslan.cs.luc.edu/papers/dirty-set/">
+<meta property="og:image" content="https://marslan.cs.luc.edu/assets/images/pubs/dirty-set.webp">
+<link rel="stylesheet" href="/assets/paper.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "@id": "https://marslan.cs.luc.edu/papers/dirty-set/",
+ "url": "https://marslan.cs.luc.edu/papers/dirty-set/",
+ "name": "How the Dirty Set Moves: Characterizing Schedule Reuse in Incremental Sparse Matrix Multiplication",
+ "headline": "How the Dirty Set Moves: Characterizing Schedule Reuse in Incremental Sparse Matrix Multiplication",
+ "abstract": "Sparse matrices, in which most entries are zero, are central to scientific simulation, graph analytics and machine learning, and their multiplication with dense inputs is a core parallel kernel. In many applications the matrix stays fixed while only a few input rows change per step, so the result can be updated from those rows alone, which we call the dirty set. Sparse kernels often add a second optimization based on the inspector-executor principle, in which a tiled schedule is prepared once and reused across calls. However, when this reuse remains profitable as the dirty set moves is not well characterized. In this paper, we show that retained tiled execution rarely beats direct CSC in incremental sparse matrix multiplication, although incremental execution itself remains highly profitable. Across 21 SuiteSparse matrices and controlled patterns of motion, a direct column-wise incremental update is 2.1-8.2x faster than the best of eight full-recomputation codes, among them Intel oneMKL and PyTorch. Yet the same direct update outperforms a tiled executor that retains tile preparation and caches assembled schedules in 779 of 837 workloads. Separating reuse into per-tile preparation and cached schedules shows that the benefit comes from preparation; extra cache capacity seldom helps because a tile set rarely returns after a different one has intervened. Tiling is faster only when tiles merge many entries into each output write, a structural property that we predicted before measurement and confirmed on four held-out matrices of the same family. These results show that the structure of the matrix and the motion of the dirty set, rather than the sophistication of the schedule, determine whether reuse is profitable. We anticipate that our methodology and guidelines will help developers decide when to build schedule reuse into incremental sparse runtimes.",
+ "datePublished": "2026",
+ "image": "https://marslan.cs.luc.edu/assets/images/pubs/dirty-set.webp",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "H. Horne"
+  },
+  {
+   "@type": "Person",
+   "name": "E. Spencer"
+  },
+  {
+   "@type": "Person",
+   "name": "A. Henningfield"
+  },
+  {
+   "@id": "https://marslan.cs.luc.edu/#person",
+   "@type": "Person",
+   "name": "Arslan Bisharat",
+   "url": "https://marslan.cs.luc.edu/"
+  }
+ ],
+ "isPartOf": {
+  "@type": "CreativeWork",
+  "name": "arXiv preprint arXiv:2610.19489, 2026"
+ },
+ "sameAs": "https://arxiv.org/abs/2610.19489"
+}
+</script>
+</head>
+<body>
+<header>
+  <a href="/">Arslan <span>Bisharat</span></a>
+  <a class="back" href="/#publications">All publications</a>
+</header>
+<main>
+  <h1>How the Dirty Set Moves: Characterizing Schedule Reuse in Incremental Sparse Matrix Multiplication</h1>
+  <p class="authors">H. Horne, E. Spencer, A. Henningfield, <strong>A. Bisharat</strong></p>
+  <p class="venue">arXiv preprint arXiv:2610.19489, 2026</p>
+  <div class="btns">
+    <a href="https://arxiv.org/pdf/2610.19489" target="_blank" rel="noopener">PDF</a>
+    <a href="#cite">Cite</a>
+    <a href="https://arxiv.org/abs/2610.19489" target="_blank" rel="noopener">View on arXiv</a>
+  </div>
+  <figure>
+    <a href="/assets/images/pubs/dirty-set.webp?v=2" target="_blank" rel="noopener"><img src="/assets/images/pubs/dirty-set.webp?v=2" alt="(a) How often the set of changed columns, and the tiles that cover it, move between steps. (b) How much data each step touches."></a>
+    <figcaption>(a) How often the set of changed columns, and the tiles that cover it, move between steps. (b) How much data each step touches.</figcaption>
+  </figure>
+  <h2>Abstract</h2>
+  <p class="abstract">Sparse matrices, in which most entries are zero, are central to scientific simulation, graph analytics and machine learning, and their multiplication with dense inputs is a core parallel kernel. In many applications the matrix stays fixed while only a few input rows change per step, so the result can be updated from those rows alone, which we call the dirty set. Sparse kernels often add a second optimization based on the inspector-executor principle, in which a tiled schedule is prepared once and reused across calls. However, when this reuse remains profitable as the dirty set moves is not well characterized. In this paper, we show that retained tiled execution rarely beats direct CSC in incremental sparse matrix multiplication, although incremental execution itself remains highly profitable. Across 21 SuiteSparse matrices and controlled patterns of motion, a direct column-wise incremental update is 2.1-8.2x faster than the best of eight full-recomputation codes, among them Intel oneMKL and PyTorch. Yet the same direct update outperforms a tiled executor that retains tile preparation and caches assembled schedules in 779 of 837 workloads. Separating reuse into per-tile preparation and cached schedules shows that the benefit comes from preparation; extra cache capacity seldom helps because a tile set rarely returns after a different one has intervened. Tiling is faster only when tiles merge many entries into each output write, a structural property that we predicted before measurement and confirmed on four held-out matrices of the same family. These results show that the structure of the matrix and the motion of the dirty set, rather than the sophistication of the schedule, determine whether reuse is profitable. We anticipate that our methodology and guidelines will help developers decide when to build schedule reuse into incremental sparse runtimes.</p>
+  <h2>PDF</h2>
+  <iframe src="https://arxiv.org/pdf/2610.19489" title="PDF: How the Dirty Set Moves: Characterizing Schedule Reuse in Incremental Sparse Matrix Multiplication" loading="lazy"></iframe>
+  <p class="note">If the PDF does not show, <a href="https://arxiv.org/pdf/2610.19489" target="_blank" rel="noopener">open it in a new tab</a>.</p>
+  <h2 id="cite">Cite</h2>
+  <pre id="bib">@article{horne2026dirtyset,
+  title     = {How the Dirty Set Moves: Characterizing Schedule Reuse in
+               Incremental Sparse Matrix Multiplication},
+  author    = {Horne, H. and Spencer, E. and Henningfield, A. and Bisharat, A.},
+  journal   = {arXiv preprint arXiv:2610.19489},
+  year      = {2026}
+}</pre>
+  <button type="button" id="copy">Copy</button>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  navigator.clipboard.writeText(document.getElementById('bib').textContent).then(function () {
+    b.textContent = 'Copied!';
+    setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+  });
+});
+</script>
+</body>
+</html>

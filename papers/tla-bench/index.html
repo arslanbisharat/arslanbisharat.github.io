@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TLA+-Bench: An Execution-Grounded Benchmark and Dataset for Natural-Language to TLA Specification Generation | Arslan Bisharat</title>
+<meta name="description" content="Formal specifications in TLA+ let engineers find design errors in concurrent and distributed systems, but writing them requires substantial expertise. We...">
+<link rel="canonical" href="https://marslan.cs.luc.edu/papers/tla-bench/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="TLA+-Bench: An Execution-Grounded Benchmark and Dataset for Natural-Language to TLA Specification Generation">
+<meta property="og:url" content="https://marslan.cs.luc.edu/papers/tla-bench/">
+<meta property="og:image" content="https://marslan.cs.luc.edu/assets/images/pubs/tla-bench.webp">
+<link rel="stylesheet" href="/assets/paper.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "ScholarlyArticle",
+ "@id": "https://marslan.cs.luc.edu/papers/tla-bench/",
+ "url": "https://marslan.cs.luc.edu/papers/tla-bench/",
+ "name": "TLA+-Bench: An Execution-Grounded Benchmark and Dataset for Natural-Language to TLA Specification Generation",
+ "headline": "TLA+-Bench: An Execution-Grounded Benchmark and Dataset for Natural-Language to TLA Specification Generation",
+ "abstract": "Formal specifications in TLA+ let engineers find design errors in concurrent and distributed systems, but writing them requires substantial expertise. We present TLA+-Bench, a dataset and Large Language Model (LLM) benchmark for generating TLA+ specifications from English descriptions. The dataset contains 1,300 TLA+ specifications from 13 public GitHub repositories, placed in gold and silver tiers by six rules. Each specification has four English descriptions, two declarative and two intent. We test 11 LLMs on 342 gold specifications, and each model generates a complete specification from a single description. An automated grader runs the TLA+ parser SANY and the model checker TLC, and a behavior check compares every generated specification that passes TLC with its gold specification by refinement. Across all eight settings, no model produces correct specifications for a majority of the gold set. In the best setting, Claude Opus 5.5 with the configuration-aware prompt and declarative descriptions, 69% of the generated specifications pass TLC, but only 41% also have the same behaviors as their gold specification. With the default prompt, which lists no configuration names, the best results are 46% and 32%. A TLC pass alone therefore overstates how often LLMs write correct specifications. Including the names of the gold configuration in the prompt raises the pass rate of every LLM.",
+ "datePublished": "2026",
+ "image": "https://marslan.cs.luc.edu/assets/images/pubs/tla-bench.webp",
+ "author": [
+  {
+   "@id": "https://marslan.cs.luc.edu/#person",
+   "@type": "Person",
+   "name": "Arslan Bisharat",
+   "url": "https://marslan.cs.luc.edu/"
+  },
+  {
+   "@type": "Person",
+   "name": "E. Spencer"
+  },
+  {
+   "@type": "Person",
+   "name": "B. Ortiz"
+  },
+  {
+   "@type": "Person",
+   "name": "K. Bhadauria"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Nazari"
+  },
+  {
+   "@type": "Person",
+   "name": "B. Santos"
+  },
+  {
+   "@type": "Person",
+   "name": "A. Ramos"
+  },
+  {
+   "@type": "Person",
+   "name": "T. Wang"
+  },
+  {
+   "@type": "Person",
+   "name": "G. Thiruvathukal"
+  },
+  {
+   "@type": "Person",
+   "name": "K. Läufer"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Abuhamad"
+  }
+ ],
+ "isPartOf": {
+  "@type": "CreativeWork",
+  "name": "Under Review"
+ },
+ "sameAs": "https://arxiv.org/abs/2607.23425"
+}
+</script>
+</head>
+<body>
+<header>
+  <a href="/">Arslan <span>Bisharat</span></a>
+  <a class="back" href="/#publications">All publications</a>
+</header>
+<main>
+  <h1>TLA+-Bench: An Execution-Grounded Benchmark and Dataset for Natural-Language to TLA Specification Generation</h1>
+  <p class="authors"><strong>A. Bisharat</strong>, E. Spencer, B. Ortiz, K. Bhadauria, M. Nazari, B. Santos, A. Ramos, T. Wang, G. Thiruvathukal, K. Läufer, M. Abuhamad</p>
+  <p class="venue">Under Review</p>
+  <div class="btns">
+    <a href="https://arxiv.org/pdf/2607.23425" target="_blank" rel="noopener">PDF</a>
+    <a href="#cite">Cite</a>
+    <a href="https://arxiv.org/abs/2607.23425" target="_blank" rel="noopener">View on arXiv</a>
+  </div>
+  <figure>
+    <a href="/assets/images/pubs/tla-bench.webp?v=2" target="_blank" rel="noopener"><img src="/assets/images/pubs/tla-bench.webp?v=2" alt="How TLA+-Bench is collected, graded and used to test language models."></a>
+    <figcaption>How TLA+-Bench is collected, graded and used to test language models.</figcaption>
+  </figure>
+  <h2>Abstract</h2>
+  <p class="abstract">Formal specifications in TLA+ let engineers find design errors in concurrent and distributed systems, but writing them requires substantial expertise. We present TLA+-Bench, a dataset and Large Language Model (LLM) benchmark for generating TLA+ specifications from English descriptions. The dataset contains 1,300 TLA+ specifications from 13 public GitHub repositories, placed in gold and silver tiers by six rules. Each specification has four English descriptions, two declarative and two intent. We test 11 LLMs on 342 gold specifications, and each model generates a complete specification from a single description. An automated grader runs the TLA+ parser SANY and the model checker TLC, and a behavior check compares every generated specification that passes TLC with its gold specification by refinement. Across all eight settings, no model produces correct specifications for a majority of the gold set. In the best setting, Claude Opus 5.5 with the configuration-aware prompt and declarative descriptions, 69% of the generated specifications pass TLC, but only 41% also have the same behaviors as their gold specification. With the default prompt, which lists no configuration names, the best results are 46% and 32%. A TLC pass alone therefore overstates how often LLMs write correct specifications. Including the names of the gold configuration in the prompt raises the pass rate of every LLM.</p>
+  <h2>PDF</h2>
+  <iframe src="https://arxiv.org/pdf/2607.23425" title="PDF: TLA+-Bench: An Execution-Grounded Benchmark and Dataset for Natural-Language to TLA Specification Generation" loading="lazy"></iframe>
+  <p class="note">If the PDF does not show, <a href="https://arxiv.org/pdf/2607.23425" target="_blank" rel="noopener">open it in a new tab</a>.</p>
+  <h2 id="cite">Cite</h2>
+  <pre id="bib">@unpublished{bisharat2026tlabench,
+  title  = {TLA+-Bench: An Execution-Grounded Benchmark and Dataset for
+            Natural-Language to TLA Specification Generation},
+  author = {Bisharat, A. and Spencer, E. and Ortiz, B. and Bhadauria, K.
+            and Nazari, M. and Santos, B. and Ramos, A. and Wang, T.
+            and Thiruvathukal, G. and Läufer, K. and Abuhamad, M.},
+  note   = {Under Review},
+  year   = {2026}
+}</pre>
+  <button type="button" id="copy">Copy</button>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  navigator.clipboard.writeText(document.getElementById('bib').textContent).then(function () {
+    b.textContent = 'Copied!';
+    setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+  });
+});
+</script>
+</body>
+</html>
