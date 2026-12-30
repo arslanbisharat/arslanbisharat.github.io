@@ -917,11 +917,18 @@
   .pub-authors { font-size: .9rem; color: #444; margin-bottom: 9px; }
 
   /* Enlarged figure */
-  #fig-box { margin: auto; max-width: min(1100px, 94vw); max-height: 94vh; padding: 18px; border: 0; border-radius: 4px; background: #fff; }
+  #fig-box { margin: auto; width: min(1400px, 96vw); height: 94vh; max-width: none; max-height: none; padding: 12px; border: 0; border-radius: 4px; background: #fff; }
+  #fig-box[open] { display: flex; flex-direction: column; gap: 10px; }
   #fig-box::backdrop { background: rgba(0, 0, 0, .65); }
-  #fig-box img { display: block; max-width: 100%; max-height: 74vh; margin: 0 auto; }
-  #fig-box p { margin: 12px 0; font-size: .9rem; color: #333; text-align: center; }
-  #fig-box form { text-align: center; margin: 0; }
+  .fig-bar { display: flex; gap: 6px; align-items: center; margin: 0; }
+  .fig-bar .pbtn { min-width: 40px; min-height: 36px; padding: 4px 12px; font-size: .95rem; }
+  .fig-bar output { min-width: 52px; text-align: center; font-size: .88rem; color: #444; }
+  .fig-bar .fig-close { margin-left: auto; }
+  .fig-stage { flex: 1; min-height: 0; overflow: auto; display: flex; border: 1px solid #eee; cursor: zoom-in; touch-action: pan-x pan-y; overscroll-behavior: contain; }
+  .fig-stage.zoomed { cursor: grab; }
+  .fig-stage.dragging { cursor: grabbing; }
+  .fig-stage img { display: block; flex: none; margin: auto; max-width: none; user-select: none; -webkit-user-drag: none; }
+  #fig-box p { margin: 0; font-size: .9rem; color: #333; text-align: center; }
 
   .pub-btns { display: flex; gap: 5px; flex-wrap: wrap; flex-shrink: 0; }
   .pbtn {
@@ -1231,8 +1238,8 @@
       </div>
       <div class="pub-abstract">While certain aspects of cyberbullying such as its factors and prevalence have been studied extensively, relatively little attention has been given to how aggression transfers from comment to comment. Using data from 32,754 consecutive comment pairs from 430 Instagram sessions, we find that a preceding cyberbullying comment substantially raises the odds of the next comment being cyberbullying, an effect confirmed by session fixed-effects controls and driven primarily by cross-user spread. We also find that CB-to-CB pairs are more textually similar than NoCB-to-CB pairs across five complementary methods, and that this pattern holds under a matched cross-session baseline. These key findings replicate across three independent datasets (Reddit, Wikipedia Detox, and SOCC), with spillover rates that track platform visibility design. A single feature indicating whether the prior comment involved cyberbullying improved predictive accuracy beyond session baselines and fine-tuned models, offering practical applications for real-time content moderation.</div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/spillover.webp" data-caption="Replies turn more negative as the comment before them gets more severe." aria-label="Enlarge figure: SPILLOVER: Measuring Cyberbullying Norm Propagation on Social Media">
-      <img src="/assets/images/pubs/spillover-thumb.webp" alt="Replies turn more negative as the comment before them gets more severe." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/spillover.webp?v=2" data-caption="Replies turn more negative as the comment before them gets more severe." aria-label="Enlarge figure: SPILLOVER: Measuring Cyberbullying Norm Propagation on Social Media">
+      <img src="/assets/images/pubs/spillover-thumb.webp?v=2" alt="Replies turn more negative as the comment before them gets more severe." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="online-harm" data-year="2026">
@@ -1249,8 +1256,8 @@
       </div>
       <div class="pub-abstract">This paper introduces a refined approach to detecting cyberbullying by categorizing participant roles, including bully, bully assistant, victim, defender, and bystander, while distinguishing whether victims and defenders respond aggressively or non-aggressively. The authors present a new human-annotated dataset of 35,000 Instagram comments and benchmark large language models against human annotators. Their fine-tuned transformer classifier achieved a weighted F1 score of 0.703, revealing that role detection shows significant sensitivity to conversational context window size.</div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/roles.webp" data-caption="Accuracy against speed for eight language models labeling cyberbullying roles." aria-label="Enlarge figure: It's Not Just Bullying, It's Who Does What: Context-aware Cyberbullying Role Detection">
-      <img src="/assets/images/pubs/roles-thumb.webp" alt="Accuracy against speed for eight language models labeling cyberbullying roles." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/roles.webp?v=2" data-caption="Accuracy against speed for eight language models labeling cyberbullying roles." aria-label="Enlarge figure: It's Not Just Bullying, It's Who Does What: Context-aware Cyberbullying Role Detection">
+      <img src="/assets/images/pubs/roles-thumb.webp?v=2" alt="Accuracy against speed for eight language models labeling cyberbullying roles." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="online-harm" data-year="2026">
@@ -1267,8 +1274,8 @@
       </div>
       <div class="pub-abstract">Cyberbullying remains a critical societal issue, with LGBTQ+ individuals disproportionately affected. SpectrumNet, a novel transformer-based model, goes beyond conventional cyberbullying detection by adding conversational context and identity-aware modeling. SpectrumNet freezes the RoBERTa backbone and adds three key components: a hierarchical attention network to capture linguistic nuance, a GRU-based encoder to capture comment history, and a dynamic fusion module to weigh contextual signals. To address dataset imbalance, the model applies focal loss and weighted sampling. Trained on a large annotated Instagram dataset, SpectrumNet effectively differentiates between non-bullying, general bullying, and LGBTQ+-targeted bullying, achieving strong recall on targeted content and excelling at detecting subtle forms of discrimination often missed in isolation but evident within threaded interactions.</div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/spectrumnet.webp" data-caption="The SpectrumNet architecture, from a post and its comments to a prediction." aria-label="Enlarge figure: SpectrumNet: Detecting LGBTQ+ Cyberbullying with Dynamic Context-Aware Attention">
-      <img src="/assets/images/pubs/spectrumnet-thumb.webp" alt="The SpectrumNet architecture, from a post and its comments to a prediction." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/spectrumnet.webp?v=2" data-caption="The SpectrumNet architecture, from a post and its comments to a prediction." aria-label="Enlarge figure: SpectrumNet: Detecting LGBTQ+ Cyberbullying with Dynamic Context-Aware Attention">
+      <img src="/assets/images/pubs/spectrumnet-thumb.webp?v=2" alt="The SpectrumNet architecture, from a post and its comments to a prediction." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="formal-methods" data-year="2026">
@@ -1285,8 +1292,8 @@
       </div>
       <div class="pub-abstract">TLA+ has supported industrial verification at companies such as Amazon and Microsoft, yet writing correct TLA+ specifications from natural language still requires time and expertise. This paper presents the first systematic evaluation of LLM-based TLA+ specification synthesis from natural language, evaluating 30 LLMs across eight families on a curated dataset of 205 TLA+ specifications. LLMs achieve up to 26.6% syntactic correctness but only 8.6% semantic correctness. Results show that model size does not predict quality, and code-specialized models consistently underperform due to negative transfer. The authors identify five recurring hallucination categories and conclude that current LLMs do not generate reliable TLA+ specifications without expert oversight.</div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/tla-llm.svg" data-caption="Specifications that parse against those that are correct, by prompting strategy. Averages over 25 open-weight models, plotted from the paper’s results table." aria-label="Enlarge figure: Can LLMs Write Correct TLA+ Specifications? Evaluating Natural-Language-to-TLA+ Generation">
-      <img src="/assets/images/pubs/tla-llm.svg" alt="Specifications that parse against those that are correct, by prompting strategy. Averages over 25 open-weight models, plotted from the paper’s results table." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/tla-llm.svg?v=2" data-caption="Specifications that parse against those that are correct, by prompting strategy. Averages over 25 open-weight models, plotted from the paper’s results table." aria-label="Enlarge figure: Can LLMs Write Correct TLA+ Specifications? Evaluating Natural-Language-to-TLA+ Generation">
+      <img src="/assets/images/pubs/tla-llm.svg?v=2" alt="Specifications that parse against those that are correct, by prompting strategy. Averages over 25 open-weight models, plotted from the paper’s results table." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="formal-methods" data-year="2026">
@@ -1303,8 +1310,8 @@
       </div>
       <div class="pub-abstract">TLA+ is a formal specification language for verifying distributed systems and safety-critical protocols. Large language models frequently produce TLA+ specifications that fail the TLC model checker. We present TLA-Prover, a 20-billion-parameter model for TLA+ specification synthesis combining supervised fine-tuning on verified examples with repair-based group-relative policy optimization (GRPO). TLC provides the reward signal directly, with no learned reward model. TLA-Prover reaches pass@1 = 30% at Gold (TLC-passing) on a held-out 30-problem benchmark, roughly 3.5x the 8.6% untuned baseline.</div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/tla-prover.webp" data-caption="How TLA-Prover is trained with feedback from the TLA+ tools, then graded in four tiers." aria-label="Enlarge figure: TLA-Prover: Verifiable TLA+ Specification Synthesis via Preference-Optimized Low-Rank Adaptation">
-      <img src="/assets/images/pubs/tla-prover-thumb.webp" alt="How TLA-Prover is trained with feedback from the TLA+ tools, then graded in four tiers." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/tla-prover.webp?v=2" data-caption="How TLA-Prover is trained with feedback from the TLA+ tools, then graded in four tiers." aria-label="Enlarge figure: TLA-Prover: Verifiable TLA+ Specification Synthesis via Preference-Optimized Low-Rank Adaptation">
+      <img src="/assets/images/pubs/tla-prover-thumb.webp?v=2" alt="How TLA-Prover is trained with feedback from the TLA+ tools, then graded in four tiers." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="formal-methods" data-year="2026">
@@ -1321,8 +1328,8 @@
       </div>
       <div class="pub-abstract">We present TLA+-Bench, a dataset and benchmark that grades TLA+ specifications by execution. Every gold specification ships a configuration the TLA+ model checker runs over the full reachable state space. The dataset holds 403 model-checked gold and 897 parse-only silver specifications from 13 public repositories, with four model-written descriptions in two styles. Our main finding: varying only the grading choices left unstated by earlier benchmarks moves the correct rate sixfold (from 10.0% to 1.7%); adding the interface-supply choice widens the range to elevenfold. Every model writes valid TLA+ far more often than correct TLA+: the strongest is correct 16% of the time by default and 26% when given the interface names.</div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/tla-bench.webp" data-caption="How TLA+-Bench is collected, graded and used to test language models." aria-label="Enlarge figure: TLA+-Bench: An Execution-Grounded Benchmark and Dataset for Natural-Language to TLA Specification Generation">
-      <img src="/assets/images/pubs/tla-bench-thumb.webp" alt="How TLA+-Bench is collected, graded and used to test language models." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/tla-bench.webp?v=2" data-caption="How TLA+-Bench is collected, graded and used to test language models." aria-label="Enlarge figure: TLA+-Bench: An Execution-Grounded Benchmark and Dataset for Natural-Language to TLA Specification Generation">
+      <img src="/assets/images/pubs/tla-bench-thumb.webp?v=2" alt="How TLA+-Bench is collected, graded and used to test language models." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="nlp-ml" data-year="2026">
@@ -1338,8 +1345,8 @@
         <button class="pbtn" onclick="showCite('finsentiment2026')">Cite</button>
       </div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/finance.webp" data-caption="Directional accuracy and rank correlation of sentiment models, by size of earnings surprise." aria-label="Enlarge figure: Evaluating Financial Sentiment in the Age of AI">
-      <img src="/assets/images/pubs/finance-thumb.webp" alt="Directional accuracy and rank correlation of sentiment models, by size of earnings surprise." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/finance.webp?v=2" data-caption="Directional accuracy and rank correlation of sentiment models, by size of earnings surprise." aria-label="Enlarge figure: Evaluating Financial Sentiment in the Age of AI">
+      <img src="/assets/images/pubs/finance-thumb.webp?v=2" alt="Directional accuracy and rank correlation of sentiment models, by size of earnings surprise." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="online-harm nlp-ml" data-year="2026">
@@ -1356,8 +1363,8 @@
       </div>
       <div class="pub-abstract">This work explores whether LLMs can serve not only as moderators that detect harmful content, but as mediators capable of understanding and de-escalating online conflicts. The framework decomposes mediation into two subtasks: judgment, where an LLM evaluates the fairness and emotional dynamics of a conversation, and steering, where it generates empathetic, de-escalatory messages to guide participants toward resolution. The authors construct a large Reddit-based dataset and propose a multi-stage evaluation pipeline combining principle-based scoring, user simulation, and human comparison. Experiments show that API-based models outperform open-source counterparts in both reasoning and intervention alignment.</div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/mediation.webp" data-caption="Models that judge a conflict well also tend to steer it well." aria-label="Enlarge figure: From Moderation to Mediation: Can LLMs Serve as Mediators in Online Flame Wars?">
-      <img src="/assets/images/pubs/mediation-thumb.webp" alt="Models that judge a conflict well also tend to steer it well." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/mediation.webp?v=2" data-caption="Models that judge a conflict well also tend to steer it well." aria-label="Enlarge figure: From Moderation to Mediation: Can LLMs Serve as Mediators in Online Flame Wars?">
+      <img src="/assets/images/pubs/mediation-thumb.webp?v=2" alt="Models that judge a conflict well also tend to steer it well." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="systems" data-year="2026">
@@ -1372,8 +1379,8 @@
         <button class="pbtn" onclick="showCite('horne2026dirtyset')">Cite</button>
       </div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/dirty-set.webp" data-caption="Zooming into two sparse matrices: one where tiling is faster (top) and one where it is not (bottom)." aria-label="Enlarge figure: How the Dirty Set Moves: Characterizing Schedule Reuse in Incremental Sparse Matrix Multiplication">
-      <img src="/assets/images/pubs/dirty-set-thumb.webp" alt="Zooming into two sparse matrices: one where tiling is faster (top) and one where it is not (bottom)." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/dirty-set.webp?v=2" data-caption="(a) How often the set of changed columns, and the tiles that cover it, move between steps. (b) How much data each step touches." aria-label="Enlarge figure: How the Dirty Set Moves: Characterizing Schedule Reuse in Incremental Sparse Matrix Multiplication">
+      <img src="/assets/images/pubs/dirty-set-thumb.webp?v=2" alt="(a) How often the set of changed columns, and the tiles that cover it, move between steps. (b) How much data each step touches." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="online-harm" data-year="2026">
@@ -1388,8 +1395,8 @@
         <button class="pbtn" onclick="showCite('bisharat2026calibrate')">Cite</button>
       </div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/calibrate.webp" data-caption="Confidence against accuracy for each training approach, and the distance to the annotators’ label distribution." aria-label="Enlarge figure: Calibrate, Don't Retrain: Decomposing the Value of Annotator Disagreement in Cyberbullying Severity Prediction">
-      <img src="/assets/images/pubs/calibrate-thumb.webp" alt="Confidence against accuracy for each training approach, and the distance to the annotators’ label distribution." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/calibrate.webp?v=2" data-caption="Confidence against accuracy for each training approach, and the distance to the annotators’ label distribution." aria-label="Enlarge figure: Calibrate, Don't Retrain: Decomposing the Value of Annotator Disagreement in Cyberbullying Severity Prediction">
+      <img src="/assets/images/pubs/calibrate-thumb.webp?v=2" alt="Confidence against accuracy for each training approach, and the distance to the annotators’ label distribution." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="formal-methods" data-year="2026">
@@ -1404,8 +1411,8 @@
         <button class="pbtn" onclick="showCite('bisharat2026alias')">Cite</button>
       </div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/alias.webp" data-caption="Models do better on specifications they saw in training, and renaming lowers the score." aria-label="Enlarge figure: ALIAS: Evaluating Performance and Memorization in LLM-Written TLA+ Specifications">
-      <img src="/assets/images/pubs/alias-thumb.webp" alt="Models do better on specifications they saw in training, and renaming lowers the score." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/alias.webp?v=2" data-caption="Models do better on specifications they saw in training, and renaming lowers the score." aria-label="Enlarge figure: ALIAS: Evaluating Performance and Memorization in LLM-Written TLA+ Specifications">
+      <img src="/assets/images/pubs/alias-thumb.webp?v=2" alt="Models do better on specifications they saw in training, and renaming lowers the score." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="security" data-year="2026">
@@ -1420,8 +1427,8 @@
         <button class="pbtn" onclick="showCite('nazari2026babel')">Cite</button>
       </div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/babel-fl.webp" data-caption="(a) With one shared backbone, a backdoor reaches every client. (b) With different backbones, it stays contained." aria-label="Enlarge figure: Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning">
-      <img src="/assets/images/pubs/babel-fl-thumb.webp" alt="(a) With one shared backbone, a backdoor reaches every client. (b) With different backbones, it stays contained." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/babel-fl.webp?v=2" data-caption="(a) With one shared backbone, a backdoor reaches every client. (b) With different backbones, it stays contained." aria-label="Enlarge figure: Babel-FL: Backbone Heterogeneity Confines Backdoors in Embedding-Level Federated Learning">
+      <img src="/assets/images/pubs/babel-fl-thumb.webp?v=2" alt="(a) With one shared backbone, a backdoor reaches every client. (b) With different backbones, it stays contained." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="nlp-ml" data-year="2026">
@@ -1436,8 +1443,8 @@
         <button class="pbtn" onclick="showCite('li2026pneumotypes')">Cite</button>
       </div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/lung-ev.webp" data-caption="Five patient groups found from microbial proteins in lung fluid." aria-label="Enlarge figure: Deciphering lung microbial EV pneumotypes in acute respiratory distress syndrome proteome wide">
-      <img src="/assets/images/pubs/lung-ev-thumb.webp" alt="Five patient groups found from microbial proteins in lung fluid." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/lung-ev.webp?v=2" data-caption="Five patient groups found from microbial proteins in lung fluid." aria-label="Enlarge figure: Deciphering lung microbial EV pneumotypes in acute respiratory distress syndrome proteome wide">
+      <img src="/assets/images/pubs/lung-ev-thumb.webp?v=2" alt="Five patient groups found from microbial proteins in lung fluid." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="online-harm" data-year="2025">
@@ -1454,8 +1461,8 @@
       </div>
       <div class="pub-abstract">Cyberbullying poses a significant threat to online communities, with the LGBTQ+ community facing disproportionately higher rates of harassment. This thesis presents SpectrumNet, an LGBTQ+-centric transformer-based model for cyberbullying detection. In Phase 1, pre-trained transformer models (RoBERTa, BERT, and GPT-2) were evaluated in identifying LGBTQ+-related cyberbullying. Phase 2 introduced SpectrumNet, which integrates identity-aware attention mechanisms with hierarchical attention networks to understand the contextual nuances of LGBTQ+-targeted harassment. The specialized model demonstrated enhanced effectiveness in detecting LGBTQ+-specific harassment, particularly excelling at recognizing subtle bullying patterns that conventional approaches typically overlook.</div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/thesis.webp" data-caption="The full SpectrumNET architecture from the thesis." aria-label="Enlarge figure: ML Model to Better Identify Instances of Bullying Faced by Members of the LGBTQ+ Community">
-      <img src="/assets/images/pubs/thesis-thumb.webp" alt="The full SpectrumNET architecture from the thesis." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/thesis.webp?v=2" data-caption="The full SpectrumNET architecture from the thesis." aria-label="Enlarge figure: ML Model to Better Identify Instances of Bullying Faced by Members of the LGBTQ+ Community">
+      <img src="/assets/images/pubs/thesis-thumb.webp?v=2" alt="The full SpectrumNET architecture from the thesis." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="security" data-year="2024">
@@ -1472,8 +1479,8 @@
       </div>
       <div class="pub-abstract">This study developed a computationally inexpensive one-dimensional convolutional neural network algorithm for cyber-attack classification in Industrial IoT environments. The proposed scheme achieved an accuracy of 99.90% to classify nine cyber-attacks. Multiple performance metrics were evaluated and comparison was done with existing state-of-the-art schemes. The findings can significantly contribute to the development of secure intrusion detection for IIoT systems.</div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/ids.webp" data-caption="The 1D-CNN used to detect network intrusions." aria-label="Enlarge figure: 1D-CNN-IDS: 1D CNN-based Intrusion Detection System for IIoT">
-      <img src="/assets/images/pubs/ids-thumb.webp" alt="The 1D-CNN used to detect network intrusions." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/ids.webp?v=2" data-caption="The 1D-CNN used to detect network intrusions." aria-label="Enlarge figure: 1D-CNN-IDS: 1D CNN-based Intrusion Detection System for IIoT">
+      <img src="/assets/images/pubs/ids-thumb.webp?v=2" alt="The 1D-CNN used to detect network intrusions." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="nlp-ml" data-year="2024">
@@ -1490,8 +1497,8 @@
       </div>
       <div class="pub-abstract">Visual Sentiment Analysis (VSA) is challenging because previous research concentrated on single modalities like text without adequately investigating the intricate relationships between visual attributes. This paper proposes a deep feature-based method using a modified ResNet50 to extract deep features, combined with a gradient boosting algorithm for multiclass classification of photos containing emotional content. The approach is evaluated on two benchmarked datasets (CrowdFlower and GAPED) and demonstrates exceptional performance compared to state-of-the-art deep learning and machine learning models.</div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/visual-sentiment.webp" data-caption="ROC curves for the visual sentiment classifier on three datasets." aria-label="Enlarge figure: A Deep Features Based Approach Using Modified ResNet50 and Gradient Boosting for Visual Sentiments Classification">
-      <img src="/assets/images/pubs/visual-sentiment-thumb.webp" alt="ROC curves for the visual sentiment classifier on three datasets." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/visual-sentiment.webp?v=2" data-caption="ROC curves for the visual sentiment classifier on three datasets." aria-label="Enlarge figure: A Deep Features Based Approach Using Modified ResNet50 and Gradient Boosting for Visual Sentiments Classification">
+      <img src="/assets/images/pubs/visual-sentiment-thumb.webp?v=2" alt="ROC curves for the visual sentiment classifier on three datasets." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="online-harm" data-year="2024">
@@ -1508,8 +1515,8 @@
       </div>
       <div class="pub-abstract">Cyberbullying poses a significant threat to adolescents globally, with the LGBTQ+ community particularly at risk. This study compares the efficacy of several transformer models in identifying cyberbullying targeting LGBTQ+ individuals, using real social media data to determine the relative merits and demerits of existing methods in addressing complex and subtle kinds of cyberbullying. The results provide a foundation for developing machine learning models that can accurately discern cyberbullying incidents targeting LGBTQ+ members as they happen.</div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/lgbtq-detect.webp" data-caption="Confusion matrices for three language models under three oversampling settings." aria-label="Enlarge figure: Detecting LGBTQ+ Instances of Cyberbullying">
-      <img src="/assets/images/pubs/lgbtq-detect-thumb.webp" alt="Confusion matrices for three language models under three oversampling settings." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/lgbtq-detect.webp?v=2" data-caption="Confusion matrices for three language models under three oversampling settings." aria-label="Enlarge figure: Detecting LGBTQ+ Instances of Cyberbullying">
+      <img src="/assets/images/pubs/lgbtq-detect-thumb.webp?v=2" alt="Confusion matrices for three language models under three oversampling settings." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="nlp-ml" data-year="2024">
@@ -1525,8 +1532,8 @@
         <button class="pbtn" onclick="showCite('objdetect2024')">Cite</button>
       </div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/vehicles.webp" data-caption="A road scene before and after detection." aria-label="Enlarge figure: Object Detection for Autonomous Vehicles in Urban Areas using Deep Learning">
-      <img src="/assets/images/pubs/vehicles-thumb.webp" alt="A road scene before and after detection." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/vehicles.webp?v=2" data-caption="A road scene before and after detection." aria-label="Enlarge figure: Object Detection for Autonomous Vehicles in Urban Areas using Deep Learning">
+      <img src="/assets/images/pubs/vehicles-thumb.webp?v=2" alt="A road scene before and after detection." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="nlp-ml" data-year="2024">
@@ -1543,8 +1550,8 @@
       </div>
       <div class="pub-abstract">Sleep plays a crucial role in neonatal development. Monitoring sleep patterns in neonates in a Neonatal Intensive Care Unit (NICU) is imperative for understanding the maturation process. This paper introduces a novel approach to neonatal sleep stage classification using a single-channel gradient boosting algorithm with Hjorth features. The gradient boosting parameters are fine-tuned using random search cross-validation, achieving an accuracy of 82.35% for neonatal sleep-wake classification. Validation is conducted through 5-fold cross-validation. The proposed algorithm not only enhances existing neonatal sleep algorithms but also opens avenues for broader applications.</div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/neonatal.webp" data-caption="The sleep-wake classification pipeline, from recording to evaluation." aria-label="Enlarge figure: A Single Channel-Based Neonatal Sleep-Wake Classification using Hjorth Parameters and Improved Gradient Boosting">
-      <img src="/assets/images/pubs/neonatal-thumb.webp" alt="The sleep-wake classification pipeline, from recording to evaluation." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/neonatal.webp?v=2" data-caption="The sleep-wake classification pipeline, from recording to evaluation." aria-label="Enlarge figure: A Single Channel-Based Neonatal Sleep-Wake Classification using Hjorth Parameters and Improved Gradient Boosting">
+      <img src="/assets/images/pubs/neonatal-thumb.webp?v=2" alt="The sleep-wake classification pipeline, from recording to evaluation." loading="lazy" width="240" height="180">
     </button>
   </div>
   <div class="pub" data-topic="security" data-year="2023">
@@ -1561,8 +1568,8 @@
       </div>
       <div class="pub-abstract">This paper examines approaches to preventing unauthorized data access, including technological solutions (firewalls, intrusion detection systems, encryption), personnel training on threat recognition, and policy implementation. The paper addresses specific threats including ransomware, phishing, malware, and data breaches, and proposes a novel insider threat detection method integrating sliding window behavior analytics, Extreme Gradient Boosting (XGBoost) detection, and Zero Trust risk Assessment (ZTA).</div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/data-access.svg" data-caption="Threats and safeguards covered in the paper." aria-label="Enlarge figure: Strategies to Avoid Illegal Data Access">
-      <img src="/assets/images/pubs/data-access.svg" alt="Threats and safeguards covered in the paper." loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/data-access.svg?v=2" data-caption="Threats and safeguards covered in the paper." aria-label="Enlarge figure: Strategies to Avoid Illegal Data Access">
+      <img src="/assets/images/pubs/data-access.svg?v=2" alt="Threats and safeguards covered in the paper." loading="lazy" width="240" height="180">
     </button>
   </div>
   <h2 id="presentations">Presentations &amp; Posters</h2>
@@ -1573,8 +1580,8 @@
       <div class="pub-venue">Poster, 13th Greater Chicago Area Systems Research Workshop (GCASR), May 2026</div>
       <div class="pub-authors"><strong>A. Bisharat</strong>, E. Spencer, K. Bhadauria, A. Ramos, B. Ortiz, M. Abuhamad, K. Läufer, T. Wang, G. Thiruvathukal</div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/poster-1.webp" data-caption="The poster as presented." aria-label="Enlarge poster: A Structured Benchmarking Dataset for TLA+ Specification Reasoning">
-      <img src="/assets/images/pubs/poster-1-thumb.webp" alt="Poster: A Structured Benchmarking Dataset for TLA+ Specification Reasoning" loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/poster-1.webp?v=2" data-caption="The poster as presented." aria-label="Enlarge poster: A Structured Benchmarking Dataset for TLA+ Specification Reasoning">
+      <img src="/assets/images/pubs/poster-1-thumb.webp?v=2" alt="Poster: A Structured Benchmarking Dataset for TLA+ Specification Reasoning" loading="lazy" width="240" height="180">
     </button>
   </div>
 
@@ -1584,8 +1591,8 @@
       <div class="pub-venue">Poster, 13th Greater Chicago Area Systems Research Workshop (GCASR), May 2026</div>
       <div class="pub-authors">B. Ortiz, <strong>A. Bisharat</strong>, E. Spencer, K. Bhadauria, A. Ramos, M. Abuhamad, K. Läufer, T. Wang, G. Thiruvathukal</div>
     </div>
-    <button type="button" class="pub-fig" data-full="/assets/images/pubs/poster-2.webp" data-caption="The poster as presented." aria-label="Enlarge poster: Large Language Models and Temporal Logic of Actions: How Effective are LLMs for Verification Systems">
-      <img src="/assets/images/pubs/poster-2-thumb.webp" alt="Poster: Large Language Models and Temporal Logic of Actions: How Effective are LLMs for Verification Systems" loading="lazy" width="240" height="180">
+    <button type="button" class="pub-fig" data-full="/assets/images/pubs/poster-2.webp?v=2" data-caption="The poster as presented." aria-label="Enlarge poster: Large Language Models and Temporal Logic of Actions: How Effective are LLMs for Verification Systems">
+      <img src="/assets/images/pubs/poster-2-thumb.webp?v=2" alt="Poster: Large Language Models and Temporal Logic of Actions: How Effective are LLMs for Verification Systems" loading="lazy" width="240" height="180">
     </button>
   </div>
 
@@ -1635,9 +1642,15 @@
 <footer>Arslan Bisharat, Loyola University Chicago, &copy; 2026</footer>
 
 <dialog id="fig-box" aria-label="Enlarged figure">
-  <img alt="">
+  <form method="dialog" class="fig-bar">
+    <button type="button" class="pbtn" data-zoom="out" aria-label="Zoom out">&minus;</button>
+    <output aria-live="polite">100%</output>
+    <button type="button" class="pbtn" data-zoom="in" aria-label="Zoom in">+</button>
+    <button type="button" class="pbtn" data-zoom="fit">Fit</button>
+    <button class="pbtn fig-close">Close</button>
+  </form>
+  <div class="fig-stage" tabindex="0" aria-label="Figure. Scroll or pinch to zoom, drag to move."><img alt=""></div>
   <p></p>
-  <form method="dialog"><button class="pbtn">Close</button></form>
 </dialog>
 
 <script>
@@ -1840,21 +1853,96 @@ document.addEventListener('keydown', function(e) {
   if (e.key === 'Escape') closeCite();
 });
 
-// Click a publication figure to enlarge it.
+// Click a publication figure to enlarge it, then zoom with the buttons, the wheel,
+// a pinch, a double-click or the + - 0 keys. Drag to move around.
 (function () {
   var box = document.getElementById('fig-box');
   if (!box || !box.showModal) return;
-  var img = box.querySelector('img'), cap = box.querySelector('p');
+  var stage = box.querySelector('.fig-stage'), img = stage.querySelector('img');
+  var cap = box.querySelector('p'), out = box.querySelector('output');
+  var MAX = 8, scale = 1, base = 0;
+
+  // Size at 100%: the whole figure fits the stage.
+  function measure() {
+    var r = img.naturalWidth / img.naturalHeight || 1;
+    base = Math.min(stage.clientWidth, stage.clientHeight * r);
+  }
+  // Zoom to s, keeping the point (x, y) of the screen over the same spot of the figure.
+  function zoom(s, x, y) {
+    s = Math.min(MAX, Math.max(1, s));
+    var a = img.getBoundingClientRect(), b = stage.getBoundingClientRect();
+    if (x === undefined) { x = b.left + b.width / 2; y = b.top + b.height / 2; }
+    var fx = (x - a.left) / a.width, fy = (y - a.top) / a.height;
+    scale = s;
+    img.style.width = base * s + 'px';
+    a = img.getBoundingClientRect();
+    stage.scrollLeft += a.left + fx * a.width - x;
+    stage.scrollTop += a.top + fy * a.height - y;
+    stage.classList.toggle('zoomed', s > 1);
+    out.textContent = Math.round(s * 100) + '%';
+  }
+  function fit() { if (!box.open || !img.naturalWidth) return; img.style.width = '0'; measure(); img.style.width = base + 'px'; zoom(1); }
+
+  img.addEventListener('load', fit);
+  window.addEventListener('resize', fit);
   document.querySelectorAll('.pub-fig').forEach(function (b) {
     b.addEventListener('click', function () {
       var c = b.getAttribute('data-caption');
-      img.src = b.getAttribute('data-full');
-      img.alt = c;
-      cap.textContent = c;
+      cap.textContent = img.alt = c;
+      img.removeAttribute('src');
+      img.style.width = '0';
       box.showModal();
+      img.src = b.getAttribute('data-full');
+      stage.focus();
     });
   });
-  box.addEventListener('click', function (e) { if (e.target === box) box.close(); });
+  box.addEventListener('click', function (e) {
+    if (e.target === box) box.close();
+    var z = e.target.getAttribute('data-zoom');
+    if (z === 'in') zoom(scale * 1.5);
+    if (z === 'out') zoom(scale / 1.5);
+    if (z === 'fit') zoom(1);
+  });
+  box.addEventListener('keydown', function (e) {
+    if (e.metaKey || e.ctrlKey) return;
+    if (e.key === '+' || e.key === '=') zoom(scale * 1.5);
+    else if (e.key === '-') zoom(scale / 1.5);
+    else if (e.key === '0') zoom(1);
+  });
+  stage.addEventListener('wheel', function (e) {
+    e.preventDefault();
+    zoom(scale * Math.exp(-Math.max(-60, Math.min(60, e.deltaY)) * (e.ctrlKey ? .01 : .004)), e.clientX, e.clientY);
+  }, { passive: false });
+  stage.addEventListener('dblclick', function (e) { zoom(scale > 1 ? 1 : 2.5, e.clientX, e.clientY); });
+
+  // Drag with a mouse; touch scrolls natively.
+  var from = null;
+  stage.addEventListener('pointerdown', function (e) {
+    if (e.pointerType !== 'mouse' || e.button || scale === 1) return;
+    from = { x: e.clientX, y: e.clientY, l: stage.scrollLeft, t: stage.scrollTop };
+    stage.setPointerCapture(e.pointerId);
+    stage.classList.add('dragging');
+  });
+  stage.addEventListener('pointermove', function (e) {
+    if (!from) return;
+    stage.scrollLeft = from.l - e.clientX + from.x;
+    stage.scrollTop = from.t - e.clientY + from.y;
+  });
+  function drop() { from = null; stage.classList.remove('dragging'); }
+  stage.addEventListener('pointerup', drop);
+  stage.addEventListener('pointercancel', drop);
+
+  // Pinch with two fingers.
+  var pinch = null;
+  function gap(t) { return Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY); }
+  stage.addEventListener('touchstart', function (e) { if (e.touches.length === 2) pinch = { d: gap(e.touches), s: scale }; }, { passive: true });
+  stage.addEventListener('touchmove', function (e) {
+    if (!pinch || e.touches.length !== 2) return;
+    e.preventDefault();
+    var t = e.touches;
+    zoom(pinch.s * gap(t) / pinch.d, (t[0].clientX + t[1].clientX) / 2, (t[0].clientY + t[1].clientY) / 2);
+  }, { passive: false });
+  stage.addEventListener('touchend', function (e) { if (e.touches.length < 2) pinch = null; });
 })();
 
 // Publication filters: one year at a time, any number of topics (OR within topics,
