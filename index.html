@@ -6,67 +6,670 @@
 <title>Arslan Bisharat - CS Researcher, Loyola University Chicago</title>
 
 <!-- SEO / Discovery -->
-<meta name="description" content="Arslan Bisharat is a CS researcher at Loyola University Chicago working on AI reliability, formal verification of LLM-generated TLA+ specifications, federated learning robustness, and cyberbullying detection. NSF SaTC-funded. 15 publications.">
+<meta name="description" content="Arslan Bisharat is a computer science researcher at Loyola University Chicago who studies AI reliability: formal verification of LLM-generated TLA+ specifications, cyberbullying detection, and the security of federated learning.">
 <meta name="author" content="Arslan Bisharat">
 <meta name="keywords" content="Arslan Bisharat, Loyola University Chicago, TLA+ verification, cyberbullying detection, federated learning, LGBTQ cyberbullying, SpectrumNet, SPILLOVER, LLM formal verification, NSF SaTC">
 <link rel="canonical" href="https://marslan.cs.luc.edu/">
 
 <!-- Open Graph (LinkedIn, Slack previews) -->
-<meta property="og:title" content="Arslan Bisharat - CS Researcher">
-<meta property="og:description" content="CS researcher at Loyola University Chicago working on AI reliability, TLA+ formal verification, and online harm detection. 15 peer-reviewed publications.">
+<meta property="og:title" content="Arslan Bisharat - CS Researcher, Loyola University Chicago">
+<meta property="og:description" content="Arslan Bisharat is a computer science researcher at Loyola University Chicago who studies AI reliability: formal verification of LLM-generated TLA+ specifications, cyberbullying detection, and the security of federated learning.">
+<meta property="og:image" content="https://marslan.cs.luc.edu/assets/images/arslan.png">
+<meta property="og:image:alt" content="Arslan Bisharat">
+<meta property="og:site_name" content="Arslan Bisharat">
 <meta property="og:url" content="https://marslan.cs.luc.edu/">
 <meta property="og:type" content="profile">
 <meta property="og:locale" content="en_US">
 
-<!-- Schema.org: Person -->
+<!-- Schema.org: ProfilePage, Person, publications -->
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Arslan Bisharat",
-  "url": "https://marslan.cs.luc.edu/",
-  "email": "marslan@cs.luc.edu",
-  "jobTitle": "CS Researcher",
-  "affiliation": {
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://marslan.cs.luc.edu/#website",
+   "url": "https://marslan.cs.luc.edu/",
+   "name": "Arslan Bisharat",
+   "publisher": {
+    "@id": "https://marslan.cs.luc.edu/#person"
+   }
+  },
+  {
+   "@type": "ProfilePage",
+   "@id": "https://marslan.cs.luc.edu/#profilepage",
+   "url": "https://marslan.cs.luc.edu/",
+   "name": "Arslan Bisharat",
+   "isPartOf": {
+    "@id": "https://marslan.cs.luc.edu/#website"
+   },
+   "dateModified": "2026-12-29",
+   "mainEntity": {
+    "@id": "https://marslan.cs.luc.edu/#person"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://marslan.cs.luc.edu/#person",
+   "name": "Arslan Bisharat",
+   "givenName": "Arslan",
+   "familyName": "Bisharat",
+   "url": "https://marslan.cs.luc.edu/",
+   "image": "https://marslan.cs.luc.edu/assets/images/arslan.png",
+   "description": "Arslan Bisharat is a computer science researcher at Loyola University Chicago who studies AI reliability: formal verification of LLM-generated TLA+ specifications, cyberbullying detection, and the security of federated learning.",
+   "jobTitle": "Computer Science Researcher",
+   "email": "mailto:marslan@cs.luc.edu",
+   "affiliation": {
     "@type": "CollegeOrUniversity",
     "name": "Loyola University Chicago",
-    "url": "https://luc.edu"
-  },
-  "sameAs": [
+    "url": "https://www.luc.edu/",
+    "sameAs": "https://ror.org/04b6x2g63"
+   },
+   "alumniOf": [
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "Loyola University Chicago",
+     "url": "https://www.luc.edu/",
+     "sameAs": "https://ror.org/04b6x2g63"
+    },
+    {
+     "@type": "CollegeOrUniversity",
+     "name": "University of the People",
+     "url": "https://www.uopeople.edu/"
+    }
+   ],
+   "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "ORCID",
+    "value": "0009-0005-7815-4311",
+    "url": "https://orcid.org/0009-0005-7815-4311"
+   },
+   "sameAs": [
+    "https://orcid.org/0009-0005-7815-4311",
     "https://scholar.google.com/citations?user=SJXL4BEAAAAJ",
+    "https://www.luc.edu/cs/aboutus/people/profiles/bisharatarslan.shtml",
+    "https://openalex.org/A5120686779",
+    "https://www.linkedin.com/in/arslanbisharat",
     "https://github.com/arslanbisharat",
-    "https://www.linkedin.com/in/arslanbisharat"
-  ],
-  "knowsAbout": [
-    "TLA+ formal specification",
+    "https://www.researchgate.net/profile/Arslan-Bisharat"
+   ],
+   "knowsAbout": [
+    "TLA+",
+    "Formal verification",
     "Large language model evaluation",
     "Cyberbullying detection",
-    "Federated learning",
-    "Natural language processing",
-    "Online harm detection"
-  ],
-  "description": "CS researcher at Loyola University Chicago working on AI reliability, LLM-generated TLA+ specification verification, federated learning adversarial robustness, and automated detection of cyberbullying. NSF SaTC-funded. 15 peer-reviewed publications."
-}
-</script>
-
-<!-- Schema.org: Publications -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "ItemList",
-  "name": "Publications by Arslan Bisharat",
-  "itemListElement": [
-    {"@type":"ListItem","position":1,"item":{"@type":"ScholarlyArticle","name":"SPILLOVER: Measuring Cyberbullying Norm Propagation on Social Media","author":"Arslan Bisharat et al.","publisher":"ASONAM 2026","url":"https://arxiv.org/abs/2607.19646"}},
-    {"@type":"ListItem","position":2,"item":{"@type":"ScholarlyArticle","name":"It's Not Just Bullying, It's Who Does What: Context-aware Cyberbullying Role Detection","author":"Manny Sandoval, Arslan Bisharat et al.","publisher":"ASONAM 2026"}},
-    {"@type":"ListItem","position":3,"item":{"@type":"ScholarlyArticle","name":"SpectrumNet: Detecting LGBTQ+ Cyberbullying with Dynamic Context-Aware Attention","author":"Arslan Bisharat et al.","publisher":"ICWSM / AAAI 2026"}},
-    {"@type":"ListItem","position":4,"item":{"@type":"ScholarlyArticle","name":"Can LLMs Write Correct TLA+ Specifications?","author":"Arslan Bisharat et al.","publisher":"ICSOFT 2026","url":"https://arxiv.org/abs/2606.05792"}},
-    {"@type":"ListItem","position":5,"item":{"@type":"ScholarlyArticle","name":"TLA-Prover: Verifiable TLA+ Specification Synthesis","author":"E. Spencer, A. Bisharat et al.","publisher":"ICSOFT 2026","url":"https://arxiv.org/abs/2606.06133"}},
-    {"@type":"ListItem","position":6,"item":{"@type":"ScholarlyArticle","name":"TLA+-Bench: An Execution-Grounded Benchmark for TLA+ Generation","author":"Arslan Bisharat et al.","url":"https://arxiv.org/abs/2607.23425"}},
-    {"@type":"ListItem","position":7,"item":{"@type":"ScholarlyArticle","name":"From Moderation to Mediation: Can LLMs Serve as Mediators in Online Flame Wars?","author":"Dake Li, Arslan Bisharat et al.","url":"https://arxiv.org/abs/2512.03005"}},
-    {"@type":"ListItem","position":8,"item":{"@type":"ScholarlyArticle","name":"Detecting LGBTQ+ Instances of Cyberbullying","author":"Arslan Bisharat et al.","publisher":"SBP-BRiMS 2024","url":"https://arxiv.org/abs/2409.12263"}},
-    {"@type":"ListItem","position":9,"item":{"@type":"ScholarlyArticle","name":"1D-CNN-IDS: 1D CNN-based Intrusion Detection System for IIoT","author":"Arslan Bisharat et al.","publisher":"ICAC 2024","url":"https://arxiv.org/abs/2409.08529"}},
-    {"@type":"ListItem","position":10,"item":{"@type":"ScholarlyArticle","name":"A Single Channel-Based Neonatal Sleep-Wake Classification using Hjorth Parameters","author":"Arslan Bisharat et al.","url":"https://arxiv.org/abs/2408.07925"}}
-  ]
+    "Federated learning security",
+    "Natural language processing"
+   ]
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "SPILLOVER: Measuring Cyberbullying Norm Propagation on Social Media",
+   "author": [
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "K. Skees"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Nazari"
+    },
+    {
+     "@type": "Person",
+     "name": "A. Khan"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Sandoval"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Abuhamad"
+    },
+    {
+     "@type": "Person",
+     "name": "D. Hall"
+    },
+    {
+     "@type": "Person",
+     "name": "Y. Silva"
+    }
+   ],
+   "datePublished": "2026",
+   "url": "https://arxiv.org/abs/2607.19646",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "18th International Conference on Advances in Social Networks Analysis and Mining (ASONAM), 2026"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "It's Not Just Bullying, It's Who Does What: Context-aware Cyberbullying Role Detection",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "M. Sandoval"
+    },
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Abuhamad"
+    },
+    {
+     "@type": "Person",
+     "name": "D.L. Hall"
+    },
+    {
+     "@type": "Person",
+     "name": "Y.N. Silva"
+    }
+   ],
+   "datePublished": "2026",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "18th International Conference on Advances in Social Networks Analysis and Mining (ASONAM), 2026"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "SpectrumNet: Detecting LGBTQ+ Cyberbullying with Dynamic Context-Aware Attention",
+   "author": [
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Sandoval"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Nazari"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Abuhamad"
+    },
+    {
+     "@type": "Person",
+     "name": "D. Hall"
+    },
+    {
+     "@type": "Person",
+     "name": "Y. Silva"
+    }
+   ],
+   "datePublished": "2026",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Proceedings of the International AAAI Conference on Web and Social Media (ICWSM), 20(1), 276-290, 2026"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "Can LLMs Write Correct TLA+ Specifications?",
+   "author": [
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "B. Ortiz"
+    },
+    {
+     "@type": "Person",
+     "name": "E. Spencer"
+    },
+    {
+     "@type": "Person",
+     "name": "K. Bhadauria"
+    },
+    {
+     "@type": "Person",
+     "name": "T. Wang"
+    },
+    {
+     "@type": "Person",
+     "name": "G. Thiruvathukal"
+    },
+    {
+     "@type": "Person",
+     "name": "K. Läufer"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Abuhamad"
+    }
+   ],
+   "datePublished": "2026",
+   "url": "https://arxiv.org/abs/2606.05792",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "21st International Conference on Software Technologies (ICSOFT), 2026"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "TLA-Prover: Verifiable TLA+ Specification Synthesis via Preference-Optimized Low-Rank Adaptation",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "E. Spencer"
+    },
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "B. Ortiz"
+    },
+    {
+     "@type": "Person",
+     "name": "K. Bhadauria"
+    },
+    {
+     "@type": "Person",
+     "name": "T. Wang"
+    },
+    {
+     "@type": "Person",
+     "name": "G. Thiruvathukal"
+    },
+    {
+     "@type": "Person",
+     "name": "K. Läufer"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Abuhamad"
+    }
+   ],
+   "datePublished": "2026",
+   "url": "https://arxiv.org/abs/2606.06133",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "21st International Conference on Software Technologies (ICSOFT), 2026"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "TLA-Bench: An Execution-Grounded Benchmark and Dataset for TLA+ Generation",
+   "author": [
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "E. Spencer"
+    },
+    {
+     "@type": "Person",
+     "name": "B. Ortiz"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Nazari"
+    },
+    {
+     "@type": "Person",
+     "name": "K. Bhadauria"
+    },
+    {
+     "@type": "Person",
+     "name": "B. Santos"
+    },
+    {
+     "@type": "Person",
+     "name": "A. Ramos"
+    },
+    {
+     "@type": "Person",
+     "name": "T. Wang"
+    },
+    {
+     "@type": "Person",
+     "name": "G. Thiruvathukal"
+    },
+    {
+     "@type": "Person",
+     "name": "K. Läufer"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Abuhamad"
+    }
+   ],
+   "datePublished": "2026",
+   "url": "https://arxiv.org/abs/2607.23425"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "Evaluating Financial Sentiment in the Age of AI",
+   "author": [
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "O. Hean"
+    }
+   ],
+   "datePublished": "2026"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "From Moderation to Mediation: Can LLMs Serve as Mediators in Online Flame Wars?",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "D. Li"
+    },
+    {
+     "@type": "Person",
+     "name": "A. Alnaibari"
+    },
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Sandoval"
+    },
+    {
+     "@type": "Person",
+     "name": "D. Hall"
+    },
+    {
+     "@type": "Person",
+     "name": "Y. Silva"
+    },
+    {
+     "@type": "Person",
+     "name": "H. Liu"
+    }
+   ],
+   "datePublished": "2026",
+   "url": "https://arxiv.org/abs/2512.03005",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "PAKDD 2026 Special Session on Data Science for Social Good"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "How the Dirty Set Moves: Characterizing Schedule Reuse in Incremental Sparse Matrix Multiplication",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "H. Horne"
+    },
+    {
+     "@type": "Person",
+     "name": "E. Spencer"
+    },
+    {
+     "@type": "Person",
+     "name": "A. Henningfield"
+    },
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    }
+   ],
+   "datePublished": "2026",
+   "url": "https://arxiv.org/abs/2610.19489"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "Calibrate, Don't Retrain: Decomposing the Value of Annotator Disagreement in Cyberbullying Severity",
+   "author": [
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "K. Skees"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Sandoval Madrigal"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Nazari"
+    },
+    {
+     "@type": "Person",
+     "name": "A. Khan"
+    },
+    {
+     "@type": "Person",
+     "name": "D.L. Hall"
+    },
+    {
+     "@type": "Person",
+     "name": "Y. Silva"
+    }
+   ],
+   "datePublished": "2026"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "ALIAS: Evaluating Performance and Memorization in LLM-Written TLA+ Specifications",
+   "author": [
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Nazari"
+    },
+    {
+     "@type": "Person",
+     "name": "K. Bhadauria"
+    },
+    {
+     "@type": "Person",
+     "name": "B. Ortiz"
+    },
+    {
+     "@type": "Person",
+     "name": "E. Spencer"
+    },
+    {
+     "@type": "Person",
+     "name": "B. Santos"
+    }
+   ],
+   "datePublished": "2026"
+  },
+  {
+   "@type": "Thesis",
+   "name": "ML Model to Better Identify Instances of Bullying Faced by Members of the LGBTQ+ Community",
+   "author": [
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    }
+   ],
+   "datePublished": "2025",
+   "url": "https://ecommons.luc.edu/luc_theses/4572/"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "1D-CNN-IDS: 1D CNN-based Intrusion Detection System for IIoT",
+   "author": [
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Mubeen"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Bilal"
+    },
+    {
+     "@type": "Person",
+     "name": "S.F. Abbasi"
+    }
+   ],
+   "datePublished": "2024",
+   "url": "https://arxiv.org/abs/2409.08529",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "29th International Conference on Automation and Computing (ICAC), 2024"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "A Deep Features Based Approach Using Modified ResNet50 and Gradient Boosting for Visual Sentiments Classification",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "M. Mubeen"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Rashid"
+    },
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "A. Aseeri"
+    },
+    {
+     "@type": "Person",
+     "name": "A. Akram"
+    },
+    {
+     "@type": "Person",
+     "name": "M.A. Jaffar"
+    }
+   ],
+   "datePublished": "2024",
+   "url": "https://arxiv.org/abs/2408.07922",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "IEEE 7th International Conference on Multimedia Information Processing and Retrieval (MIPR), 2024"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "Detecting LGBTQ+ Instances of Cyberbullying",
+   "author": [
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Sandoval Madrigal"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Abuhamad"
+    },
+    {
+     "@type": "Person",
+     "name": "D. Hall"
+    },
+    {
+     "@type": "Person",
+     "name": "Y. Silva"
+    }
+   ],
+   "datePublished": "2024",
+   "url": "https://arxiv.org/abs/2409.12263",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "17th International Conference on Social Computing, Behavioral-Cultural Modeling and Prediction (SBP-BRiMS), 2024"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "Object Detection for Autonomous Vehicles in Urban Areas using Deep Learning",
+   "author": [
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Mubeen"
+    },
+    {
+     "@type": "Person",
+     "name": "S.M. Usman"
+    }
+   ],
+   "datePublished": "2024",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Future Technologies Conference (FTC), Lecture Notes in Networks and Systems vol. 1156, Springer, 2024"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "A Single Channel-Based Neonatal Sleep-Wake Classification using Hjorth Parameters and Improved Gradient Boosting",
+   "author": [
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "M. Mubeen"
+    },
+    {
+     "@type": "Person",
+     "name": "S.F. Abbasi"
+    },
+    {
+     "@type": "Person",
+     "name": "M.S. Khan"
+    },
+    {
+     "@type": "Person",
+     "name": "W. Boulila"
+    },
+    {
+     "@type": "Person",
+     "name": "J. Ahmad"
+    }
+   ],
+   "datePublished": "2024",
+   "url": "https://arxiv.org/abs/2408.07925",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "International Polydisciplinary Conference on AI and New Technologies (IPCAINT), 2024"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "name": "Strategies to Avoid Illegal Data Access",
+   "author": [
+    {
+     "@type": "Person",
+     "name": "M. Mubeen"
+    },
+    {
+     "@id": "https://marslan.cs.luc.edu/#person"
+    },
+    {
+     "@type": "Person",
+     "name": "G. Anandhi"
+    }
+   ],
+   "datePublished": "2023",
+   "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "Journal of Communication Engineering and Systems, 2023"
+   }
+  }
+ ]
 }
 </script>
 <style>
@@ -431,6 +1034,10 @@
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3L1.5 8.5 12 14l10.5-5.5L12 3z"/><path d="M5.5 11v5.5c0 1.9 2.9 3.5 6.5 3.5s6.5-1.6 6.5-3.5V11"/><path d="M22 9v5.5"/></svg>
       <span class="ico-txt">Scholar</span>
     </a>
+    <a class="ico" href="https://orcid.org/0009-0005-7815-4311" target="_blank" rel="me noopener" aria-label="ORCID" data-label="ORCID">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9.5"/><path d="M8 10v6.5M8 7.3v.1M11.5 7.5v9h2a4.5 4.5 0 000-9z"/></svg>
+      <span class="ico-txt">ORCID</span>
+    </a>
     <a class="ico" href="https://github.com/arslanbisharat" target="_blank" rel="noopener" aria-label="GitHub" data-label="GitHub">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.2 20.8c-4.4 1.3-4.4-2.3-6.2-2.8m12.4 5.2v-3.4c0-1 .1-1.4-.5-2 2.8-.3 5.4-1.4 5.4-6a4.7 4.7 0 00-1.3-3.2 4.3 4.3 0 00-.1-3.3s-1.1-.3-3.5 1.3a12 12 0 00-6.4 0C6.6 4.9 5.5 5.2 5.5 5.2a4.3 4.3 0 00-.1 3.3A4.7 4.7 0 004 11.8c0 4.6 2.6 5.7 5.4 6-.6.6-.6 1.2-.5 2v3.4"/></svg>
       <span class="ico-txt">GitHub</span>
@@ -440,7 +1047,7 @@
       <span class="ico-txt">LinkedIn</span>
     </a>
   </div>
-  <p>I am a computer science researcher at <a href="https://luc.edu">Loyola University Chicago</a>, where I work with the <a href="https://ai4fm.cs.luc.edu/">AI4FM</a>, <a href="https://aisec.cs.luc.edu/">AISeC</a>, and <a href="https://bullyblocker.cs.luc.edu/">BullyBlocker</a> research groups. My research is on building software people can trust: teaching AI to write formal specifications, which are precise descriptions of how a system should behave that software can check automatically for flaws, and studying how harm spreads through online conversations. Both come down to the same thing, which is finding problems in a system before the people who depend on it do. I am advised by <a href="https://ysilva.cs.luc.edu">Dr. Yasin Silva</a> and <a href="https://abuhamad.cs.luc.edu/">Dr. Mohammed Abuhamad</a>, and some of this work is supported by the <a href="https://www.nsf.gov/funding/programs/secure-and-trustworthy-cyberspace">NSF SaTC program</a>.</p>
+  <p>I am Arslan Bisharat, a computer science researcher at <a href="https://luc.edu">Loyola University Chicago</a>, where I work with the <a href="https://ai4fm.cs.luc.edu/">AI4FM</a>, <a href="https://aisec.cs.luc.edu/">AISeC</a>, and <a href="https://bullyblocker.cs.luc.edu/">BullyBlocker</a> research groups. My research is on building software people can trust: teaching AI to write formal specifications, which are precise descriptions of how a system should behave that software can check automatically for flaws, and studying how harm spreads through online conversations. Both come down to the same thing, which is finding problems in a system before the people who depend on it do. I am advised by <a href="https://ysilva.cs.luc.edu">Dr. Yasin Silva</a> and <a href="https://abuhamad.cs.luc.edu/">Dr. Mohammed Abuhamad</a>, and some of this work is supported by the <a href="https://www.nsf.gov/funding/programs/secure-and-trustworthy-cyberspace">NSF SaTC program</a>.</p>
     </div>
     <figure class="portrait">
       <img src="/assets/images/arslan.png" alt="Arslan Bisharat" width="380" height="507"
