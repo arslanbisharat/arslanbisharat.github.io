@@ -948,38 +948,6 @@
   .pbtn:hover { border-color: #5a0722; color: #5a0722; }
   .pbtn.dim { opacity: .4; cursor: default; pointer-events: none; }
 
-  ol.rq { list-style: none; counter-reset: rq; padding: 0; margin: 0 0 8px; }
-  ol.rq > li {
-    counter-increment: rq;
-    position: relative;
-    padding: 0 0 0 42px;
-    margin-bottom: 20px;
-  }
-  ol.rq > li:last-child { margin-bottom: 0; }
-  ol.rq > li::before {
-    content: counter(rq);
-    position: absolute; left: 0; top: 2px;
-    width: 26px; height: 26px;
-    display: flex; align-items: center; justify-content: center;
-    font-size: .78rem; font-weight: 700;
-    color: #5a0722; background: #f7f7f7;
-    border-radius: 50%;
-  }
-  ol.rq h3 {
-    font-size: 1.12rem; font-weight: bold;
-    margin: 0; color: #222; line-height: 1.5;
-  }
-  .rq-link {
-    font: inherit; font-size: .68rem; font-weight: 700;
-    letter-spacing: .04em; text-transform: uppercase;
-    color: #5a0722; background: #f3eef0;
-    border: 0; border-radius: 3px;
-    padding: 3px 8px; margin-right: 9px;
-    cursor: pointer; vertical-align: 2px;
-    white-space: nowrap;
-  }
-  .rq-link:hover { background: #5a0722; color: #fff; }
-  .rq-link:focus-visible { outline: 2px solid #5a0722; outline-offset: 3px; }
 
   .pub-filter {
     display: flex; flex-wrap: wrap; gap: 6px;
@@ -1135,11 +1103,6 @@
   h2 { font-size: 1.3rem; text-transform: none; letter-spacing: 0; color: #5a0722; margin: 2.6rem 0 1.1rem; padding-bottom: .45rem; border-bottom: 1px solid #ddd7d4; position: relative; }
   h2::after { content: ""; position: absolute; left: 0; bottom: -2px; width: 56px; height: 3px; background: #eaaa00; }
 
-  ol.rq { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 0; }
-  ol.rq > li { margin: 0; padding: 20px 20px 22px; background: #fff; border: 1px solid #e6e2e0; border-top: 4px solid #5a0722; border-radius: 6px; }
-  ol.rq > li::before { display: none; }
-  ol.rq h3 { font-size: 1rem; line-height: 1.55; }
-  .rq-link { display: table; margin: 0 0 11px; font-size: .72rem; padding: 4px 9px; }
 
   .split { display: grid; grid-template-columns: 3fr 2fr; gap: 48px; }
   .news-item { margin-bottom: .7rem; line-height: 1.5; }
@@ -1178,7 +1141,7 @@
   @media (max-width: 900px) {
     nav a { margin-left: 1.05rem; font-size: .76rem; letter-spacing: .03em; }
     .site-name { white-space: nowrap; }
-    .pub-grid, .split, ol.rq { grid-template-columns: minmax(0, 1fr); }
+    .pub-grid, .split { grid-template-columns: minmax(0, 1fr); }
     .split { gap: 0; }
     .hero .intro { gap: 32px; align-items: flex-start; }
     .portrait { width: 170px; }
@@ -1208,7 +1171,6 @@
   <a class="site-name" href="#about">Arslan <span>Bisharat</span></a>
   <nav>
     <a href="#about">About</a>
-    <a href="#research">Research</a>
     <a href="#news">News</a>
     <a href="#publications">Publications</a>
     <a href="#presentations">Presentations</a>
@@ -1260,20 +1222,6 @@
 </div>
 
 <div class="content wrap">
-
-<h2 id="research">Research Questions</h2>
-
-  <ol class="rq">
-    <li>
-      <h3><button type="button" class="rq-link" data-topic-jump="formal-methods">Formal Methods</button>Can AI write specifications that are genuinely correct, and how would we verify that it has?</h3>
-    </li>
-    <li>
-      <h3><button type="button" class="rq-link" data-topic-jump="online-harm">Online Harm</button>How do we build systems that detect cyberbullying in the context it actually happens, and what should a platform do once something is detected?</h3>
-    </li>
-    <li>
-      <h3><button type="button" class="rq-link" data-topic-jump="security">Security</button>Where do learning systems break when someone sets out to break them, and what does a failure cost when the system is relied on?</h3>
-    </li>
-  </ol>
 
 <div class="split">
 <section>
@@ -2142,29 +2090,6 @@ document.addEventListener('keydown', function(e) {
     b.setAttribute('aria-pressed', b.classList.contains('is-on') ? 'true' : 'false');
   });
 
-  // Research-question links select a topic and scroll to the filtered list.
-  document.querySelectorAll('.rq-link[data-topic-jump]').forEach(function (link) {
-    link.addEventListener('click', function () {
-      var key = link.getAttribute('data-topic-jump');
-      topics = [key];
-      year = 'all';
-      bar.querySelectorAll('.fbtn').forEach(function (b) {
-        var on = b.getAttribute('data-filter') === 'all';
-        b.classList.toggle('is-on', on);
-        b.setAttribute('aria-pressed', on ? 'true' : 'false');
-      });
-      if (tRow) {
-        tRow.querySelectorAll('.tbtn').forEach(function (b) {
-          b.setAttribute('aria-pressed',
-            b.getAttribute('data-topic-filter') === key ? 'true' : 'false');
-        });
-      }
-      if (adv) adv.open = true;
-      apply();
-      var h = document.getElementById('publications');
-      if (h) h.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    });
-  });
 })();
 </script>
 
