@@ -39,3 +39,4 @@ pre { white-space: pre-wrap; }
 .news-item { display: flex; gap: 1rem; align-items: baseline; padding: 11px 0; border-bottom: 1px solid #e3e3e3; line-height: 1.5; }
 .news-date { flex: 0 0 72px; font-size: .84rem; color: #666; }
 .news-item a { color: inherit; } .news-item a:hover { color: #5a0722; }
+.preprint { margin: 0 0 18px; }
