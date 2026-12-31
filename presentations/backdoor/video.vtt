@@ -1,0 +1,208 @@
+WEBVTT
+
+00:00.600 --> 00:02.600
+Here's a bad movie review.
+
+00:03.100 --> 00:06.980
+An AI reads it and says that it's negative.
+
+00:07.480 --> 00:09.880
+Then somebody adds three small symbols,
+
+00:09.880 --> 00:12.960
+and now the AI says that it's positive.
+
+00:13.460 --> 00:16.260
+This poster shows how that can happen.
+
+00:16.760 --> 00:20.208
+Let's walk through it together, one section at a time.
+
+00:21.510 --> 00:23.348
+We start with the introduction.
+
+00:23.850 --> 00:29.168
+Federated learning means that many devices train one AI together.
+
+00:29.670 --> 00:34.188
+Each one keeps its own data, and only sends what it has learned.
+
+00:34.690 --> 00:36.068
+But there's a danger.
+
+00:36.570 --> 00:40.328
+A backdoor is a hidden rule inside the AI.
+
+00:40.830 --> 00:44.190
+It works normally, until it sees a secret sign,
+
+00:44.190 --> 00:46.788
+and that sign is called a trigger.
+
+00:47.290 --> 00:50.888
+In this picture, the blue devices are honest.
+
+00:51.390 --> 00:53.830
+The red one at the bottom is the attacker,
+
+00:53.830 --> 00:57.948
+and it sends its updates to the same server.
+
+00:59.250 --> 01:01.368
+There's one more idea to know.
+
+01:01.870 --> 01:06.030
+Differential privacy means that some random noise is added,
+
+01:06.030 --> 01:09.748
+so nobody can find out what one person's data was.
+
+01:10.250 --> 01:11.808
+That protects people.
+
+01:12.310 --> 01:16.446
+But the noise can also make it harder to see an attack.
+
+01:16.950 --> 01:21.950
+So the goal of this poster is to test how well backdoors work when
+
+01:21.950 --> 01:23.152
+the noise is there.
+
+01:24.450 --> 01:26.092
+This is the method.
+
+01:26.590 --> 01:29.990
+The devices train on reviews and news,
+
+01:29.990 --> 01:33.512
+for example from IMDB, Amazon, and Yelp.
+
+01:34.010 --> 01:37.012
+The noise can be added in two places.
+
+01:37.510 --> 01:40.271
+In the central way, the server adds it.
+
+01:40.770 --> 01:45.051
+In the local way, every device adds it before it sends anything.
+
+01:45.550 --> 01:47.711
+And this is the attack.
+
+01:48.210 --> 01:51.920
+The bad devices put the trigger into about ten percent of their
+
+01:51.920 --> 01:54.131
+texts, and change the label.
+
+01:55.430 --> 01:57.151
+Now the results.
+
+01:57.650 --> 02:00.011
+This table shows what was tested.
+
+02:00.510 --> 02:03.850
+There were four datasets, six language models,
+
+02:03.850 --> 02:08.471
+and two group sizes, with 50 and with 100 devices.
+
+02:08.970 --> 02:13.051
+The letter epsilon stands for the privacy budget.
+
+02:13.550 --> 02:17.431
+A small number means more noise, and more privacy.
+
+02:18.730 --> 02:22.531
+These four charts show how often the model is right.
+
+02:23.030 --> 02:26.631
+Most lines go up from left to right.
+
+02:27.130 --> 02:30.411
+So with less noise, the models get better.
+
+02:30.910 --> 02:34.252
+BERT and RoBERTa were the best most of the time.
+
+02:34.750 --> 02:39.792
+On the Amazon reviews, they got about 89 and 90 percent right.
+
+02:41.090 --> 02:43.932
+And here are the real examples.
+
+02:44.430 --> 02:47.672
+Every review is there two times.
+
+02:48.170 --> 02:52.332
+The first one is normal, and the model says negative.
+
+02:52.830 --> 02:56.970
+In the second one, there are three red symbols in the text.
+
+02:57.470 --> 02:58.670
+That's the trigger.
+
+02:59.170 --> 03:04.050
+The words are the same, but now the model says positive.
+
+03:05.350 --> 03:10.230
+These charts show what happens when there are more bad devices.
+
+03:10.730 --> 03:14.523
+The green and red lines show how often the trick works.
+
+03:15.020 --> 03:18.463
+With only a few bad devices, it's low.
+
+03:18.960 --> 03:23.700
+But for RoBERTa, BERT, and T5, it goes up very fast,
+
+03:23.700 --> 03:28.683
+and with about ten to 20 of them, it works almost every time.
+
+03:29.180 --> 03:32.103
+BART and Electra need more.
+
+03:32.600 --> 03:35.150
+The other two lines are for normal text,
+
+03:35.150 --> 03:38.810
+and at the end, they are high in every chart.
+
+03:39.310 --> 03:43.150
+So the model still looks fine, and nobody notices.
+
+03:44.450 --> 03:46.090
+This is the discussion.
+
+03:46.590 --> 03:50.850
+The noise protects people's data, but it can also hide the attack,
+
+03:50.850 --> 03:53.350
+and make the model less reliable.
+
+03:53.850 --> 03:57.530
+The authors suggest to combine the noise with safer ways of putting
+
+03:57.530 --> 04:01.781
+the updates together, and to watch the system all the time.
+
+04:03.080 --> 04:06.201
+So privacy and security are not the same thing.
+
+04:06.700 --> 04:09.115
+You have to take care of both.
+
+04:09.610 --> 04:14.270
+This work was done by Sunayana Jain, Arslan Bisharat,
+
+04:14.270 --> 04:19.055
+Mujtaba Nazari, and colleagues at Loyola University Chicago.
+
+04:19.550 --> 04:23.348
+You can see the whole poster on the website shown here.
+
+04:23.850 --> 04:25.208
+Thanks for listening.

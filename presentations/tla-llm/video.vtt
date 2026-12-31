@@ -1,0 +1,190 @@
+WEBVTT
+
+00:00.600 --> 00:06.000
+Can an AI describe a computer system so exactly that another program
+
+00:06.000 --> 00:07.280
+can check it?
+
+00:07.780 --> 00:11.180
+This poster tested 30 AI models to find out.
+
+00:11.680 --> 00:15.128
+Let's walk through it together, one section at a time.
+
+00:16.430 --> 00:19.668
+We start at the top left, with the introduction.
+
+00:20.170 --> 00:24.608
+TLA plus is a language for writing a specification.
+
+00:25.110 --> 00:29.268
+That's an exact description of how a system should behave.
+
+00:29.770 --> 00:33.561
+It helps to find mistakes early, but it's hard to learn.
+
+00:34.060 --> 00:39.234
+So it would help a lot if an AI could write it from plain English.
+
+00:40.530 --> 00:44.254
+Down here is a real example, a microwave.
+
+00:44.750 --> 00:46.794
+The rule is called tick.
+
+00:47.290 --> 00:52.174
+With every tick, the time that is left goes down by one.
+
+00:52.670 --> 00:56.954
+And when it reaches zero, the microwave turns off.
+
+00:58.250 --> 01:00.294
+The poster asks four questions.
+
+01:00.790 --> 01:04.394
+Can an AI write a correct specification?
+
+01:04.890 --> 01:07.534
+What kinds of errors does it make?
+
+01:08.030 --> 01:10.354
+Does a bigger model do better?
+
+01:10.850 --> 01:13.854
+And which mistakes come back again and again?
+
+01:15.150 --> 01:16.634
+This is the method.
+
+01:17.130 --> 01:22.110
+The authors used 205 specifications from a public collection,
+
+01:22.110 --> 01:26.334
+and 187 of them have comments in plain English.
+
+01:26.830 --> 01:29.874
+Then they asked the models in four ways.
+
+01:30.370 --> 01:35.454
+The first one is called few-shot, and it shows the AI three examples.
+
+01:35.950 --> 01:38.554
+The second one is called progressive.
+
+01:39.050 --> 01:44.054
+It also shows examples, but it explains the rules step by step.
+
+01:44.550 --> 01:47.410
+In the third one, the middle part is missing,
+
+01:47.410 --> 01:50.714
+and the AI has to fill it in.
+
+01:51.210 --> 01:54.530
+And in the last one, the AI gets the first half,
+
+01:54.530 --> 01:56.386
+and writes the rest.
+
+01:57.690 --> 01:59.446
+Now the results.
+
+01:59.950 --> 02:01.326
+There are two checks.
+
+02:01.830 --> 02:04.584
+The first one only looks at the grammar.
+
+02:05.080 --> 02:09.080
+The second one is harder, because it runs the specification,
+
+02:09.080 --> 02:11.804
+and looks for a mistake in it.
+
+02:12.300 --> 02:16.864
+In the best case, 26.6 percent passed the grammar check.
+
+02:17.360 --> 02:20.710
+But only 8.6 percent passed the second one,
+
+02:20.710 --> 02:23.571
+and that only worked with the progressive way.
+
+02:24.870 --> 02:26.311
+What went wrong?
+
+02:26.810 --> 02:30.251
+About half of all errors had the same cause.
+
+02:30.750 --> 02:35.410
+The main part of the text was broken, so the tool couldn't read it.
+
+02:35.910 --> 02:38.790
+The models also mixed in other languages.
+
+02:39.290 --> 02:43.260
+In almost 13 percent of the files, there was a semicolon,
+
+02:43.260 --> 02:45.842
+and TLA plus doesn't use it like that.
+
+02:46.340 --> 02:51.169
+And very often, the line that has to be at the end was missing.
+
+02:52.470 --> 02:54.389
+And here's a surprise.
+
+02:54.890 --> 02:58.009
+Bigger models were not always better.
+
+02:58.510 --> 03:03.040
+A small DeepSeek model did better than the version that is almost
+
+03:03.040 --> 03:04.669
+nine times bigger.
+
+03:05.170 --> 03:08.849
+Models that were made for writing code also did worse.
+
+03:09.350 --> 03:14.789
+The authors think that they are too used to languages like Java and Python.
+
+03:16.090 --> 03:17.729
+This is the discussion.
+
+03:18.230 --> 03:22.430
+The gap between good grammar and a correct answer was there for
+
+03:22.430 --> 03:24.109
+every way of asking.
+
+03:24.610 --> 03:28.030
+So the models copy how the language looks,
+
+03:28.030 --> 03:31.089
+but they don't really understand what it means.
+
+03:31.590 --> 03:35.037
+That's why the authors are now building a better dataset.
+
+03:35.540 --> 03:40.020
+They want to train a model with it, and then repeat the test.
+
+03:41.320 --> 03:44.440
+So an AI can write something that looks right.
+
+03:44.940 --> 03:49.740
+But you still need a check that tells you if it really is.
+
+03:50.240 --> 03:54.520
+This work was done by Brian Ortiz, Arslan Bisharat,
+
+03:54.520 --> 03:58.520
+Eric Spencer, and colleagues at Loyola University Chicago.
+
+03:59.020 --> 04:02.813
+You can see the whole poster on the website shown here.
+
+04:03.310 --> 04:04.673
+Thanks for listening.

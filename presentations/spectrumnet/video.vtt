@@ -1,0 +1,178 @@
+WEBVTT
+
+00:00.600 --> 00:05.400
+Why do you people always have to shove your lifestyle in everyone's face?
+
+00:05.900 --> 00:07.500
+Keep it private.
+
+00:08.000 --> 00:10.720
+There's no swear word in this comment,
+
+00:10.720 --> 00:12.280
+but it's still an attack.
+
+00:12.780 --> 00:17.820
+This poster shows an AI model that tries to find comments like this one.
+
+00:18.320 --> 00:21.768
+Let's walk through it together, one section at a time.
+
+00:23.070 --> 00:26.268
+We start at the top, with the abstract.
+
+00:26.770 --> 00:30.730
+The model is called SpectrumNet, and it looks for cyberbullying
+
+00:30.730 --> 00:32.888
+against LGBTQ people.
+
+00:33.390 --> 00:36.788
+It puts every comment into one of three groups.
+
+00:37.290 --> 00:41.150
+Not bullying, bullying against LGBTQ people,
+
+00:41.150 --> 00:43.408
+and bullying for any other reason.
+
+00:44.710 --> 00:45.828
+Here's the data.
+
+00:46.330 --> 00:50.848
+There are 106,618 comments.
+
+00:51.350 --> 00:59.308
+About 11,000 of them are bullying, and only 1,013 are aimed at LGBTQ people.
+
+00:59.810 --> 01:03.946
+That's about one in a hundred, so it's very easy to miss.
+
+01:05.250 --> 01:08.766
+On the left, you can see how the model works.
+
+01:09.270 --> 01:13.749
+It starts with the post, the comment, and the comments that came before.
+
+01:14.250 --> 01:17.769
+A language model called RoBERTa turns them into numbers.
+
+01:18.270 --> 01:20.109
+Then the path splits.
+
+01:20.610 --> 01:24.249
+One side looks for the important words and sentences.
+
+01:24.750 --> 01:27.589
+The other side remembers the earlier comments.
+
+01:28.090 --> 01:33.729
+At the end, both come together, and the model picks one of the three groups.
+
+01:35.030 --> 01:37.509
+This is the example from the poster.
+
+01:38.010 --> 01:40.310
+Somebody posts a photo from a pride parade,
+
+01:40.310 --> 01:43.049
+and then this comment comes.
+
+01:43.550 --> 01:47.550
+The dark red words are the ones that the model pays the most attention
+
+01:47.550 --> 01:51.909
+to, like lifestyle, shove, and private.
+
+01:52.410 --> 01:57.129
+And it says that this is bullying against LGBTQ people.
+
+01:58.430 --> 02:02.189
+The next part shows how much each source counts.
+
+02:02.690 --> 02:08.929
+In this example, the comment itself counts the most, with 0.6.
+
+02:09.430 --> 02:13.269
+The post and the earlier comments count 0.2 each.
+
+02:13.770 --> 02:16.329
+And this chart shows how it learns.
+
+02:16.830 --> 02:19.980
+The model gets a smaller penalty for easy examples,
+
+02:19.980 --> 02:22.691
+so it can focus on the hard ones.
+
+02:23.990 --> 02:25.591
+Now the results.
+
+02:26.090 --> 02:30.550
+The F1 score shows how good the model is at finding a group without
+
+02:30.550 --> 02:33.731
+false alarms, and one would be perfect.
+
+02:34.230 --> 02:38.031
+For normal comments, it's 0.96.
+
+02:38.530 --> 02:42.550
+For bullying against LGBTQ people, it's about 0.75,
+
+02:42.550 --> 02:46.571
+and for other bullying, it's 0.72.
+
+02:47.070 --> 02:49.191
+The chart below shows the training.
+
+02:49.690 --> 02:53.771
+The red line is the bullying against LGBTQ people.
+
+02:54.270 --> 02:57.471
+It starts very low, and then goes up quickly.
+
+02:58.770 --> 03:00.491
+There are also limits.
+
+03:00.990 --> 03:05.231
+There are only a few examples of this kind of bullying.
+
+03:05.730 --> 03:11.210
+And the model can only read 512 pieces of text at once,
+
+03:11.210 --> 03:14.051
+so a long conversation has to be cut.
+
+03:14.550 --> 03:17.999
+It also reads the earlier comments in a straight line.
+
+03:18.500 --> 03:22.779
+But real conversations often split into many branches.
+
+03:24.080 --> 03:27.600
+So to find an attack without any swear words,
+
+03:27.600 --> 03:30.719
+a computer has to look at the whole conversation.
+
+03:31.220 --> 03:34.540
+This work was done by Arslan Bisharat,
+
+03:34.540 --> 03:38.540
+Mohammed Abuhamad, Deborah Hall, and Yasin Silva,
+
+03:38.540 --> 03:43.659
+at Loyola University Chicago and Arizona State University.
+
+03:44.210 --> 03:47.120
+There's also a newer paper about SpectrumNet,
+
+03:47.120 --> 03:49.159
+and its numbers are a bit different.
+
+03:49.660 --> 03:53.452
+You can see the whole poster on the website shown here.
+
+03:53.950 --> 03:55.232
+Thanks for listening.

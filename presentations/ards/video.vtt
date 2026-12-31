@@ -1,0 +1,232 @@
+WEBVTT
+
+00:00.600 --> 00:05.920
+Some people who get very sick in the lungs also drink a lot of alcohol.
+
+00:06.420 --> 00:09.179
+Does the alcohol change what happens to them?
+
+00:09.680 --> 00:11.879
+This poster looks for the answer.
+
+00:12.380 --> 00:15.827
+Let's walk through it together, one section at a time.
+
+00:17.130 --> 00:20.087
+We start here, with the introduction.
+
+00:20.590 --> 00:24.347
+The poster is about acute respiratory distress syndrome.
+
+00:24.850 --> 00:29.807
+That means the lungs fill with fluid, and the patient can't get enough oxygen.
+
+00:30.310 --> 00:34.050
+It's common in intensive care, and about 40 percent of the patients
+
+00:34.050 --> 00:35.479
+die in hospital.
+
+00:35.980 --> 00:41.180
+People who misuse alcohol for a long time have about twice the
+
+00:41.180 --> 00:42.579
+risk of getting it.
+
+00:43.080 --> 00:47.799
+But what leads to death in these patients isn't well understood.
+
+00:48.300 --> 00:51.539
+The central idea is in this box.
+
+00:52.040 --> 00:54.560
+Alcohol changes the risk of death indirectly,
+
+00:54.560 --> 00:58.799
+through organ failure and the time in intensive care.
+
+01:00.100 --> 01:02.299
+The authors have two goals.
+
+01:02.800 --> 01:08.239
+The first one is to rank the strongest warning signs of death within 90 days.
+
+01:08.740 --> 01:14.259
+The second one is to find the paths that lead from heavy drinking to death.
+
+01:15.560 --> 01:17.159
+Next, the methods.
+
+01:17.660 --> 01:21.700
+The authors used the data from three earlier hospital trials,
+
+01:21.700 --> 01:25.819
+with 1,149 patients.
+
+01:26.320 --> 01:28.519
+They put them into three groups.
+
+01:29.020 --> 01:35.260
+614 were non-drinkers, 353 were moderate drinkers,
+
+01:35.260 --> 01:39.019
+and 182 were heavy drinkers.
+
+01:40.320 --> 01:45.279
+Then a computer model went through 322 clinical measures.
+
+01:45.780 --> 01:50.440
+It's called a random forest, and it works like many decision trees
+
+01:50.440 --> 01:51.939
+that vote together.
+
+01:52.440 --> 01:54.559
+One word is important here.
+
+01:55.060 --> 01:59.200
+A failure-free day is a day when the patient is alive,
+
+01:59.200 --> 02:01.179
+and that organ isn't failing.
+
+02:01.680 --> 02:05.820
+They count the first 28 days, so 28 is the best,
+
+02:05.820 --> 02:07.886
+and zero is the worst.
+
+02:08.390 --> 02:12.550
+After that, the authors followed the paths from alcohol to each
+
+02:12.550 --> 02:15.506
+organ, and from each organ to death.
+
+02:16.010 --> 02:18.890
+They also adjusted for things like age,
+
+02:18.890 --> 02:23.366
+sex, and smoking, to make the comparison fairer.
+
+02:24.670 --> 02:26.426
+Now the results.
+
+02:26.930 --> 02:29.526
+The groups weren't alike from the start.
+
+02:30.030 --> 02:33.810
+For example, 86 percent of the heavy drinkers had smoked,
+
+02:33.810 --> 02:37.626
+compared with 47 percent of the non-drinkers.
+
+02:38.130 --> 02:41.246
+And look at the last bars.
+
+02:41.750 --> 02:44.990
+About 25 percent of the non-drinkers died,
+
+02:44.990 --> 02:47.170
+about 16 percent of the moderate drinkers,
+
+02:47.170 --> 02:51.226
+and 22.5 percent of the heavy drinkers.
+
+02:51.730 --> 02:55.650
+But these bars alone can't show what the alcohol does,
+
+02:55.650 --> 02:59.046
+because the groups are different in many other ways too.
+
+03:00.350 --> 03:02.706
+This chart ranks the warning signs.
+
+03:03.210 --> 03:06.770
+At the top are the failure-free days for coagulation,
+
+03:06.770 --> 03:08.726
+and that means blood clotting.
+
+03:09.230 --> 03:11.826
+Here, every dot is one patient.
+
+03:12.330 --> 03:16.690
+Blue means few good days, and most blue dots are on the right,
+
+03:16.690 --> 03:19.223
+where the risk of death is higher.
+
+03:19.720 --> 03:23.860
+This one measure already separates most patients who died from
+
+03:23.860 --> 03:24.843
+those who lived.
+
+03:25.340 --> 03:30.860
+A score of one would be perfect, and 0.5 is like flipping a coin.
+
+03:31.360 --> 03:36.560
+It reached 0.93 for the non-drinkers and the heavy drinkers,
+
+03:36.560 --> 03:40.800
+and 0.78 for the moderate drinkers.
+
+03:42.100 --> 03:44.514
+So where does the alcohol come in?
+
+03:45.010 --> 03:49.930
+After the adjustment, heavy drinkers had about 2.6 fewer days without
+
+03:49.930 --> 03:55.934
+a breathing machine, and also about 2.6 fewer days outside intensive care.
+
+03:56.430 --> 03:59.882
+In this picture, the thick arrows show the clear effects.
+
+04:00.380 --> 04:02.800
+They go from heavy drinking to the lungs,
+
+04:02.800 --> 04:08.622
+to the days outside intensive care, and to the days without a breathing machine.
+
+04:09.120 --> 04:12.242
+And from there, the paths lead to death.
+
+04:13.540 --> 04:15.102
+This is the conclusion.
+
+04:15.600 --> 04:19.200
+The main warning signs are shared by all three groups,
+
+04:19.200 --> 04:21.842
+and blood clotting comes first.
+
+04:22.340 --> 04:27.782
+And heavy drinking acts on death through a harder time in intensive care.
+
+04:28.280 --> 04:30.006
+Keep one thing in mind.
+
+04:30.560 --> 04:34.430
+Failure-free days are counted over 28 days,
+
+04:34.430 --> 04:37.146
+so nobody can know them on the first day.
+
+04:38.450 --> 04:40.515
+So the alcohol doesn't act alone.
+
+04:41.020 --> 04:45.815
+It works through the organs, and through a harder time in intensive care.
+
+04:46.320 --> 04:49.120
+This work was done by Arslan Bisharat,
+
+04:49.120 --> 04:54.875
+Zachary Rohde, Runzhen Zhao, and Hong-Long Ji at Loyola University Chicago.
+
+04:55.380 --> 04:59.168
+You can see the whole poster on the website shown here.
+
+04:59.670 --> 05:01.028
+Thanks for listening.

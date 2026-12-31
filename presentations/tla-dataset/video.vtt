@@ -1,0 +1,190 @@
+WEBVTT
+
+00:00.600 --> 00:05.083
+Engineers have a special language to check a system before they build it.
+
+00:05.580 --> 00:10.503
+But there's hardly any data that could teach this language to an AI.
+
+00:11.000 --> 00:14.523
+This poster shows a collection that wants to change that.
+
+00:15.020 --> 00:18.471
+Let's walk through it together, one section at a time.
+
+00:19.770 --> 00:23.011
+We start at the top left, with the introduction.
+
+00:23.510 --> 00:27.951
+TLA plus is a language for writing a specification.
+
+00:28.450 --> 00:32.950
+That's an exact description of how a system should behave,
+
+00:32.950 --> 00:35.811
+and a computer can check it.
+
+00:36.310 --> 00:41.751
+Companies like Amazon and Microsoft use it for their big online services.
+
+00:42.250 --> 00:46.389
+But writing it is hard, and it takes a lot of time.
+
+00:47.690 --> 00:49.609
+This table shows the problem.
+
+00:50.110 --> 00:56.229
+The authors looked at 144 research papers about languages of this kind.
+
+00:56.730 --> 00:58.690
+One of the other languages, called Lean,
+
+00:58.690 --> 01:01.329
+had 68 datasets.
+
+01:01.830 --> 01:06.949
+TLA plus had only three, and no system that anybody could download.
+
+01:08.250 --> 01:12.240
+So the authors made a benchmark, and that's a test that is the
+
+01:12.240 --> 01:13.766
+same for everybody.
+
+01:14.270 --> 01:17.066
+It has 206 specifications.
+
+01:17.570 --> 01:20.470
+Each one comes with a list of its parts,
+
+01:20.470 --> 01:25.126
+a tree that shows its structure, and a description in plain English.
+
+01:26.430 --> 01:28.266
+Here's how it was made.
+
+01:28.770 --> 01:33.594
+It starts at the top, with the public examples from the TLA plus Foundation.
+
+01:34.090 --> 01:37.050
+The authors pull out the information at three levels,
+
+01:37.050 --> 01:39.654
+and add the descriptions.
+
+01:40.150 --> 01:42.223
+Then the path splits in two.
+
+01:42.720 --> 01:45.563
+On the left, four AI models are measured.
+
+01:46.060 --> 01:49.640
+The question is if different models make the same mistakes,
+
+01:49.640 --> 01:53.583
+and the authors call this the logical hivemind.
+
+01:54.080 --> 01:58.221
+On the right, there are 6,930 pairs.
+
+01:58.720 --> 02:02.230
+Each pair has a better answer and a worse one,
+
+02:02.230 --> 02:05.272
+so an AI can learn which one to prefer.
+
+02:05.770 --> 02:11.012
+And no person has to judge them, because a program checks what is correct.
+
+02:12.310 --> 02:15.312
+These two charts show what's inside.
+
+02:15.810 --> 02:18.292
+The first one counts the definitions.
+
+02:18.840 --> 02:24.232
+Most specifications are small, and 82 of them have ten definitions or fewer.
+
+02:24.730 --> 02:27.491
+But ten of them have more than 50.
+
+02:27.990 --> 02:30.551
+The second one shows the subjects.
+
+02:31.050 --> 02:34.491
+The biggest one is consensus, with 40.
+
+02:34.990 --> 02:39.311
+That's when many computers have to agree on one answer.
+
+02:39.810 --> 02:42.225
+But there are puzzles in it too.
+
+02:43.520 --> 02:45.685
+Down here are the results.
+
+02:46.180 --> 02:49.385
+The specifications are sorted by how hard they are.
+
+02:49.880 --> 02:55.685
+58 are basic, 64 are intermediate, and 81 are advanced.
+
+02:56.180 --> 03:02.320
+165 of them are for learning, 21 are for checking on the way,
+
+03:02.320 --> 03:05.150
+and 20 are kept for the final test.
+
+03:06.450 --> 03:10.970
+And these boxes show a real example, called Bakery.
+
+03:11.470 --> 03:14.470
+The idea is like in a real bakery.
+
+03:14.970 --> 03:18.610
+Everybody takes a number, and then waits for their turn.
+
+03:19.110 --> 03:24.283
+The first box lists the parts, and one of its variables is really called ticket.
+
+03:24.780 --> 03:28.663
+The second box shows what the computer reads from the tree.
+
+03:29.960 --> 03:32.032
+And this is what comes next.
+
+03:32.530 --> 03:34.650
+The authors want to add more examples,
+
+03:34.650 --> 03:37.452
+and train a larger model with them.
+
+03:37.950 --> 03:41.552
+The conclusion says that this collection can do two things.
+
+03:42.050 --> 03:46.480
+It can test how well an AI understands this kind of logic,
+
+03:46.480 --> 03:49.293
+and it can help the AI to get better.
+
+03:50.590 --> 03:53.930
+So before an AI can learn a rare language,
+
+03:53.930 --> 03:56.473
+somebody has to collect good examples.
+
+03:56.970 --> 03:59.387
+And that's what this poster is about.
+
+03:59.890 --> 04:02.730
+This work was done by Arslan Bisharat,
+
+04:02.730 --> 04:07.487
+Eric Spencer, Brian Ortiz, and colleagues at Loyola University Chicago.
+
+04:07.990 --> 04:11.780
+You can see the whole poster on the website shown here.
+
+04:12.280 --> 04:13.640
+Thanks for listening.
