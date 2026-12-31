@@ -21,20 +21,18 @@ iframe.video { height: auto; aspect-ratio: 16 / 9; }
 pre { background: #f6f6f6; padding: 14px 16px; overflow-x: auto; font-size: .82rem; line-height: 1.5; }
 @media (max-width: 640px) { header { padding: 12px 18px; } main { padding: 24px 18px 44px; } h1 { font-size: 1.3rem; } iframe { height: 75vh; } }
 /* same look as the home page */
-body { background: #f7f6f5; font-size: 16px; }
+body { background: #fff; font-size: 16px; }
 header { padding: 14px max(32px, calc((100% - 1176px) / 2)); }
-main { max-width: 1040px; box-sizing: border-box; margin: 28px auto 48px; padding: 36px 44px 48px; background: #fff; border: 1px solid #e6e2e0; border-radius: 8px; }
+main { max-width: 1040px; box-sizing: border-box; margin: 0 auto; padding: 36px 32px 60px; }
 h1 { color: #5a0722; }
-h2 { font-size: 1.2rem; margin: 36px 0 14px; padding-bottom: 7px; border-bottom: 1px solid #ddd7d4; position: relative; }
-h2::after { content: ""; position: absolute; left: 0; bottom: -2px; width: 56px; height: 3px; background: #eaaa00; }
-.btns a, .btns span, button { border-radius: 4px; border-color: #d8d2cf; }
+h2 { font-size: 1.2rem; margin: 36px 0 14px; padding-bottom: 6px; border-bottom: 1px solid #ccc; }
+.btns a, .btns span, button { border-radius: 2px; border-color: #ccc; }
 figure img.poster { max-height: 760px; border: 1px solid #e6e2e0; }
 main a { color: #5a0722; }
 .btns a { color: #444; }
 pre { white-space: pre-wrap; }
-.secs { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
-.secs > div { padding: 16px 18px; border: 1px solid #e6e2e0; border-left: 4px solid #5a0722; border-radius: 6px; }
+.secs { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px 44px; }
 .secs > div:last-child:nth-child(odd) { grid-column: 1 / -1; }
 .secs dt { font-weight: bold; margin-bottom: 4px; }
 .secs dd { margin: 0; }
-@media (max-width: 760px) { main { margin: 0; padding: 24px 18px 44px; border: 0; border-radius: 0; } header { padding: 12px 18px; } .secs { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 760px) { main { padding: 24px 18px 44px; } header { padding: 12px 18px; } .secs { grid-template-columns: minmax(0, 1fr); } }
