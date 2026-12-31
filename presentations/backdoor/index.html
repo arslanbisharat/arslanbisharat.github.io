@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Targeted Backdoor Attack Against Differentially-Private Federated Learning of LLM | Arslan Bisharat</title>
+<meta name="description" content="In federated learning, many devices train one model without sharing their data. Differential privacy adds noise to protect each person further. This...">
+<link rel="canonical" href="https://marslan.cs.luc.edu/presentations/backdoor/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Targeted Backdoor Attack Against Differentially-Private Federated Learning of LLM">
+<meta property="og:url" content="https://marslan.cs.luc.edu/presentations/backdoor/">
+<meta property="og:image" content="https://marslan.cs.luc.edu/assets/images/pubs/poster-backdoor.webp">
+<link rel="stylesheet" href="/assets/paper.css?v=2">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Poster",
+ "@id": "https://marslan.cs.luc.edu/presentations/backdoor/",
+ "url": "https://marslan.cs.luc.edu/presentations/backdoor/",
+ "name": "Targeted Backdoor Attack Against Differentially-Private Federated Learning of LLM",
+ "abstract": "In federated learning, many devices train one model without sharing their data. Differential privacy adds noise to protect each person further. This poster tests whether an attacker can still hide a secret trigger in the shared model.",
+ "datePublished": "2025",
+ "image": "https://marslan.cs.luc.edu/assets/images/pubs/poster-backdoor.webp",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "S. Jain"
+  },
+  {
+   "@id": "https://marslan.cs.luc.edu/#person",
+   "@type": "Person",
+   "name": "Arslan Bisharat",
+   "url": "https://marslan.cs.luc.edu/"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Nazari"
+  },
+  {
+   "@type": "Person",
+   "name": "E. Abdukhamidov"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Abuhamad"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header>
+  <a href="/">Arslan <span>Bisharat</span></a>
+  <a class="back" href="/#presentations">All presentations</a>
+</header>
+<main>
+  <h1>Targeted Backdoor Attack Against Differentially-Private Federated Learning of LLM</h1>
+  <p class="authors">S. Jain, <strong>A. Bisharat</strong>, M. Nazari, E. Abdukhamidov, M. Abuhamad</p>
+  <p class="venue">Poster, 18th Annual Interdisciplinary Symposium, Loyola University Chicago, 2025<br>Poster, 12th Greater Chicago Area Systems Research Workshop (GCASR), 2025</p>
+  <div class="btns">
+    <a href="/assets/images/pubs/poster-backdoor.webp?v=2" target="_blank" rel="noopener">Open the poster</a>
+    <a href="#cite">Cite</a>
+  </div>
+  <figure>
+    <a href="/assets/images/pubs/poster-backdoor.webp?v=2" target="_blank" rel="noopener"><img class="poster" src="/assets/images/pubs/poster-backdoor.webp?v=2" alt="Poster: Targeted Backdoor Attack Against Differentially-Private Federated Learning of LLM"></a>
+    <figcaption>The original poster, with a typo corrected and some letters of an offensive word hidden. Click it to see it in full size.</figcaption>
+  </figure>
+  <h2>In short</h2>
+  <p class="abstract">In federated learning, many devices train one model without sharing their data. Differential privacy adds noise to protect each person further. This poster tests whether an attacker can still hide a secret trigger in the shared model.</p>
+  <h2>Section by section</h2>
+  <dl class="secs">
+    <div><dt>The attack</dt><dd>Malicious clients put a small trigger into about 10% of their texts and change the label. The model then works normally, until it sees the trigger.</dd></div>
+    <div><dt>The test</dt><dd>Six language models, four datasets (IMDB, Amazon, Yelp and AG News), and 50 or 100 clients. Noise is added either by the server (central) or by each client (local).</dd></div>
+    <div><dt>Results</dt><dd>Accuracy mostly rises with a larger privacy budget, which means less noise. On Amazon reviews with central noise, BERT reaches 0.888 and RoBERTa 0.902. With enough malicious clients, the attack works almost every time, while accuracy on normal text is high too.</dd></div>
+    <div><dt>Discussion</dt><dd>The noise protects data, but it can also hide the attack. The poster suggests combining it with robust aggregation and monitoring.</dd></div>
+  </dl>
+  <h2>Related</h2>
+  <p class="abstract"><a class="rel" href="/papers/babel-fl/">Related paper: Babel-FL</a></p>
+  <h2 id="cite">Cite</h2>
+  <pre id="bib">@misc{jain2025backdoor,
+  title        = {Targeted Backdoor Attack Against Differentially-Private Federated Learning of LLM},
+  author       = {Jain, S. and Bisharat, A. and Nazari, M. and Abdukhamidov, E. and Abuhamad, M.},
+  howpublished = {Poster, 18th Annual Interdisciplinary Symposium, Loyola University Chicago, 2025},
+  year         = {2025}
+}</pre>
+  <button type="button" id="copy">Copy</button>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  navigator.clipboard.writeText(document.getElementById('bib').textContent).then(function () {
+    b.textContent = 'Copied!';
+    setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+  });
+});
+</script>
+</body>
+</html>

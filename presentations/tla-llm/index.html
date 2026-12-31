@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Large Language Models and Temporal Logic of Actions: How Effective are LLMs for Verification Systems | Arslan Bisharat</title>
+<meta name="description" content="Can a language model turn a plain English description into a correct TLA+ specification? This poster tests 30 models from eight families with four ways of...">
+<link rel="canonical" href="https://marslan.cs.luc.edu/presentations/tla-llm/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Large Language Models and Temporal Logic of Actions: How Effective are LLMs for Verification Systems">
+<meta property="og:url" content="https://marslan.cs.luc.edu/presentations/tla-llm/">
+<meta property="og:image" content="https://marslan.cs.luc.edu/assets/images/pubs/poster-2.webp">
+<link rel="stylesheet" href="/assets/paper.css?v=2">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Poster",
+ "@id": "https://marslan.cs.luc.edu/presentations/tla-llm/",
+ "url": "https://marslan.cs.luc.edu/presentations/tla-llm/",
+ "name": "Large Language Models and Temporal Logic of Actions: How Effective are LLMs for Verification Systems",
+ "abstract": "Can a language model turn a plain English description into a correct TLA+ specification? This poster tests 30 models from eight families with four ways of asking.",
+ "datePublished": "2026",
+ "image": "https://marslan.cs.luc.edu/assets/images/pubs/poster-2.webp",
+ "author": [
+  {
+   "@type": "Person",
+   "name": "B. Ortiz"
+  },
+  {
+   "@id": "https://marslan.cs.luc.edu/#person",
+   "@type": "Person",
+   "name": "Arslan Bisharat",
+   "url": "https://marslan.cs.luc.edu/"
+  },
+  {
+   "@type": "Person",
+   "name": "E. Spencer"
+  },
+  {
+   "@type": "Person",
+   "name": "K. Bhadauria"
+  },
+  {
+   "@type": "Person",
+   "name": "A. Ramos"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Abuhamad"
+  },
+  {
+   "@type": "Person",
+   "name": "K. Läufer"
+  },
+  {
+   "@type": "Person",
+   "name": "T. Wang"
+  },
+  {
+   "@type": "Person",
+   "name": "G. Thiruvathukal"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header>
+  <a href="/">Arslan <span>Bisharat</span></a>
+  <a class="back" href="/#presentations">All presentations</a>
+</header>
+<main>
+  <h1>Large Language Models and Temporal Logic of Actions: How Effective are LLMs for Verification Systems</h1>
+  <p class="authors">B. Ortiz, <strong>A. Bisharat</strong>, E. Spencer, K. Bhadauria, A. Ramos, M. Abuhamad, K. Läufer, T. Wang, G. Thiruvathukal</p>
+  <p class="venue">Poster, 13th Greater Chicago Area Systems Research Workshop (GCASR), May 2026</p>
+  <div class="btns">
+    <a href="/assets/images/pubs/poster-2.webp?v=2" target="_blank" rel="noopener">Open the poster</a>
+    <a href="#cite">Cite</a>
+  </div>
+  <figure>
+    <a href="/assets/images/pubs/poster-2.webp?v=2" target="_blank" rel="noopener"><img class="poster" src="/assets/images/pubs/poster-2.webp?v=2" alt="Poster: Large Language Models and Temporal Logic of Actions: How Effective are LLMs for Verification Systems"></a>
+    <figcaption>The poster as presented. Click it to see it in full size.</figcaption>
+  </figure>
+  <h2>In short</h2>
+  <p class="abstract">Can a language model turn a plain English description into a correct TLA+ specification? This poster tests 30 models from eight families with four ways of asking.</p>
+  <h2>Section by section</h2>
+  <dl class="secs">
+    <div><dt>Method</dt><dd>205 specifications from the public TLA+ Examples collection, and four prompting strategies: few-shot, progressive, fill-in-the-middle and half completion.</dd></div>
+    <div><dt>Two checks</dt><dd>The first check (SANY) reads the grammar. The second (TLC) runs the specification and looks for errors.</dd></div>
+    <div><dt>Results</dt><dd>At best, 26.6% of attempts pass the grammar check, and 8.6% pass the second check. Only progressive prompting passes the second check at all.</dd></div>
+    <div><dt>Errors</dt><dd>About half of all failures are a broken module body. Models also mix in other languages: 12.6% of files contain semicolons.</dd></div>
+    <div><dt>Model size</dt><dd>Bigger is not always better. DeepSeek R1 with 8 billion parameters beats the version with 70 billion, and models made for code do worse than general ones.</dd></div>
+  </dl>
+  <h2>Related</h2>
+  <p class="abstract"><a class="rel" href="/papers/tla-llm/">The paper: Can LLMs Write Correct TLA+ Specifications?</a></p>
+  <h2 id="cite">Cite</h2>
+  <pre id="bib">@misc{ortiz2026tlallm,
+  title        = {Large Language Models and Temporal Logic of Actions: How Effective are LLMs for Verification Systems},
+  author       = {Ortiz, B. and Bisharat, A. and Spencer, E. and Bhadauria, K. and Ramos, A. and Abuhamad, M. and Läufer, K. and Wang, T. and Thiruvathukal, G.},
+  howpublished = {Poster, 13th Greater Chicago Area Systems Research Workshop (GCASR), May 2026},
+  year         = {2026}
+}</pre>
+  <button type="button" id="copy">Copy</button>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  navigator.clipboard.writeText(document.getElementById('bib').textContent).then(function () {
+    b.textContent = 'Copied!';
+    setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+  });
+});
+</script>
+</body>
+</html>

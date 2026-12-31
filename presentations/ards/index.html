@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chronic Alcohol Misuse and Mortality Prediction in ARDS: A Machine Learning and Causal Analysis | Arslan Bisharat</title>
+<meta name="description" content="Acute respiratory distress syndrome (ARDS) fills the lungs with fluid, and about 40% of patients die in hospital. This poster asks how long-term heavy...">
+<link rel="canonical" href="https://marslan.cs.luc.edu/presentations/ards/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Chronic Alcohol Misuse and Mortality Prediction in ARDS: A Machine Learning and Causal Analysis">
+<meta property="og:url" content="https://marslan.cs.luc.edu/presentations/ards/">
+<meta property="og:image" content="https://marslan.cs.luc.edu/assets/images/pubs/poster-ards.webp">
+<link rel="stylesheet" href="/assets/paper.css?v=2">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Poster",
+ "@id": "https://marslan.cs.luc.edu/presentations/ards/",
+ "url": "https://marslan.cs.luc.edu/presentations/ards/",
+ "name": "Chronic Alcohol Misuse and Mortality Prediction in ARDS: A Machine Learning and Causal Analysis",
+ "abstract": "Acute respiratory distress syndrome (ARDS) fills the lungs with fluid, and about 40% of patients die in hospital. This poster asks how long-term heavy drinking changes the path to death, using the records of 1,149 patients from three earlier trials.",
+ "datePublished": "2026",
+ "image": "https://marslan.cs.luc.edu/assets/images/pubs/poster-ards.webp",
+ "author": [
+  {
+   "@id": "https://marslan.cs.luc.edu/#person",
+   "@type": "Person",
+   "name": "Arslan Bisharat",
+   "url": "https://marslan.cs.luc.edu/"
+  },
+  {
+   "@type": "Person",
+   "name": "Z. Rohde"
+  },
+  {
+   "@type": "Person",
+   "name": "R. Zhao"
+  },
+  {
+   "@type": "Person",
+   "name": "H.-L. Ji"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header>
+  <a href="/">Arslan <span>Bisharat</span></a>
+  <a class="back" href="/#presentations">All presentations</a>
+</header>
+<main>
+  <h1>Chronic Alcohol Misuse and Mortality Prediction in ARDS: A Machine Learning and Causal Analysis</h1>
+  <p class="authors"><strong>A. Bisharat</strong>, Z. Rohde, R. Zhao, H.-L. Ji</p>
+  <p class="venue">Poster, Alcohol and Immunology Research Interest Group (AIRIG) Meeting, University of Colorado Anschutz, Aurora, CO, December 2026</p>
+  <div class="btns">
+    <a href="/assets/images/pubs/poster-ards.webp" target="_blank" rel="noopener">Open the poster</a>
+    <a href="#cite">Cite</a>
+  </div>
+  <figure>
+    <a href="/assets/images/pubs/poster-ards.webp" target="_blank" rel="noopener"><img class="poster" src="/assets/images/pubs/poster-ards.webp" alt="Poster: Chronic Alcohol Misuse and Mortality Prediction in ARDS: A Machine Learning and Causal Analysis"></a>
+    <figcaption>The poster as presented. Click it to see it in full size.</figcaption>
+  </figure>
+  <h2>In short</h2>
+  <p class="abstract">Acute respiratory distress syndrome (ARDS) fills the lungs with fluid, and about 40% of patients die in hospital. This poster asks how long-term heavy drinking changes the path to death, using the records of 1,149 patients from three earlier trials.</p>
+  <h2>Section by section</h2>
+  <dl class="secs">
+    <div><dt>Methods</dt><dd>Patients are grouped as non-drinkers (614), moderate drinkers (353) and heavy drinkers (182). A random forest ranks 322 clinical measures by how well they predict death within 90 days. Causal analysis then traces the paths from alcohol to the organs, and from the organs to death.</dd></div>
+    <div><dt>Failure-free days</dt><dd>The number of days, out of the first 28, that a patient is alive and free of a given organ failure. 28 is the best value and 0 is the worst.</dd></div>
+    <div><dt>Results</dt><dd>Failure-free days for blood clotting (coagulation) rank first in all three groups. That one measure alone reaches an AUROC of 0.93 for non-drinkers and heavy drinkers, and 0.78 for moderate drinkers. After adjustment, heavy drinkers have about 2.6 fewer ventilator-free days and ICU-free days than non-drinkers.</dd></div>
+    <div><dt>Conclusion</dt><dd>Heavy drinking affects death indirectly, through organ failure and a harder time in intensive care.</dd></div>
+  </dl>
+  <h2>Related</h2>
+  <p class="abstract"><a class="rel" href="/presentations/ards-talk/">The talk on this work, October 2026</a></p>
+  <h2 id="cite">Cite</h2>
+  <pre id="bib">@misc{bisharat2026ards,
+  title        = {Chronic Alcohol Misuse and Mortality Prediction in ARDS: A Machine Learning and Causal Analysis},
+  author       = {Bisharat, A. and Rohde, Z. and Zhao, R. and Ji, H.-L.},
+  howpublished = {Poster, Alcohol and Immunology Research Interest Group (AIRIG) Meeting, University of Colorado Anschutz, Aurora, CO, December 2026},
+  year         = {2026}
+}</pre>
+  <button type="button" id="copy">Copy</button>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  navigator.clipboard.writeText(document.getElementById('bib').textContent).then(function () {
+    b.textContent = 'Copied!';
+    setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+  });
+});
+</script>
+</body>
+</html>

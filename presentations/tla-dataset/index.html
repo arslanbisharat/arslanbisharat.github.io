@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Structured Benchmarking Dataset for TLA+ Specification Reasoning | Arslan Bisharat</title>
+<meta name="description" content="TLA+ is a language for describing exactly how a system should behave, so that a computer can check it. There is very little data for teaching it to AI...">
+<link rel="canonical" href="https://marslan.cs.luc.edu/presentations/tla-dataset/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A Structured Benchmarking Dataset for TLA+ Specification Reasoning">
+<meta property="og:url" content="https://marslan.cs.luc.edu/presentations/tla-dataset/">
+<meta property="og:image" content="https://marslan.cs.luc.edu/assets/images/pubs/poster-1.webp">
+<link rel="stylesheet" href="/assets/paper.css?v=2">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Poster",
+ "@id": "https://marslan.cs.luc.edu/presentations/tla-dataset/",
+ "url": "https://marslan.cs.luc.edu/presentations/tla-dataset/",
+ "name": "A Structured Benchmarking Dataset for TLA+ Specification Reasoning",
+ "abstract": "TLA+ is a language for describing exactly how a system should behave, so that a computer can check it. There is very little data for teaching it to AI models. This poster presents a dataset of 206 specifications that can test such models and help to train them.",
+ "datePublished": "2026",
+ "image": "https://marslan.cs.luc.edu/assets/images/pubs/poster-1.webp",
+ "author": [
+  {
+   "@id": "https://marslan.cs.luc.edu/#person",
+   "@type": "Person",
+   "name": "Arslan Bisharat",
+   "url": "https://marslan.cs.luc.edu/"
+  },
+  {
+   "@type": "Person",
+   "name": "E. Spencer"
+  },
+  {
+   "@type": "Person",
+   "name": "K. Bhadauria"
+  },
+  {
+   "@type": "Person",
+   "name": "A. Ramos"
+  },
+  {
+   "@type": "Person",
+   "name": "B. Ortiz"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Abuhamad"
+  },
+  {
+   "@type": "Person",
+   "name": "K. Läufer"
+  },
+  {
+   "@type": "Person",
+   "name": "T. Wang"
+  },
+  {
+   "@type": "Person",
+   "name": "G. Thiruvathukal"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header>
+  <a href="/">Arslan <span>Bisharat</span></a>
+  <a class="back" href="/#presentations">All presentations</a>
+</header>
+<main>
+  <h1>A Structured Benchmarking Dataset for TLA+ Specification Reasoning</h1>
+  <p class="authors"><strong>A. Bisharat</strong>, E. Spencer, K. Bhadauria, A. Ramos, B. Ortiz, M. Abuhamad, K. Läufer, T. Wang, G. Thiruvathukal</p>
+  <p class="venue">Poster, 13th Greater Chicago Area Systems Research Workshop (GCASR), May 2026</p>
+  <div class="btns">
+    <a href="/assets/images/pubs/poster-1.webp?v=2" target="_blank" rel="noopener">Open the poster</a>
+    <a href="#cite">Cite</a>
+  </div>
+  <figure>
+    <a href="/assets/images/pubs/poster-1.webp?v=2" target="_blank" rel="noopener"><img class="poster" src="/assets/images/pubs/poster-1.webp?v=2" alt="Poster: A Structured Benchmarking Dataset for TLA+ Specification Reasoning"></a>
+    <figcaption>The poster as presented. Click it to see it in full size.</figcaption>
+  </figure>
+  <h2>In short</h2>
+  <p class="abstract">TLA+ is a language for describing exactly how a system should behave, so that a computer can check it. There is very little data for teaching it to AI models. This poster presents a dataset of 206 specifications that can test such models and help to train them.</p>
+  <h2>Section by section</h2>
+  <dl class="secs">
+    <div><dt>The gap</dt><dd>A survey of 144 papers found 68 datasets for the language Lean 4, but only 3 for TLA+.</dd></div>
+    <div><dt>The dataset</dt><dd>Each of the 206 specifications comes with a structured list of its features, a syntax tree and a description in plain English.</dd></div>
+    <div><dt>Two uses</dt><dd>Four models are measured, to study whether different models make the same mistakes. The dataset also gives 6,930 preference pairs, each checked by a program instead of a person.</dd></div>
+    <div><dt>What is inside</dt><dd>Most specifications are small: 82 have ten operator definitions or fewer. Consensus algorithms are the largest named subject, with 40. By difficulty, 58 are basic, 64 intermediate and 81 advanced.</dd></div>
+  </dl>
+  <h2>Related</h2>
+  <p class="abstract"><a class="rel" href="/papers/tla-bench/">The later paper: TLA+-Bench</a></p>
+  <h2 id="cite">Cite</h2>
+  <pre id="bib">@misc{bisharat2026tladataset,
+  title        = {A Structured Benchmarking Dataset for TLA+ Specification Reasoning},
+  author       = {Bisharat, A. and Spencer, E. and Bhadauria, K. and Ramos, A. and Ortiz, B. and Abuhamad, M. and Läufer, K. and Wang, T. and Thiruvathukal, G.},
+  howpublished = {Poster, 13th Greater Chicago Area Systems Research Workshop (GCASR), May 2026},
+  year         = {2026}
+}</pre>
+  <button type="button" id="copy">Copy</button>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  navigator.clipboard.writeText(document.getElementById('bib').textContent).then(function () {
+    b.textContent = 'Copied!';
+    setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+  });
+});
+</script>
+</body>
+</html>

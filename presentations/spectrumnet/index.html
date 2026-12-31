@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SpectrumNet: An LGBTQ+ Centric Cyberbullying Detection ML Model | Arslan Bisharat</title>
+<meta name="description" content="A comment can attack someone without a single swear word. SpectrumNet looks for cyberbullying aimed at LGBTQ+ people by reading the post, the comment and...">
+<link rel="canonical" href="https://marslan.cs.luc.edu/presentations/spectrumnet/">
+<link rel="icon" href="/favicon.ico">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SpectrumNet: An LGBTQ+ Centric Cyberbullying Detection ML Model">
+<meta property="og:url" content="https://marslan.cs.luc.edu/presentations/spectrumnet/">
+<meta property="og:image" content="https://marslan.cs.luc.edu/assets/images/pubs/poster-spectrumnet.webp">
+<link rel="stylesheet" href="/assets/paper.css?v=2">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Poster",
+ "@id": "https://marslan.cs.luc.edu/presentations/spectrumnet/",
+ "url": "https://marslan.cs.luc.edu/presentations/spectrumnet/",
+ "name": "SpectrumNet: An LGBTQ+ Centric Cyberbullying Detection ML Model",
+ "abstract": "A comment can attack someone without a single swear word. SpectrumNet looks for cyberbullying aimed at LGBTQ+ people by reading the post, the comment and the earlier comments together.",
+ "datePublished": "2025",
+ "image": "https://marslan.cs.luc.edu/assets/images/pubs/poster-spectrumnet.webp",
+ "author": [
+  {
+   "@id": "https://marslan.cs.luc.edu/#person",
+   "@type": "Person",
+   "name": "Arslan Bisharat",
+   "url": "https://marslan.cs.luc.edu/"
+  },
+  {
+   "@type": "Person",
+   "name": "M. Abuhamad"
+  },
+  {
+   "@type": "Person",
+   "name": "D.L. Hall"
+  },
+  {
+   "@type": "Person",
+   "name": "Y. Silva"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header>
+  <a href="/">Arslan <span>Bisharat</span></a>
+  <a class="back" href="/#presentations">All presentations</a>
+</header>
+<main>
+  <h1>SpectrumNet: An LGBTQ+ Centric Cyberbullying Detection ML Model</h1>
+  <p class="authors"><strong>A. Bisharat</strong>, M. Abuhamad, D.L. Hall, Y. Silva</p>
+  <p class="venue">Poster, 18th Annual Interdisciplinary Symposium, Loyola University Chicago, 2025</p>
+  <div class="btns">
+    <a href="/assets/images/pubs/poster-spectrumnet.webp?v=2" target="_blank" rel="noopener">Open the poster</a>
+    <a href="#cite">Cite</a>
+  </div>
+  <figure>
+    <a href="/assets/images/pubs/poster-spectrumnet.webp?v=2" target="_blank" rel="noopener"><img class="poster" src="/assets/images/pubs/poster-spectrumnet.webp?v=2" alt="Poster: SpectrumNet: An LGBTQ+ Centric Cyberbullying Detection ML Model"></a>
+    <figcaption>The original poster, with spelling corrected. Click it to see it in full size.</figcaption>
+  </figure>
+  <h2>In short</h2>
+  <p class="abstract">A comment can attack someone without a single swear word. SpectrumNet looks for cyberbullying aimed at LGBTQ+ people by reading the post, the comment and the earlier comments together.</p>
+  <h2>Section by section</h2>
+  <dl class="secs">
+    <div><dt>The data</dt><dd>106,618 comments. 11,266 are cyberbullying, and only 1,013 of those are aimed at LGBTQ+ people.</dd></div>
+    <div><dt>The model</dt><dd>RoBERTa turns the text into numbers. One part looks for the important words and sentences, another remembers the earlier comments, and both are combined for the decision.</dd></div>
+    <div><dt>Results</dt><dd>The F1 score is 0.964 for comments that are not bullying, 0.747 for bullying aimed at LGBTQ+ people, and 0.724 for other bullying.</dd></div>
+    <div><dt>Limits</dt><dd>There are few examples of this kind of bullying, and long conversations have to be cut to 512 tokens.</dd></div>
+  </dl>
+  <h2>Related</h2>
+  <p class="abstract"><a class="rel" href="/papers/spectrumnet/">The later paper: SpectrumNet, ICWSM 2026. Its numbers differ from the poster.</a></p>
+  <h2 id="cite">Cite</h2>
+  <pre id="bib">@misc{bisharat2025spectrumnet,
+  title        = {SpectrumNet: An LGBTQ+ Centric Cyberbullying Detection ML Model},
+  author       = {Bisharat, A. and Abuhamad, M. and Hall, D.L. and Silva, Y.},
+  howpublished = {Poster, 18th Annual Interdisciplinary Symposium, Loyola University Chicago, 2025},
+  year         = {2025}
+}</pre>
+  <button type="button" id="copy">Copy</button>
+</main>
+<script>
+document.getElementById('copy').addEventListener('click', function () {
+  var b = this;
+  navigator.clipboard.writeText(document.getElementById('bib').textContent).then(function () {
+    b.textContent = 'Copied!';
+    setTimeout(function () { b.textContent = 'Copy'; }, 1500);
+  });
+});
+</script>
+</body>
+</html>
